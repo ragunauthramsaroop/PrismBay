@@ -221,7 +221,7 @@
       "slug": "garment-steamer",
       "name": "Portable Garment Steamer",
       "priority": "subsequent",
-      "supplierEvidenceFresh": true,
+      "supplierEvidenceFresh": false,
       "reviewObservedAt": "2026-11-28T07:55:02.844Z",
       "observedSupplierProduct": "USB Handheld Garment Steamer Household Portable Electric Iron Small Fabulous Clothes Ironing Equipment",
       "observedSupplierSku": "CJYD2458440",
@@ -229,7 +229,7 @@
       "mediaRightsScope": "unverified",
       "supplierPhotoVideoRightsVerified": false,
       "verifiedChecks": {
-        "independentSupplierMatch": true,
+        "independentSupplierMatch": false,
         "variantStock": false,
         "screeningFreight": false,
         "destinationQuotePerBuyer": false,
@@ -239,6 +239,7 @@
         "commercialPromotionApproval": false
       },
       "missingChecks": [
+        "independentSupplierMatch",
         "variantStock",
         "screeningFreight",
         "destinationQuotePerBuyer",
@@ -289,7 +290,7 @@
       "slug": "mattress-vacuum",
       "name": "Mattress Vacuum",
       "priority": "subsequent",
-      "supplierEvidenceFresh": true,
+      "supplierEvidenceFresh": false,
       "reviewObservedAt": "2026-11-28T07:55:02.844Z",
       "observedSupplierProduct": null,
       "observedSupplierSku": null,
