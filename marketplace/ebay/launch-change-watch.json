@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T02:51:03.906Z",
+  "checkedAt": "2026-12-01T19:59:02.391Z",
   "phase": "BLOCKED",
   "blockers": [
     "ebaySellerAuthenticated",
@@ -11,12 +11,12 @@
   "liveStockVerified": false,
   "dispatchLocationVerified": false,
   "economicsPass": true,
-  "orchestratorCheckedAt": "2026-11-30T21:16:39.827Z",
-  "orchestratorAgeMinutes": 334,
+  "orchestratorCheckedAt": "2026-12-01T10:45:20.463Z",
+  "orchestratorAgeMinutes": 553,
   "orchestratorStale": true,
   "orchestratorNextAction": "Resolve blockers: ebaySellerAuthenticated, liveStockVerified, dispatchLocationVerified",
-  "ticketStatus": "EXPIRED",
-  "ticketReplyDetected": true,
-  "ticketNextAction": "CJ response detected: review ticket detail before changing any listing location or authorization state.",
-  "fingerprint": "8f5b9c8193c6a1045dcf22c69d7a8c62fae29042d69442a860f3627206ba8ed7"
+  "ticketStatus": "API_ACCESS_DISABLED",
+  "ticketReplyDetected": false,
+  "ticketNextAction": "Reauthorize CJ API in the CJ account at https://www.cjdropshipping.com/my.html#/authorize/APIStores. Until then, check the ticket directly in the CJ portal. No reply is verified.",
+  "fingerprint": "07e6ceef414bec1cf500be6863b45803456568a01c7e20af9229bbe35bdf9b89"
 }
