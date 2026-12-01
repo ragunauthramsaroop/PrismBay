@@ -1,6 +1,8 @@
 {
   "schemaVersion": 6,
-  "checkedAt": "2026-11-30T23:37:33.977Z",
+  "checkedAt": "2026-12-01T16:32:41.826Z",
+  "status": "API_ACCESS_DISABLED",
+  "nextAction": "Restore CJ API authorization in the CJ account; otherwise inspect the seller packet offline. Seller, stock, and dispatch location remain unverified.",
   "product": {
     "slug": "garment-steamer",
     "variantId": "2508160953561608700",
@@ -38,21 +40,9 @@
     "checkedAt": "2026-10-10"
   },
   "cj": {
-    "authenticated": true,
-    "shopCount": 1,
-    "shops": [
-      {
-        "id": "2609261627283520400",
-        "name": "PrismBay-Cloud",
-        "type": "api",
-        "status": 1,
-        "authorized": true,
-        "marketplace": "",
-        "countryCode": "",
-        "storeCountry": "",
-        "currencyCode": ""
-      }
-    ],
+    "authenticated": false,
+    "shopCount": 0,
+    "shops": [],
     "ebayShopCount": 0,
     "ebaySellerAuthenticated": false,
     "authorizedEbayShop": null,
@@ -61,7 +51,7 @@
     "warehouse": null,
     "warehouseDiscovery": {
       "attempted": false,
-      "source": "queryByVid",
+      "source": "API_BLOCKED",
       "candidateIds": [],
       "pidInventoryFallbackAttempted": false,
       "candidatesChecked": [],
@@ -74,7 +64,7 @@
       "quantity": 1,
       "candidates": [],
       "exactStockMatches": [],
-      "error": null
+      "error": "CJ_API_UNAVAILABLE"
     },
     "dispatchLocationVerified": false,
     "dispatchEvidenceMode": null
