@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T12:24:03.493Z",
+  "checkedAt": "2026-12-01T03:15:29.015Z",
   "source": "GitHub Actions accountability evidence",
   "refreshPolicy": "Best-effort GitHub schedules. Static snapshot; refresh does not run agents.",
   "summary": {
@@ -22,11 +22,11 @@
       "reason": "fresh_success_with_evidence",
       "consequence": "none",
       "failureStreak": 0,
-      "runId": 46416246820,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46416246820",
-      "runAgeMinutes": 12,
-      "artifactName": "buyer-acquisition-46416246820",
-      "artifactBytes": 25708,
+      "runId": 46565514402,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46565514402",
+      "runAgeMinutes": 14,
+      "artifactName": "buyer-acquisition-46565514402",
+      "artifactBytes": 25676,
       "remediation": null
     },
     {
@@ -40,11 +40,11 @@
       "reason": "fresh_success_with_evidence",
       "consequence": "none",
       "failureStreak": 0,
-      "runId": 46306305064,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46306305064",
-      "runAgeMinutes": 960,
-      "artifactName": "prismbay-external-traffic-46306305064",
-      "artifactBytes": 669221,
+      "runId": 46556234466,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46556234466",
+      "runAgeMinutes": 87,
+      "artifactName": "prismbay-external-traffic-46556234466",
+      "artifactBytes": 669222,
       "remediation": null
     },
     {
@@ -58,11 +58,11 @@
       "reason": "fresh_success_with_evidence",
       "consequence": "none",
       "failureStreak": 0,
-      "runId": 46415718430,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46415718430",
+      "runId": 46565189369,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46565189369",
       "runAgeMinutes": 16,
-      "artifactName": "prismbay-ceo-recovery-46415718430",
-      "artifactBytes": 56060,
+      "artifactName": "prismbay-ceo-recovery-46565189369",
+      "artifactBytes": 54086,
       "remediation": null
     },
     {
@@ -76,11 +76,11 @@
       "reason": "fresh_success_with_evidence",
       "consequence": "none",
       "failureStreak": 0,
-      "runId": 46412658858,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46412658858",
-      "runAgeMinutes": 36,
-      "artifactName": "prismbay-paperclip-revenue-46412658858",
-      "artifactBytes": 6075,
+      "runId": 46561394150,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46561394150",
+      "runAgeMinutes": 46,
+      "artifactName": "prismbay-paperclip-revenue-46561394150",
+      "artifactBytes": 6168,
       "remediation": null
     },
     {
@@ -94,11 +94,11 @@
       "reason": "fresh_success_with_evidence",
       "consequence": "none",
       "failureStreak": 0,
-      "runId": 46415725427,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46415725427",
+      "runId": 46565194353,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/46565194353",
       "runAgeMinutes": 16,
-      "artifactName": "prismbay-commerce-group-46415725427",
-      "artifactBytes": 36276,
+      "artifactName": "prismbay-commerce-group-46565194353",
+      "artifactBytes": 36575,
       "remediation": null
     }
   ],
