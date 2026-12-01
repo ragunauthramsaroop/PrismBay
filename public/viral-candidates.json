@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T14:34:14.405Z",
+  "updatedAt": "2026-12-01T21:59:01.818Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -12,7 +12,7 @@
       "attentionScore": 99.5,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 52,
+        "publicMentions": 51,
         "mentionsLast7Days": 5,
         "mentionsLast30Days": 7,
         "sourcesAvailable": [
@@ -21,16 +21,16 @@
         ],
         "sampleSignals": [
           {
-            "title": "Up to Half Off on Roborock, Shark, and Dyson—Plus More Cyber Monday Vacuum Deals - New York Magazine",
-            "source": "Google News",
-            "publishedAt": "2026-11-30T09:30:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0kta0dBR0VaUDROOXNDUmtXVUxuaXBuQmlnbmhCMkp0Zmg0T1lhc2trX1FuRGNNck8wZHdIUV9WSjVaZmpPR0ZhdFZ1dmZHQ0FlWUFhaTFIX0s1UEd4bjk1eE5VeUlrMWNsSEdRUWRpOWR5QjNWWkM3TGxIeEV2ZmxtMnNuTWRYTVE1MWNRR1B5cHAw?oc=5"
-          },
-          {
             "title": "This ‘Small but Mighty’ Handheld Vacuum Sucks Up Debris ‘Effortlessly’ — It’s Just $34 at Amazon Today - People.com",
             "source": "Google News",
             "publishedAt": "2026-11-28T02:45:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkxxU0ZmSzhiU0djUzJuZFMwSTg2MnVqQXRtM2otVDZaVUxpT09ZaG1xRFdpc2FxMFEtdnpGcmxzMmJ0NVVtR3RGWVZaRktVZFcyXzNGVWlrcHdkcTJRa3BCWWgyU3lwTUlvTHUtNXNOUy1XY0cyYUdCVW5SdGtQOFBwaw?oc=5"
+          },
+          {
+            "title": "Cyber Monday vacuum deals: Up to 60% off Dyson, Shark and more of our favorite brands - Yahoo",
+            "source": "Google News",
+            "publishedAt": "2026-11-30T23:03:56.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVXhwT2lsWDZkODBlM1RjWjdpMXZLRHdtRldsVjRDMndQN25WSUY5Qmx4THZoX05ReWVfTFNMMkk1SzhtRWgxR0daS29sMHpRZE92LUFscFNxaHF5M29UdjBoenNFTDdCX1ROZzZTbGVnTUx3aTNCa3F3UHJzS0FmSjF4UHBIRGgyYnl3TkFwRkVxUlpXTE9yUlpwZ2FuTl9iWHF6R0JUaXA5MGFuREF5cXVMUG1vQXlhV0pHazEtdGd1RWF3VXhWUXllMVVKc0tEWWhqQ3dmc19LUUJEUFgtTUdxMndHRDQ?oc=5"
           },
           {
             "title": "Robot vacuums, cordless sticks, and wet/dry mops are up to 54% off - BobVila.com",
@@ -39,10 +39,10 @@
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUprQ0loNWQwaXBKcVRteXZ0Y2JCcFZxaWx6MnZfMHBMWDJFWGJveU01d0lDQlJycE9aNDZVd25yams2RGcySTR6NENtZzFYN1N3eWxBeE1IWXEzNkg5cXFrWEVHVVpZbXBuUGZMUnRsSGtyMFVwUVRraks0bjlWaFRZRGM3dE0?oc=5"
           },
           {
-            "title": "Ring in the holidays with a clean home. Here are the best early Cyber Monday vacuum deals - CNN",
+            "title": "Up to Half Off on Roborock, Shark, and Dyson—Plus More Cyber Monday Vacuum Deals - New York Magazine",
             "source": "Google News",
-            "publishedAt": "2026-11-29T17:15:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbll0NTd4S3lMOHNsc19EUzJEYUE3RXZuRG80QTJBalV2SGdSWV9samV1SlA3MWNpc3JTb2pDbjdzQXBXTElWd3hXVWpwM2x1MDY2WmVYTmFjNTZKLXkyeW5nOEE3QnJoeDdfNWVOZmhBSlU5Rm9KQlRTLVBvMnlXUkNFNm8?oc=5"
+            "publishedAt": "2026-11-30T09:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0kta0dBR0VaUDROOXNDUmtXVUxuaXBuQmlnbmhCMkp0Zmg0T1lhc2trX1FuRGNNck8wZHdIUV9WSjVaZmpPR0ZhdFZ1dmZHQ0FlWUFhaTFIX0s1UEd4bjk1eE5VeUlrMWNsSEdRUWRpOWR5QjNWWkM3TGxIeEV2ZmxtMnNuTWRYTVE1MWNRR1B5cHAw?oc=5"
           }
         ]
       },
@@ -61,28 +61,28 @@
       "slug": "roll-up-dish-rack",
       "name": "Roll-Up Dish Drying Rack",
       "query": "roll up dish drying rack",
-      "attentionScore": 86.1,
+      "attentionScore": 80.5,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 28,
-        "mentionsLast7Days": 3,
-        "mentionsLast30Days": 5,
+        "publicMentions": 27,
+        "mentionsLast7Days": 2,
+        "mentionsLast30Days": 4,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
         ],
         "sampleSignals": [
           {
-            "title": "Amazon Is Packed With Clever Kitchen Finds — These Are the 10 Under $15 You’ll Regret Not Trying for Yourself - Food & Wine",
-            "source": "Google News",
-            "publishedAt": "2026-11-30T07:45:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObG5obEd6NkltQnk1Tll2TW5uOFlVcEhBd2lTeTRCWHRLSWhVVGpJN2dEVFNvenpnZ2w2WVY2aXZ2NmdsU3JkWml4cVg0VTVrWW04ODVNSVBDLThzbUdlZ2xDbGdWckw5anlhd0ZKS1JwTVRHblJUN1BiRHp0SHlzYlBVby1yVFpETWc?oc=5"
-          },
-          {
             "title": "The Best Dish Racks to Keep Your Plates Organized and Countertop Dry - The New York Times",
             "source": "Google News",
             "publishedAt": "2026-11-24T19:48:48.000Z",
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
+          },
+          {
+            "title": "I Put a Dish Rack in My Tiny Bathroom, and It Changed Everything - Apartment Therapy",
+            "source": "Google News",
+            "publishedAt": "2026-10-10T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3hDa2V2RHM3N2FBLXg3Y181T3Y2alpkbF9zeHMxS0cwVUhaQjVwNDBiaW5rdWVaUGZaZ1NWU29iSXhxX2xfNG1uMXZLb19Yck1sRi1wUk9HSnhRVmpla3NwTHVlRHdITkJMZXp5MjBIUXZBLVd0U0wydlZPRTBtZF9R?oc=5"
           },
           {
             "title": "10 Clever Amazon Home and Kitchen Gadgets That Pull a Lot More Weight Than Their Under-$10 Price Tag Suggests - Real Simple",
@@ -91,10 +91,10 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ05Qa2llTEZ1cS0wSGNreGNvQUNOd3Q0WUh1SHFFN295S2dyTzBFOWllOEVacXB0Q2w1WlRsZFpaWFZxX2RRTHR3SUJObHU1cVoyekg2eFRRWWg5eGoyRXdqT2R2TVgwdVhSRVprTl9KaVVQZnlRS2NaUDRvc1hpUXlxT3U2QjUzZERv?oc=5"
           },
           {
-            "title": "I Put a Dish Rack in My Tiny Bathroom, and It Changed Everything - Apartment Therapy",
+            "title": "Amazon Is Packed With Clever Kitchen Finds — These Are the 10 Under $15 You’ll Regret Not Trying for Yourself - Food & Wine",
             "source": "Google News",
-            "publishedAt": "2026-10-10T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3hDa2V2RHM3N2FBLXg3Y181T3Y2alpkbF9zeHMxS0cwVUhaQjVwNDBiaW5rdWVaUGZaZ1NWU29iSXhxX2xfNG1uMXZLb19Yck1sRi1wUk9HSnhRVmpla3NwTHVlRHdITkJMZXp5MjBIUXZBLVd0U0wydlZPRTBtZF9R?oc=5"
+            "publishedAt": "2026-11-30T07:45:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObG5obEd6NkltQnk1Tll2TW5uOFlVcEhBd2lTeTRCWHRLSWhVVGpJN2dEVFNvenpnZ2w2WVY2aXZ2NmdsU3JkWml4cVg0VTVrWW04ODVNSVBDLThzbUdlZ2xDbGdWckw5anlhd0ZKS1JwTVRHblJUN1BiRHp0SHlzYlBVby1yVFpETWc?oc=5"
           }
         ]
       },
@@ -113,12 +113,12 @@
       "slug": "dryer-vent-cleaner-kit",
       "name": "Dryer Vent Cleaner Kit",
       "query": "dryer vent cleaner kit",
-      "attentionScore": 76,
+      "attentionScore": 77.9,
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 44,
         "mentionsLast7Days": 1,
-        "mentionsLast30Days": 2,
+        "mentionsLast30Days": 3,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -131,10 +131,10 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ05Qa2llTEZ1cS0wSGNreGNvQUNOd3Q0WUh1SHFFN295S2dyTzBFOWllOEVacXB0Q2w1WlRsZFpaWFZxX2RRTHR3SUJObHU1cVoyekg2eFRRWWg5eGoyRXdqT2R2TVgwdVhSRVprTl9KaVVQZnlRS2NaUDRvc1hpUXlxT3U2QjUzZERv?oc=5"
           },
           {
-            "title": "Dryer fires are a major household hazard. This 'must-have' vent cleaner helps prevent them — it's under $20 - Yahoo Lifestyle Canada",
+            "title": "It's Time To Clean Your Dryer Vent, And This Tool Can Help - Yahoo",
             "source": "Google News",
-            "publishedAt": "2026-08-11T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHlsSk1uanVvSjRscmNoSkxIZVVMZjlsMmFDaXc3VEpUUzBjd1d2UGlwRnRuSE9XNXhvVXhQUW9tOXdEU1BjUFFFU0Jrc19mTFZzbTcxLTV5bzFIaUx5RU1YMGZEZFVQTUlyUWR4U1NWVWZsNUZQbk9UWjhMaktnb19LNFJ5bVcyMWM2b3F5S3FnLWROQ1IwTzhHZUgydUhwb2hPRlpFQUo5ZjFTMVVLTzFsYmluWGNvNkZRSHB1bThZX0NzX0JVMnNfNWJRVUY5Y2ZCLUV0bGJqTW8?oc=5"
+            "publishedAt": "2026-11-10T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVY1Y0dWUGNUQUpRWnBKYXMtS29DMk9FNDFOd1FuMzVLWU5PaThCaWZMbmQ0X2Ezalkyc20yTGNoYmxyTnI5VjBzbjRFM0x2cnMtQ1lBMlF3N21KVjhLTUhnUWpIcGtJZUJQQ1I2NmhfeDg1NF9ZOFF2dVUycTlRVC1sNzRFSElpQ2l2OFNhRXRZQmtJMVNnRFoybHRMbmc?oc=5"
           },
           {
             "title": "The Best Dryer Vent Cleaning Kits of 2026, Tested By Experts - BobVila.com",
@@ -143,10 +143,10 @@
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YY1R3S1Vab08tdnA5S2FGUWV6TVVqTDhKQnpGQzVKdlhpZ19WVTM1WnVYRkZKV1VqWFBWcXVVbFJ0OFpVRW5DVVMzNGVWRWhMVEpyUEd1NzFnNVlHb3dGMTVzZVQtNU5tUlVtSm4tNVo?oc=5"
           },
           {
-            "title": "Sealegend Dryer Vent Cleaning Vacuum Hose Review: My Dryer Is So Much Cleaner Now - Dengarden",
+            "title": "Dryer fires are a major household hazard. This 'must-have' vent cleaner helps prevent them — it's under $20 - Yahoo Lifestyle Canada",
             "source": "Google News",
-            "publishedAt": "2026-01-27T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREpad2RpUUhyM2tUcEROY21oU3JNOVMxaTJXMzUtb25YY3ZJd08wdXpDRzh5RTVlT3I4YzVHQWhSQXowTF9CaEY1cWhQWC16NVdQa19hNjByeXV5OGtsazZ5aE9LeWRBSjJfTFNYREd5dHQtS2phWUo4bnlfaF92U1h0ZlQxQVdrVWdEa3F0WGFfWFZINWI3ajNONHQxV1N3M0UzY0RxXzItRnBaVWJyMVljVXdFRGZpc0E?oc=5"
+            "publishedAt": "2026-08-11T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHlsSk1uanVvSjRscmNoSkxIZVVMZjlsMmFDaXc3VEpUUzBjd1d2UGlwRnRuSE9XNXhvVXhQUW9tOXdEU1BjUFFFU0Jrc19mTFZzbTcxLTV5bzFIaUx5RU1YMGZEZFVQTUlyUWR4U1NWVWZsNUZQbk9UWjhMaktnb19LNFJ5bVcyMWM2b3F5S3FnLWROQ1IwTzhHZUgydUhwb2hPRlpFQUo5ZjFTMVVLTzFsYmluWGNvNkZRSHB1bThZX0NzX0JVMnNfNWJRVUY5Y2ZCLUV0bGJqTW8?oc=5"
           }
         ]
       },
@@ -168,7 +168,7 @@
       "attentionScore": 71.3,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 28,
+        "publicMentions": 30,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 4,
         "sourcesAvailable": [
@@ -185,7 +185,7 @@
           {
             "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $7 - Real Simple",
             "source": "Google News",
-            "publishedAt": "2026-11-22T00:30:00.000Z",
+            "publishedAt": "2026-11-21T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2pCRDJTYW0xSXZoTjZNS2hDRlNKaFVyMEZxOC03UDUwTWlEUF9Xb2I1WnRSZElkOU1WT3dzQkw1aS1tZ0R3dE1GcVFWbHA0TV9YbFh2Q3ZhOWVmazVoVFp6QVVJWXpRZ0x6djN1R0JsYnJ1MExEVC1HZV9Hc2ctREljQQ?oc=5"
           },
           {
@@ -217,10 +217,10 @@
       "slug": "appliance-cord-organizer",
       "name": "Appliance Cord Organizer",
       "query": "appliance cord organizer",
-      "attentionScore": 39.9,
+      "attentionScore": 38.1,
       "attentionLabel": "research",
       "evidence": {
-        "publicMentions": 10,
+        "publicMentions": 9,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 1,
         "sourcesAvailable": [
@@ -269,10 +269,10 @@
       "slug": "bottle-brush-set",
       "name": "Bottle Brush Cleaning Set",
       "query": "bottle brush cleaning set",
-      "attentionScore": 31.8,
+      "attentionScore": 33.6,
       "attentionLabel": "low-signal",
       "evidence": {
-        "publicMentions": 6,
+        "publicMentions": 7,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
@@ -287,10 +287,10 @@
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wVjR3S25uUmxHS180VmRZaHUzN3diM2EtZ29mYW1KTTJKX3BBSWlxOS1MZmtVSExfS1V5S2dCUFdjWDFnZW9FRjAyTTMtc0NKS1R3ZzFySGIzWVhkbll4NGhNV3lCMTg4VUN4YUh4elBKZUwwOUh2YQ?oc=5"
           },
           {
-            "title": "10 best bottle brushes to keep your water bottles squeaky clean - Fox 59",
+            "title": "10 best bottle brushes to keep your water bottles squeaky clean - WTNH.com",
             "source": "Google News",
             "publishedAt": "2023-03-09T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1llbmpyNi03cWFxUkZCMjVpbXM2emNVeGtQRC1vUWZveWxHZU5pWTBZb2hIQmhZeXlOdVlIblpob0JHSE1ra1NocUlJNUdOS0Q4ME5WRFhPbExLUEdUWm1OODU5eWFDZUQzSDZrbm9BVVdBRV9VQ2pIYnpvS1FrUWNSSUIyV1Z1WFFzdVI1V2NZTUFnd2FpYXQ4c1pMQjAzVG5DcVRRR3d1MHB6LUNhREpXQ1VlRW5kNTFRWE12ZmVmY0FTejlkTlNXd09wUnNPTHfSAdcBQVVfeXFMT1BCSVV5aXpOTXJoYklKY1FzdzlCS1dqYmx2cjVabFRpcHoyQkJwT2x1XzlDNmlJUXhZRW0wSzl1NGV3ZDhqbVd1UjRBd3h0Ym40dTNzWWFubU9QRW9yUVpBbVFmOVQzRGtwQ0RxYm41S0xoeVJQMkcxSGZzZzB3S0haY2Q4VXEzek9GWXRtWGo5TFZVT19XODgwdVhSMHdGaUN1akRtRV9tSU9SaklQaGdlWDhZLVJkOXBjbk5vTVlBZUZ4NjNyX3U1c1BNMHJKQ29XWW9JRjg?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQelpvZzNjSEN2SmhEYUpQbVMwRGtCS0hyRUdEczd2YTZGOUN6SzZWbWt4dGZYS2tkM0tuR0RuVndfTVhfb2ZieERCbjhMLWx1VEJNZ3BueE90R2VyWkFDa0s1SHN3RXlsY3ZycWJTRFNBVVhEcklwTERIQzNLeUNQN05tcjR0bWlUdGpWMjVsY2xSTDFGcFBzMEtNTzVxd284Vi1ZRGt6a0FjSDZFVC1uNEtFQzM5MmNydVdodUQyY014Q0xPa2F1aFh1SU5kUVV1cmswajFB0gHbAUFVX3lxTE8zNndxRGlSLWV2Zm0tT1JDSDNJS3V4UHZrQXFNenltekdfMm4zaHo5emJFRGNrZW1QczhDM2NzZGtJNTZIUTd3QmVkZUpISHpXOEZwcnctNzdMbUZxMHpUenhGa001ZXZWOUVCWWhuTFBVamhoeklUdDR6SjNTWmt0Y3NRS0g5VEhPb2lqY3dvelhncjZ4c1dqbWU4V2dSejE4N0tuU01MVkRiWnBLSC1scEloTW9KMV9HcWNHb0hKNDctZXBWWUIwR2Z2N3p2ODRPa0tKLUZUTU1LRQ?oc=5"
           },
           {
             "title": "These 19 Award-Winning Products Will Help Keep Your Baby Nourished and Fed - Parents",
