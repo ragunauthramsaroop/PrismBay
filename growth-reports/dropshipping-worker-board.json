@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T03:40:42.935Z",
+  "generatedAt": "2026-12-02T21:38:19.424Z",
   "researchCandidates": 12,
   "publishedResearchSignals": 12,
   "verifiedCJStatus": {
-    "checkedAt": "2026-12-01T22:43:03.045Z",
+    "checkedAt": "2026-12-02T21:38:17.292Z",
     "validSupplierMatches": 0,
     "variantStock": 0,
     "freightEstimates": 0,
@@ -25,7 +25,7 @@
       "action": "Investigate specific catalog SKUs, incorrect product matches and incomplete stock evidence.",
       "state": "review_required",
       "executionMode": "scheduled_cj_and_manual_review",
-      "candidateCount": 6,
+      "candidateCount": 3,
       "blockers": [
         {
           "slug": "travel-packing-cubes",
@@ -43,27 +43,6 @@
         },
         {
           "slug": "dryer-vent-cleaner-kit",
-          "status": "supplier_account_reactivation_required",
-          "sku": null,
-          "shippingDiagnostic": null,
-          "zeroPricedMethods": 0
-        },
-        {
-          "slug": "scrubber",
-          "status": "supplier_account_reactivation_required",
-          "sku": null,
-          "shippingDiagnostic": null,
-          "zeroPricedMethods": 0
-        },
-        {
-          "slug": "pethair",
-          "status": "supplier_account_reactivation_required",
-          "sku": null,
-          "shippingDiagnostic": null,
-          "zeroPricedMethods": 0
-        },
-        {
-          "slug": "crevice",
           "status": "supplier_account_reactivation_required",
           "sku": null,
           "shippingDiagnostic": null,
