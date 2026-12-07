@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:40:33.788Z",
+  "updatedAt": "2026-12-07T14:16:42.679Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -13,13 +13,19 @@
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 101,
-        "mentionsLast7Days": 4,
-        "mentionsLast30Days": 12,
+        "mentionsLast7Days": 6,
+        "mentionsLast30Days": 15,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
         ],
         "sampleSignals": [
+          {
+            "title": "Save $15 on the Black+Decker Dust Buster handheld vacuum at Amazon and get it before Christmas - Mashable",
+            "source": "Google News",
+            "publishedAt": "2026-12-07T11:38:16.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFJ0YkZmNHBianQzUmNNSDhfdkdxT2RhRUw2dDNjZ2JNelAyc2xoLUNOcTdINGlwREpCUmpUVEc5dFB0ZkM0cHFCeEVFRWVoSkRPMkUwUDJmc2s5TnN1OElBUXZqdDhUWTA3alp6VEwzdkkxb3dfMnV2bkxrVGFLdElLVQ?oc=5"
+          },
           {
             "title": "Handheld Vacuums For Quick Messes, From $32 On Amazon - Southern Living",
             "source": "Google News",
@@ -27,22 +33,16 @@
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3NOQ3hoTlRIdWpVdlgzRXB1ZWhUbW5PUnUxUXFITUh1aWZBWXh4djdBV3JfaHFfSU1vRjVCWDN2VW0zNGE2NlZsMjdpT1FPLXhKNGRLV3JUdjVfSmE1cEZLQ0UyNEMzLUdTd3ZuSzVrbjZMdDNfUTY5cTQ2MEV1dHV6T2pPRUtzYXE0bjk5VEFZbzRjRXZvT1FJYmdJa0tF?oc=5"
           },
           {
-            "title": "Ring in the holidays with a clean home. Here are the best Cyber Monday vacuum deals | CNN Underscored - CNN",
+            "title": "Best Handheld Vacuums in 2026 - CNET",
             "source": "Google News",
-            "publishedAt": "2026-12-01T15:55:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUxHWk91S04yZWF5X25lWXhwYmd2RlBFR09XZHIteXZ2Y3JRYVB6eTNLWXVmZm5GakNENEl6ZVExa0tOZmhMdGFERncwUFE3OGhyNWJTWktlTkdneFlTQlQ0bEt2YU95c0JCVmJYQklxb3NtSFJXdm1vS2hVNjRyUksyM3k?oc=5"
+            "publishedAt": "2026-12-03T22:58:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hcVZVWng1SFh4LXFFRjVETWRVY05yX3BXczV1ZXdnSmhNeUdPeWdFU2ppV3pMend2WjEyS1RqMDJiSWJIbHhJSk1Tajlra19hNGRuUVVfS2c0UkljdjdiNUtnX2xZalNMMDdSZEdHc2ZMZUxXVEttQQ?oc=5"
           },
           {
             "title": "This ‘Small but Mighty’ Handheld Vacuum Sucks Up Debris ‘Effortlessly’ — It’s Just $34 at Amazon Today - People.com",
             "source": "Google News",
-            "publishedAt": "2026-11-28T02:45:00.000Z",
+            "publishedAt": "2026-11-27T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkxxU0ZmSzhiU0djUzJuZFMwSTg2MnVqQXRtM2otVDZaVUxpT09ZaG1xRFdpc2FxMFEtdnpGcmxzMmJ0NVVtR3RGWVZaRktVZFcyXzNGVWlrcHdkcTJRa3BCWWgyU3lwTUlvTHUtNXNOUy1XY0cyYUdCVW5SdGtQOFBwaw?oc=5"
-          },
-          {
-            "title": "Amazon just slashed the price of a 'small but mighty' $300 Bissell vacuum to $180 —plus 19 more early Black Friday vacuum deals on Shark, Dyson and more - Yahoo Lifestyle Canada",
-            "source": "Google News",
-            "publishedAt": "2026-11-17T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMjZhUU9BUlczekFKN1g3MzRic0sxaGlYeWxrNUNLeXdXVUlLY1hoUXI1bm5WamlTdDZZa0ZyT0t4Qy1TelV1MzJaaVR1TXM4NXo0NnV0N29uZFF4MFNoNE9HQ0FMRkZXUF92UGNRaDk3S05zY2QwSWp4NHo0M0NoRDY2RDdjUnFmQXZwN3NBYXZMVzN3Q2Vzc05jTlVFMzYtX0U4WlhjWHF0cGJzVkNSU1dhazhmLWxWbm1DcWd1UnJjV2dlVXBYRFZEM0lmLXdmb0ppOE1DR082RVBMNWVub2Y0a3RWZ0pSa3pzVE5JbERvMVRIaVNNUEN1OElKeWRfR1ZQcUFFeDNwamtJUXF3Z0wtbHcta2s?oc=5"
           }
         ]
       },
@@ -61,12 +61,12 @@
       "slug": "roll-up-dish-rack",
       "name": "Roll-Up Dish Drying Rack",
       "query": "roll up dish drying rack",
-      "attentionScore": 73,
+      "attentionScore": 74.9,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 29,
+        "publicMentions": 31,
         "mentionsLast7Days": 0,
-        "mentionsLast30Days": 4,
+        "mentionsLast30Days": 5,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -125,10 +125,10 @@
         ],
         "sampleSignals": [
           {
-            "title": "Dryer fires are a major household hazard. This 'must-have' vent cleaner helps prevent them — it's under $20 - Yahoo Lifestyle Canada",
+            "title": "It's Time To Clean Your Dryer Vent, And This Tool Can Help - Yahoo",
             "source": "Google News",
-            "publishedAt": "2026-08-11T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHlsSk1uanVvSjRscmNoSkxIZVVMZjlsMmFDaXc3VEpUUzBjd1d2UGlwRnRuSE9XNXhvVXhQUW9tOXdEU1BjUFFFU0Jrc19mTFZzbTcxLTV5bzFIaUx5RU1YMGZEZFVQTUlyUWR4U1NWVWZsNUZQbk9UWjhMaktnb19LNFJ5bVcyMWM2b3F5S3FnLWROQ1IwTzhHZUgydUhwb2hPRlpFQUo5ZjFTMVVLTzFsYmluWGNvNkZRSHB1bThZX0NzX0JVMnNfNWJRVUY5Y2ZCLUV0bGJqTW8?oc=5"
+            "publishedAt": "2026-11-10T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVY1Y0dWUGNUQUpRWnBKYXMtS29DMk9FNDFOd1FuMzVLWU5PaThCaWZMbmQ0X2Ezalkyc20yTGNoYmxyTnI5VjBzbjRFM0x2cnMtQ1lBMlF3N21KVjhLTUhnUWpIcGtJZUJQQ1I2NmhfeDg1NF9ZOFF2dVUycTlRVC1sNzRFSElpQ2l2OFNhRXRZQmtJMVNnRFoybHRMbmc?oc=5"
           },
           {
             "title": "The Best Dryer Vent Cleaning Kits of 2026, Tested By Experts - BobVila.com",
@@ -143,10 +143,10 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ05Qa2llTEZ1cS0wSGNreGNvQUNOd3Q0WUh1SHFFN295S2dyTzBFOWllOEVacXB0Q2w1WlRsZFpaWFZxX2RRTHR3SUJObHU1cVoyekg2eFRRWWg5eGoyRXdqT2R2TVgwdVhSRVprTl9KaVVQZnlRS2NaUDRvc1hpUXlxT3U2QjUzZERv?oc=5"
           },
           {
-            "title": "It's Time To Clean Your Dryer Vent, And This Tool Can Help - Yahoo",
+            "title": "Dryer fires are a major household hazard. This 'must-have' vent cleaner helps prevent them — it's under $20 - Yahoo Lifestyle Canada",
             "source": "Google News",
-            "publishedAt": "2026-11-10T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVY1Y0dWUGNUQUpRWnBKYXMtS29DMk9FNDFOd1FuMzVLWU5PaThCaWZMbmQ0X2Ezalkyc20yTGNoYmxyTnI5VjBzbjRFM0x2cnMtQ1lBMlF3N21KVjhLTUhnUWpIcGtJZUJQQ1I2NmhfeDg1NF9ZOFF2dVUycTlRVC1sNzRFSElpQ2l2OFNhRXRZQmtJMVNnRFoybHRMbmc?oc=5"
+            "publishedAt": "2026-08-11T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHlsSk1uanVvSjRscmNoSkxIZVVMZjlsMmFDaXc3VEpUUzBjd1d2UGlwRnRuSE9XNXhvVXhQUW9tOXdEU1BjUFFFU0Jrc19mTFZzbTcxLTV5bzFIaUx5RU1YMGZEZFVQTUlyUWR4U1NWVWZsNUZQbk9UWjhMaktnb19LNFJ5bVcyMWM2b3F5S3FnLWROQ1IwTzhHZUgydUhwb2hPRlpFQUo5ZjFTMVVLTzFsYmluWGNvNkZRSHB1bThZX0NzX0JVMnNfNWJRVUY5Y2ZCLUV0bGJqTW8?oc=5"
           }
         ]
       },
@@ -168,7 +168,7 @@
       "attentionScore": 71.3,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 32,
+        "publicMentions": 31,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 4,
         "sourcesAvailable": [
@@ -214,6 +214,58 @@
       "rank": 4
     },
     {
+      "slug": "bottle-brush-set",
+      "name": "Bottle Brush Cleaning Set",
+      "query": "bottle brush cleaning set",
+      "attentionScore": 39.2,
+      "attentionLabel": "research",
+      "evidence": {
+        "publicMentions": 7,
+        "mentionsLast7Days": 1,
+        "mentionsLast30Days": 1,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "Keep Your Water Bottle Super Clean This Summer With Our Favorite Cleaning Brushes - The Spruce",
+            "source": "Google News",
+            "publishedAt": "2026-05-22T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wVjR3S25uUmxHS180VmRZaHUzN3diM2EtZ29mYW1KTTJKX3BBSWlxOS1MZmtVSExfS1V5S2dCUFdjWDFnZW9FRjAyTTMtc0NKS1R3ZzFySGIzWVhkbll4NGhNV3lCMTg4VUN4YUh4elBKZUwwOUh2YQ?oc=5"
+          },
+          {
+            "title": "10 best bottle brushes to keep your water bottles squeaky clean - Fox 59",
+            "source": "Google News",
+            "publishedAt": "2023-03-09T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1llbmpyNi03cWFxUkZCMjVpbXM2emNVeGtQRC1vUWZveWxHZU5pWTBZb2hIQmhZeXlOdVlIblpob0JHSE1ra1NocUlJNUdOS0Q4ME5WRFhPbExLUEdUWm1OODU5eWFDZUQzSDZrbm9BVVdBRV9VQ2pIYnpvS1FrUWNSSUIyV1Z1WFFzdVI1V2NZTUFnd2FpYXQ4c1pMQjAzVG5DcVRRR3d1MHB6LUNhREpXQ1VlRW5kNTFRWE12ZmVmY0FTejlkTlNXd09wUnNPTHfSAdcBQVVfeXFMT1BCSVV5aXpOTXJoYklKY1FzdzlCS1dqYmx2cjVabFRpcHoyQkJwT2x1XzlDNmlJUXhZRW0wSzl1NGV3ZDhqbVd1UjRBd3h0Ym40dTNzWWFubU9QRW9yUVpBbVFmOVQzRGtwQ0RxYm41S0xoeVJQMkcxSGZzZzB3S0haY2Q4VXEzek9GWXRtWGo5TFZVT19XODgwdVhSMHdGaUN1akRtRV9tSU9SaklQaGdlWDhZLVJkOXBjbk5vTVlBZUZ4NjNyX3U1c1BNMHJKQ29XWW9JRjg?oc=5"
+          },
+          {
+            "title": "Cool things with near-perfect Amazon reviews that are under-the-radar - Mic",
+            "source": "Google News",
+            "publishedAt": "2024-05-07T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3l0eWpVTG12TXJMQXJJc1ppYWhONkVRSUlfLVVla2FNaWowYXpUSHF0NkxjRXItZDVCck12emZtLXMwR0tmZEVzT01kVTQ3bnlMWkxOZlptM095TkppNU5wbXNaWlBYQWs5VEgteXRGTjZ4SEhGV1Q4dC10a3dXWldKdmE5V24xWGJNYmIxaXRHZE5uOXNjSzB4WmZIOUk?oc=5"
+          },
+          {
+            "title": "These 19 Award-Winning Products Will Help Keep Your Baby Nourished and Fed - Parents",
+            "source": "Google News",
+            "publishedAt": "2026-04-07T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVDlIY3NTbzNFWlY3Wm1XNF95cktMX2ZDckhFNlJ0UEdudUEzbDEzSlo4MHpqc0pMUmxYZm9uWU5BNkVBUG1xblhkcm1fMm9jX1ZSeUQ4OFFDUWJHbUNoclBVNDFKRmt2NWFDZ204eWhLQU5FR0xJSFJpZWxwT3M?oc=5"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 5
+    },
+    {
       "slug": "appliance-cord-organizer",
       "name": "Appliance Cord Organizer",
       "query": "appliance cord organizer",
@@ -247,62 +299,10 @@
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VHZmbDExRHlEdnRBa2RmWUI3REc1RUkyX05RWlB1QWlQVWVVVjZIbzlRMXY5Qm9UaDlOZDlHNF8tcXIzNzlWMFFxN0dDeXAyMGYwNmNVVnB5UWh0WnBEN2MxR1RWc2hnZTdpc1l5cw?oc=5"
           },
           {
-            "title": "I Can’t Face Cooking Breakfast in Summer – This $30-off XL Nutribullet Makes Smoothies Fast to Help Me Get Through Heatwave Mornings - Homes and Gardens",
+            "title": "The 7 Best Under‑Cabinet Lighting Options for Bright, Functional Kitchens - The Spruce",
             "source": "Google News",
-            "publishedAt": "2026-06-24T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSm5KM0EzSkFyYlF6M0o3bGloWXFUMzZGZkxxbHZIU2FObkk0Vk9XVWp0Zk03OXpVMWFtN3VmdlktR2ZrTnRnWnhfLVR5a2hwNWEwdWsyb0EyUjlLRURQMnh1SWZDVEVoX3RnZU9qMkdnWk9BdHU1QWNweFpoWWZGcEhmb0dva1luVDFrWnNuVXlucVBwR0wtelBEa2Fzdw?oc=5"
-          }
-        ]
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 5
-    },
-    {
-      "slug": "bottle-brush-set",
-      "name": "Bottle Brush Cleaning Set",
-      "query": "bottle brush cleaning set",
-      "attentionScore": 33.6,
-      "attentionLabel": "low-signal",
-      "evidence": {
-        "publicMentions": 7,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 0,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": [
-          {
-            "title": "Keep Your Water Bottle Super Clean This Summer With Our Favorite Cleaning Brushes - The Spruce",
-            "source": "Google News",
-            "publishedAt": "2026-05-22T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wVjR3S25uUmxHS180VmRZaHUzN3diM2EtZ29mYW1KTTJKX3BBSWlxOS1MZmtVSExfS1V5S2dCUFdjWDFnZW9FRjAyTTMtc0NKS1R3ZzFySGIzWVhkbll4NGhNV3lCMTg4VUN4YUh4elBKZUwwOUh2YQ?oc=5"
-          },
-          {
-            "title": "10 best bottle brushes to keep your water bottles squeaky clean - Fox 59",
-            "source": "Google News",
-            "publishedAt": "2023-03-09T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1llbmpyNi03cWFxUkZCMjVpbXM2emNVeGtQRC1vUWZveWxHZU5pWTBZb2hIQmhZeXlOdVlIblpob0JHSE1ra1NocUlJNUdOS0Q4ME5WRFhPbExLUEdUWm1OODU5eWFDZUQzSDZrbm9BVVdBRV9VQ2pIYnpvS1FrUWNSSUIyV1Z1WFFzdVI1V2NZTUFnd2FpYXQ4c1pMQjAzVG5DcVRRR3d1MHB6LUNhREpXQ1VlRW5kNTFRWE12ZmVmY0FTejlkTlNXd09wUnNPTHfSAdcBQVVfeXFMT1BCSVV5aXpOTXJoYklKY1FzdzlCS1dqYmx2cjVabFRpcHoyQkJwT2x1XzlDNmlJUXhZRW0wSzl1NGV3ZDhqbVd1UjRBd3h0Ym40dTNzWWFubU9QRW9yUVpBbVFmOVQzRGtwQ0RxYm41S0xoeVJQMkcxSGZzZzB3S0haY2Q4VXEzek9GWXRtWGo5TFZVT19XODgwdVhSMHdGaUN1akRtRV9tSU9SaklQaGdlWDhZLVJkOXBjbk5vTVlBZUZ4NjNyX3U1c1BNMHJKQ29XWW9JRjg?oc=5"
-          },
-          {
-            "title": "These 19 Award-Winning Products Will Help Keep Your Baby Nourished and Fed - Parents",
-            "source": "Google News",
-            "publishedAt": "2026-04-07T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVDlIY3NTbzNFWlY3Wm1XNF95cktMX2ZDckhFNlJ0UEdudUEzbDEzSlo4MHpqc0pMUmxYZm9uWU5BNkVBUG1xblhkcm1fMm9jX1ZSeUQ4OFFDUWJHbUNoclBVNDFKRmt2NWFDZ204eWhLQU5FR0xJSFJpZWxwT3M?oc=5"
-          },
-          {
-            "title": "Cool things with near-perfect Amazon reviews that are under-the-radar - Mic",
-            "source": "Google News",
-            "publishedAt": "2024-05-07T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3l0eWpVTG12TXJMQXJJc1ppYWhONkVRSUlfLVVla2FNaWowYXpUSHF0NkxjRXItZDVCck12emZtLXMwR0tmZEVzT01kVTQ3bnlMWkxOZlptM095TkppNU5wbXNaWlBYQWs5VEgteXRGTjZ4SEhGV1Q4dC10a3dXWldKdmE5V24xWGJNYmIxaXRHZE5uOXNjSzB4WmZIOUk?oc=5"
+            "publishedAt": "2026-08-14T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fUDFObWNzQ29yWnJsRkw0OW01ZmxNbm1pbGVVZEh6MEZfRFZaWUlfdFgza0RFM2xSWXYwdndIZmRGcmNNZ3RSM0RkWXdsdmw1blNkUl9HTFltVXYxQ2dCaUNVYnREeUJtTU9sSDRB?oc=5"
           }
         ]
       },
