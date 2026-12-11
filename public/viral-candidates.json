@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:58:08.646Z",
+  "updatedAt": "2026-12-11T20:10:56.856Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -13,13 +13,19 @@
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 101,
-        "mentionsLast7Days": 9,
-        "mentionsLast30Days": 17,
+        "mentionsLast7Days": 7,
+        "mentionsLast30Days": 16,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
         ],
         "sampleSignals": [
+          {
+            "title": "Today’s Best Deals on Accessories and Essentials: Canada & US (December 11) - Drive Tesla Canada",
+            "source": "Google News",
+            "publishedAt": "2026-12-11T15:46:18.000Z",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRUlkdlRPd3FDSjNaVWlVM2Jvd2JEUXBGOGg3d29xVWExZ3FQdEhyN29NNE9fMWFvTXAtUlo2Z1VzdXRaRGJiVVQ0bEt3RzlVaFVqMFNhdGp4OF9ieFFYNnAzOWdkcTltN2NGbTlpblpIeGdyZ0lPZTQ2alAxX1M0NHVqdURya3pMaEtqdUxfZw?oc=5"
+          },
           {
             "title": "Handheld Vacuums For Quick Messes, From $32 On Amazon - Southern Living",
             "source": "Google News",
@@ -35,14 +41,8 @@
           {
             "title": "Save $15 on the Black+Decker Dust Buster handheld vacuum at Amazon and get it before Christmas - Mashable",
             "source": "Google News",
-            "publishedAt": "2026-12-07T11:33:31.000Z",
+            "publishedAt": "2026-12-07T11:38:16.000Z",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFJ0YkZmNHBianQzUmNNSDhfdkdxT2RhRUw2dDNjZ2JNelAyc2xoLUNOcTdINGlwREpCUmpUVEc5dFB0ZkM0cHFCeEVFRWVoSkRPMkUwUDJmc2s5TnN1OElBUXZqdDhUWTA3alp6VEwzdkkxb3dfMnV2bkxrVGFLdElLVQ?oc=5"
-          },
-          {
-            "title": "This ‘Small but Mighty’ Handheld Vacuum Sucks Up Debris ‘Effortlessly’ — It’s Just $34 at Amazon Today - People.com",
-            "source": "Google News",
-            "publishedAt": "2026-11-27T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkxxU0ZmSzhiU0djUzJuZFMwSTg2MnVqQXRtM2otVDZaVUxpT09ZaG1xRFdpc2FxMFEtdnpGcmxzMmJ0NVVtR3RGWVZaRktVZFcyXzNGVWlrcHdkcTJRa3BCWWgyU3lwTUlvTHUtNXNOUy1XY0cyYUdCVW5SdGtQOFBwaw?oc=5"
           }
         ]
       },
@@ -64,7 +64,7 @@
       "attentionScore": 78.6,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 29,
+        "publicMentions": 28,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 5,
         "sourcesAvailable": [
@@ -79,6 +79,12 @@
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
           },
           {
+            "title": "We Tested 39 Dish Racks and Finally Found the Answer to Icky Sink Puddles - Food & Wine",
+            "source": "Google News",
+            "publishedAt": "2026-10-23T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUGNuSC1rX1FtUnpfZkRteUstbTBIalRVdzA3Q2JTX3FKSDNMcVJLUmVfU0Z3Mk1tSFhmbGpxZzMyRnRvYlNCLTRZS0FyNEJvWkdTUktsQU5MMGxKbVViOQ?oc=5"
+          },
+          {
             "title": "9 Genius Amazon Home Finds Under $15 You Should’ve Bought Ages Ago - Real Simple",
             "source": "Google News",
             "publishedAt": "2026-12-08T13:30:00.000Z",
@@ -89,12 +95,6 @@
             "source": "Google News",
             "publishedAt": "2026-09-17T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNGhfekNqcklvNmFnN1NuTWVuWFJwLW5TWkxqakRXZVQxNk8yTlhWaGtubTRIT094Y09uNS16TFJoeGFJZ0VPYkVMNnpuRElpXzRjNVRQVG5JQWkzT0hBMnhfcm9FaF9M?oc=5"
-          },
-          {
-            "title": "We Tested 39 Dish Racks and Finally Found the Answer to Icky Sink Puddles - Food & Wine",
-            "source": "Google News",
-            "publishedAt": "2026-10-23T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUGNuSC1rX1FtUnpfZkRteUstbTBIalRVdzA3Q2JTX3FKSDNMcVJLUmVfU0Z3Mk1tSFhmbGpxZzMyRnRvYlNCLTRZS0FyNEJvWkdTUktsQU5MMGxKbVViOQ?oc=5"
           }
         ]
       },
@@ -113,28 +113,28 @@
       "slug": "hanging-closet-organizer",
       "name": "Hanging Closet Organizer",
       "query": "hanging closet organizer",
-      "attentionScore": 71.3,
+      "attentionScore": 73.1,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 31,
+        "publicMentions": 33,
         "mentionsLast7Days": 0,
-        "mentionsLast30Days": 4,
+        "mentionsLast30Days": 5,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
         ],
         "sampleSignals": [
           {
-            "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
-            "source": "Google News",
-            "publishedAt": "2026-07-12T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFp5N1QwRWRBSlduLVVKYUtGSWFaLXZWWnB3RGVZQ1VFVGotVkdhMWhKMTBxQ3JnVHpJVGJJd0FmYW5NcWgxdlhmM0MtMDNSZkVNa1BMZVdGTjlQSW5ET1paa2p6cFRtWVFMWHpna1ZjdlIzVzI0VnJfdHhJckhvY2RzaFpvZVFSQUE?oc=5"
-          },
-          {
             "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $7 - Real Simple",
             "source": "Google News",
             "publishedAt": "2026-11-21T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2pCRDJTYW0xSXZoTjZNS2hDRlNKaFVyMEZxOC03UDUwTWlEUF9Xb2I1WnRSZElkOU1WT3dzQkw1aS1tZ0R3dE1GcVFWbHA0TV9YbFh2Q3ZhOWVmazVoVFp6QVVJWXpRZ0x6djN1R0JsYnJ1MExEVC1HZV9Hc2ctREljQQ?oc=5"
+          },
+          {
+            "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Parade Magazine",
+            "source": "Google News",
+            "publishedAt": "2026-10-08T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
           },
           {
             "title": "I’m Overhauling My Storage with This Hack That Keeps Shoppers’ Closets ‘Neat and Organized’ for $7 Apiece - People.com",
@@ -143,10 +143,10 @@
             "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uelFOQnplWGhuT1RVTzB2QXZkTFZ6ekh5bF9Ma0RZMVZSQjRGOWZzazhSOVExblg5SnhWM2RWWkhrbmMxeE9mLTFyQXZFTVZSYWwyUTBYZDNSY1VQVHUzWlZrZi1ySDFSTVpHMnRvV19MdVJZNklRa0Fn?oc=5"
           },
           {
-            "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Parade Magazine",
+            "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
             "source": "Google News",
-            "publishedAt": "2026-10-08T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
+            "publishedAt": "2026-07-12T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFp5N1QwRWRBSlduLVVKYUtGSWFaLXZWWnB3RGVZQ1VFVGotVkdhMWhKMTBxQ3JnVHpJVGJJd0FmYW5NcWgxdlhmM0MtMDNSZkVNa1BMZVdGTjlQSW5ET1paa2p6cFRtWVFMWHpna1ZjdlIzVzI0VnJfdHhJckhvY2RzaFpvZVFSQUE?oc=5"
           }
         ]
       },
@@ -168,7 +168,7 @@
       "attentionScore": 70.4,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 45,
+        "publicMentions": 41,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 1,
         "sourcesAvailable": [
@@ -247,10 +247,10 @@
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VHZmbDExRHlEdnRBa2RmWUI3REc1RUkyX05RWlB1QWlQVWVVVjZIbzlRMXY5Qm9UaDlOZDlHNF8tcXIzNzlWMFFxN0dDeXAyMGYwNmNVVnB5UWh0WnBEN2MxR1RWc2hnZTdpc1l5cw?oc=5"
           },
           {
-            "title": "I Can’t Face Cooking Breakfast in Summer – This $30-off XL Nutribullet Makes Smoothies Fast to Help Me Get Through Heatwave Mornings - Homes and Gardens",
+            "title": "The 7 Best Under‑Cabinet Lighting Options for Bright, Functional Kitchens - The Spruce",
             "source": "Google News",
-            "publishedAt": "2026-06-24T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSm5KM0EzSkFyYlF6M0o3bGloWXFUMzZGZkxxbHZIU2FObkk0Vk9XVWp0Zk03OXpVMWFtN3VmdlktR2ZrTnRnWnhfLVR5a2hwNWEwdWsyb0EyUjlLRURQMnh1SWZDVEVoX3RnZU9qMkdnWk9BdHU1QWNweFpoWWZGcEhmb0dva1luVDFrWnNuVXlucVBwR0wtelBEa2Fzdw?oc=5"
+            "publishedAt": "2026-08-14T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fUDFObWNzQ29yWnJsRkw0OW01ZmxNbm1pbGVVZEh6MEZfRFZaWUlfdFgza0RFM2xSWXYwdndIZmRGcmNNZ3RSM0RkWXdsdmw1blNkUl9HTFltVXYxQ2dCaUNVYnREeUJtTU9sSDRB?oc=5"
           }
         ]
       },
@@ -293,16 +293,16 @@
             "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1llbmpyNi03cWFxUkZCMjVpbXM2emNVeGtQRC1vUWZveWxHZU5pWTBZb2hIQmhZeXlOdVlIblpob0JHSE1ra1NocUlJNUdOS0Q4ME5WRFhPbExLUEdUWm1OODU5eWFDZUQzSDZrbm9BVVdBRV9VQ2pIYnpvS1FrUWNSSUIyV1Z1WFFzdVI1V2NZTUFnd2FpYXQ4c1pMQjAzVG5DcVRRR3d1MHB6LUNhREpXQ1VlRW5kNTFRWE12ZmVmY0FTejlkTlNXd09wUnNPTHfSAdcBQVVfeXFMT1BCSVV5aXpOTXJoYklKY1FzdzlCS1dqYmx2cjVabFRpcHoyQkJwT2x1XzlDNmlJUXhZRW0wSzl1NGV3ZDhqbVd1UjRBd3h0Ym40dTNzWWFubU9QRW9yUVpBbVFmOVQzRGtwQ0RxYm41S0xoeVJQMkcxSGZzZzB3S0haY2Q4VXEzek9GWXRtWGo5TFZVT19XODgwdVhSMHdGaUN1akRtRV9tSU9SaklQaGdlWDhZLVJkOXBjbk5vTVlBZUZ4NjNyX3U1c1BNMHJKQ29XWW9JRjg?oc=5"
           },
           {
-            "title": "Cool things with near-perfect Amazon reviews that are under-the-radar - Mic",
-            "source": "Google News",
-            "publishedAt": "2024-05-07T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3l0eWpVTG12TXJMQXJJc1ppYWhONkVRSUlfLVVla2FNaWowYXpUSHF0NkxjRXItZDVCck12emZtLXMwR0tmZEVzT01kVTQ3bnlMWkxOZlptM095TkppNU5wbXNaWlBYQWs5VEgteXRGTjZ4SEhGV1Q4dC10a3dXWldKdmE5V24xWGJNYmIxaXRHZE5uOXNjSzB4WmZIOUk?oc=5"
-          },
-          {
             "title": "These 19 Award-Winning Products Will Help Keep Your Baby Nourished and Fed - Parents",
             "source": "Google News",
             "publishedAt": "2026-04-07T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVDlIY3NTbzNFWlY3Wm1XNF95cktMX2ZDckhFNlJ0UEdudUEzbDEzSlo4MHpqc0pMUmxYZm9uWU5BNkVBUG1xblhkcm1fMm9jX1ZSeUQ4OFFDUWJHbUNoclBVNDFKRmt2NWFDZ204eWhLQU5FR0xJSFJpZWxwT3M?oc=5"
+          },
+          {
+            "title": "Cool things with near-perfect Amazon reviews that are under-the-radar - Mic",
+            "source": "Google News",
+            "publishedAt": "2024-05-07T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3l0eWpVTG12TXJMQXJJc1ppYWhONkVRSUlfLVVla2FNaWowYXpUSHF0NkxjRXItZDVCck12emZtLXMwR0tmZEVzT01kVTQ3bnlMWkxOZlptM095TkppNU5wbXNaWlBYQWs5VEgteXRGTjZ4SEhGV1Q4dC10a3dXWldKdmE5V24xWGJNYmIxaXRHZE5uOXNjSzB4WmZIOUk?oc=5"
           }
         ]
       },
@@ -339,16 +339,16 @@
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUVdwSkIzTnZKUHdURndhczdxcWxHN1JlR2lnOEZKYmdpdUs0NGw2WHlfTjNCUXNDVVh1OWJtTXdnWE9mQUlGSkhFOEo3MTdKcERqSm9tZVhZSmtDd0NDT19QU08yRzRpYVpXSm1ISGk2MU1fbVhtcWx3Y2dEZE9BLVhjak9CNmM?oc=5"
           },
           {
-            "title": "The 49 Coolest Things on Amazon Under $25 - HGTV",
-            "source": "Google News",
-            "publishedAt": "2026-06-16T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSTFKR0lJRW5HVWdxdy1WVjdEZ1pCcENEcFI2WmNSM0Q4c0R0OUsteTd4bzM0LVg4cGd3c2tvcVVnZHpLbmVCZUNiQkpESEc2aDZHUk9hTGhvd0Z5dVFKcVdzWnZiZk5aLXFlbDI2V18tWHpMSndac29R?oc=5"
-          },
-          {
             "title": "Whatever Happened To Wad-Free Bed Sheet Laundry Detangler After Shark Tank Season 13? - House Digest",
             "source": "Google News",
             "publishedAt": "2023-08-28T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZTc29UdU9Vc0U3QmtXY2pJeWx4QlRtYnpqMVZmS1BQaC0tcGlKckFqa2FfVWxDelZUTUhwV2RPNV9YNmNiWXhKbXBmNzAtckFFQXJ5WGZXaHN2WDZVQTNvUVEzLVRDSm9KYmdmUXVReFZCcGo4U19kUHduMDQtbUlwTVpjTDh0Tkt4OXRfSmhZbko0YmgzLTk0WW40ekVad1hzNTBpRWZIcVA5VlFfUThvMURUZUd1akE?oc=5"
+          },
+          {
+            "title": "The 49 Coolest Things on Amazon Under $25 - HGTV",
+            "source": "Google News",
+            "publishedAt": "2026-06-16T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSTFKR0lJRW5HVWdxdy1WVjdEZ1pCcENEcFI2WmNSM0Q4c0R0OUsteTd4bzM0LVg4cGd3c2tvcVVnZHpLbmVCZUNiQkpESEc2aDZHUk9hTGhvd0Z5dVFKcVdzWnZiZk5aLXFlbDI2V18tWHpMSndac29R?oc=5"
           }
         ]
       },
