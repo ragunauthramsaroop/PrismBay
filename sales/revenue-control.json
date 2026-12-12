@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T17:58:29.640Z",
+  "checkedAt": "2026-12-12T07:54:16.398Z",
   "priority": "paid_sales_from_verified_existing_offers",
   "activeOffer": {
-    "slug": "whitepaper",
-    "title": "Executive White Paper & Board Briefing System",
-    "priceUsd": 79,
-    "guideUrl": "https://clean.prismbayai.com/board-briefing-white-paper-template.html?utm_source=github_cloud&utm_medium=owned_educational_content&utm_campaign=organic_whitepaper_83194",
-    "checkoutUrl": "https://buy.stripe.com/bJe7sMgq25hNcCe6SAgnK0s?client_reference_id=owned_content_whitepaper"
+    "slug": "esg",
+    "title": "ESG & Social Performance Operating Pack",
+    "priceUsd": 99,
+    "guideUrl": "https://clean.prismbayai.com/esg-monthly-reporting-template.html?utm_source=github_cloud&utm_medium=owned_educational_content&utm_campaign=organic_esg_83197",
+    "checkoutUrl": "https://buy.stripe.com/4gMeVe8XA5hNfOq2CkgnK0r?client_reference_id=owned_content_esg"
   },
   "positioning": "baseline",
   "commercialEvidence": {
