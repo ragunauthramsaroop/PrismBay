@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:56:29.423Z",
+  "updatedAt": "2026-12-13T04:55:45.877Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -11,7 +11,7 @@
       "signalScore": 80.5,
       "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 93,
+        "publicMentions": 92,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 5,
         "sourcesAvailable": [
@@ -33,16 +33,16 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHdhUGRKUmlMQy1qT2hYWXZISTJDcExWc1hFVkoxQXQ0cldiWUVGTFlnOWNNVDQxS0kwRjg0MTFZaUp3X3M4WDhFUjNJLVRYT201NjNKZlkxWmNIYVd3T1JfSGs3dDFTMXQyUGNEcmVFdUtmSHJwUTduM015VGNYNHl4MFd4TDlRSnJBbw?oc=5"
         },
         {
-          "title": "These electric spin scrubbers clean grout, tubs, and floors with ease - Business Insider",
-          "source": "Google News",
-          "publishedAt": "2026-04-22T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40c3JDUmdvYnFzQW4wNUE0VUdoWVMzUk1MT1VGOTBMbDdIT0tBcU1IbzMwWmNwME5za1ozalNqUWdkVDNMV1d0WUx5YUpOSU9TRGhWR1VVTzktT3VBOXR0d0pQM0hpQVZpU2hRdFN4M3dXRlpiejRwSUlDMA?oc=5"
-        },
-        {
           "title": "I Have a Leg Injury, and This Extendable Spin Scrubber Has Been a Lifesaver in Keeping My Bathroom Spotless - Apartment Therapy",
           "source": "Google News",
           "publishedAt": "2026-09-11T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOF92S3dDMlBWc1ptWEpxX0pxNWd5emtEbHdyMXg4NkxhUWxweGVsR1pGMXotcElFNGQtWldFRkNtUzdRWGE5aFdFNFl3NW5NYVdlbzhJVk9YMUpsLUF0Mkp4MGFfVlVXVll1Qmo5Yl9sRnhrdkJwMVpxRjlNc2NFc0E5NmhQZw?oc=5"
+        },
+        {
+          "title": "These electric spin scrubbers clean grout, tubs, and floors with ease - Business Insider",
+          "source": "Google News",
+          "publishedAt": "2026-04-22T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40c3JDUmdvYnFzQW4wNUE0VUdoWVMzUk1MT1VGOTBMbDdIT0tBcU1IbzMwWmNwME5za1ozalNqUWdkVDNMV1d0WUx5YUpOSU9TRGhWR1VVTzktT3VBOXR0d0pQM0hpQVZpU2hRdFN4M3dXRlpiejRwSUlDMA?oc=5"
         },
         {
           "title": "Yes, You Can Get ‘Excited to Clean’ Your Bathroom with This Back-Saving Electric Scrubber Brush — Shop It for $26 - People.com",
@@ -52,54 +52,6 @@
         }
       ],
       "rank": 1
-    },
-    {
-      "slug": "mattress-vacuum",
-      "name": "Mattress Vacuum",
-      "signalScore": 80.5,
-      "signalLabel": "high-attention",
-      "evidence": {
-        "publicMentions": 111,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 8,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ]
-      },
-      "sampleSignals": [
-        {
-          "title": "Is the viral Feppo mattress vacuum worth it? I put it to the test - Yahoo",
-          "source": "Google News",
-          "publishedAt": "2026-12-03T18:40:58.000Z",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZThiR0dBazFXUUd0TENUa3RYVTBUSFo2RkljRW5TUUFkTU52Qk5fcGRyVFltNmxCRFlzYlFOSVliYWZCRzBiNWV5bUdlT0s3Y2d0c3ZyWTVJbG9vSlIxdm83LWs2ZlcxUFB5bGlaTl9HZnhINTJYMEJqX0ZFSGlSeWRaM0pJdFdLNHJmZXFBMDRGV3pfem9MdHFvd1Ryd3o5ZmRXWXdHTlg?oc=5"
-        },
-        {
-          "title": "Is the viral Feppo mattress vacuum worth it? I put it to the test - USA Today",
-          "source": "Google News",
-          "publishedAt": "2026-12-03T18:40:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzNTLWNyR04tS3RRRzJpYVg3Q1ZuRDEwUkxpd0hCSHI1bmJHUDZRa21IZ2tiU1NoTDF4Y1F4cnk0aVhoR1pPVkFRaG1jWGZvdGx2b0xSUTYzNTYwNndPOTlPcXZUVFd1Vnh3OFlrc2l5OWEtVUxhZzVkeW8xYzUtTnR1VDhjTEhwdXBsc0trbVRHTFUtbGY3cVYyWk5wT1pNSGxLRnNaOUZ5Q1Z1NWVkeXpaVDE4STJweHFBemJlaTlKOG1ia3J2SUtJQ1RhUQ?oc=5"
-        },
-        {
-          "title": "JIMMY BX8 Pro review: A mattress vacuum that earns its spot in the closet - Gadget Flow",
-          "source": "Google News",
-          "publishedAt": "2026-11-26T08:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1taEp3eWFCamxScW1kTFpqRXVrUDN1QmRsekJuSVViM19Gb0o1b3hJUXVFc2pQaEtORUhqTllaWUhLX0syd0dzNlVaMkY1WGdBSTFwRW9fejhfN0k4Q0k0Qk5n?oc=5"
-        },
-        {
-          "title": "Turns out you do need a mattress vacuum — here’s why I love mine - NJ.com",
-          "source": "Google News",
-          "publishedAt": "2026-08-16T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUVHTHVGWkZtVUhlMG1CSUpQUjRzM0dwTWhNem9pM3ppNkRiZjFxZzRCNkVIc0dhd3RUVU4zTU91am9UQVVYcFZsU2k5a1d1WVFFWHBFTHBpUWJaQzc5bEpxR1hUb1AyZW4wVTRRaE94OW1BYU90cUNWZkcwVzlSWW96VzdzYkZuajBkN2JqSjJzNjBkeEtjTUx6QWtmemRvRUhVT21OWmplTkhh0gHAAUFVX3lxTE95S1VXaDg0OFdlMm85aXdBSjN0aHJUTElRWEhEdlhpaWRCMDlnXzVia2p5NFpJZTEwcUZvVGhnNGJzMDR4N0NWamlXS28yMzRiME15aHdsV3RYMWZucGpRTkFVUEZYakZLeEJJR2w4b0Y1NlNOU1ZURVVsTDRyOVN1SHZyRk5COUJNbnFLbExVMEhrNkszREZJcnp3dnVDck5oZXZYMllyRlN5S3NwMmFNU0FkZ0s1YkJ2TE1EZFpYSw?oc=5"
-        },
-        {
-          "title": "Is a Mattress Vacuum the Allergy Solution We’ve Been Needing? I Tested One to Find Out - CNET",
-          "source": "Google News",
-          "publishedAt": "2026-06-27T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmFNWEdvTUxuY1RES2k4bXh1T0U2ci1nTHBJRXVud3F4ekF2NHF4NkF4LTlKR3lRWTNObHBGcjUzOGlLNUlHNXd1dGdOQXBYcEN6QllhNGZyVDFja2h1R3AzX1hIaFk4RUpsZ3JQT05Ga2pkelRscFRTaVJ0NFhyX0c3cVllQzIxTXoyeGhKcTNvLUJuRWNLd0g3Si1mYnRoUjEzZExKZGEtUXlsVlV3dQ?oc=5"
-        }
-      ],
-      "rank": 2
     },
     {
       "slug": "pressure-washer",
@@ -147,17 +99,17 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12V2hOQ2d1Z0xiSU0ySWNYbmpaS0ZaOC1oc3QzazB3WU5oRHcxV1B1RjNhdHFmckxHc0pEdlRFUGQtN2dkUWtoTHZiQWVWSi02ZV9xTElkQ0xTNWw1MjFnakpCT0pkUTliaWh1aGVWN0RUdw?oc=5"
         }
       ],
-      "rank": 3
+      "rank": 2
     },
     {
       "slug": "garment-steamer",
       "name": "Portable Garment Steamer",
-      "signalScore": 62,
-      "signalLabel": "active",
+      "signalScore": 71,
+      "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 23,
+        "publicMentions": 27,
         "mentionsLast7Days": 0,
-        "mentionsLast30Days": 4,
+        "mentionsLast30Days": 6,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -193,6 +145,53 @@
           "source": "Google News",
           "publishedAt": "2024-09-13T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOEltbERZMDMtemlzdFRPSUdTZGFXLVJDTUJpWWZrMGtSLVVFMDlSWWxHS3YzSXpydFhpWUlyTmd5dTYyMTBaMEtuT1VMazI2SUxzQkhSSVZEV0tqTTdzRGhlYlZxWEw5RVhxSkpsS0xsQjA4cFNkX2Jjb1NYem04OTR0TzNnQlZ1WlE?oc=5"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "slug": "mattress-vacuum",
+      "name": "Mattress Vacuum",
+      "signalScore": 46,
+      "signalLabel": "watch",
+      "evidence": {
+        "publicMentions": 12,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 3,
+        "sourcesAvailable": [
+          "Bing News"
+        ]
+      },
+      "sampleSignals": [
+        {
+          "title": "Is the viral Feppo mattress vacuum worth it? I put it to the test",
+          "source": "Bing News",
+          "publishedAt": "2026-12-03T10:41:05.000Z",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e25531fad4be9afe4fe87f8354268&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fis-the-viral-feppo-mattress-vacuum-worth-it-i-put-it-to-the-test%2far-AA2iO4QI&c=293006006783128233&mkt=en-us"
+        },
+        {
+          "title": "Amazon’s mattress vacuum uses UV light and heat to deep clean beds",
+          "source": "Bing News",
+          "publishedAt": "2026-07-31T06:05:00.000Z",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e25531fad4be9afe4fe87f8354268&url=https%3a%2f%2fwww.al.com%2fshopping%2f2026%2f07%2famazons-mattress-vacuum-uses-uv-light-and-heat-to-deep-clean-beds.html&c=6822723562493085313&mkt=en-us"
+        },
+        {
+          "title": "Is a Mattress Vacuum the Allergy Solution We’ve Been Needing? I Tested One to Find Out",
+          "source": "Bing News",
+          "publishedAt": "2026-06-27T11:01:00.000Z",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e25531fad4be9afe4fe87f8354268&url=https%3a%2f%2fwww.cnet.com%2fhome%2fis-a-mattress-vacuum-the-allergy-solution-weve-been-needing-i-tested-one-to-find-out%2f&c=6803861266732088106&mkt=en-us"
+        },
+        {
+          "title": "Top 10 Mattress Vacuum of 2026 on Amazon according to the data",
+          "source": "Bing News",
+          "publishedAt": "2026-11-24T13:00:00.000Z",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e25531fad4be9afe4fe87f8354268&url=https%3a%2f%2fwww.indy100.com%2fcompare%2fmattress-vacuum&c=16403749759969687244&mkt=en-us"
+        },
+        {
+          "title": "This Handheld Mattress Vacuum Helps Users 'Sleep Better At Night' — And It's The Lowest Price We've Seen In Months",
+          "source": "Bing News",
+          "publishedAt": "2025-04-08T08:56:00.000Z",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e25531fad4be9afe4fe87f8354268&url=https%3a%2f%2fwww.yahoo.com%2flifestyle%2fhandheld-mattress-vacuum-helps-users-155641707.html&c=18378426002558209055&mkt=en-us"
         }
       ],
       "rank": 4
@@ -231,16 +230,16 @@
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMllzbFMyWUc4SVdwd1E1QmJFbXpmc1VnYjFzZnh4SkhxbDVhRldvYjAzZDJKVUZLYVBwSEFOeEMxcl92cGMwMENVRkVKTU9Xbnp5YmkyUk1UTnNETGVNeXo2RWRJZ2ViUnZ3WjRadUtaeUN5SXFlY3I5aHJfYm1qazFKQWQ4Q1FTVUQteHgxX3FNNUJrT2FSc0J6SnFkOHdGeHJVQm5RWWg5dm83OXh0QWFRSlJVdjRPeF9NcEpaMU5CRGhtdGxyY0ZyeDRDVmdBX21xQmtQb0xqTzJXLVdTNlpJQzFsNGtTOGpQdDdfOA?oc=5"
         },
         {
-          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
-          "source": "Google News",
-          "publishedAt": "2023-08-24T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
-        },
-        {
           "title": "10 Best Tools For Deep Cleaning Your Kitchen - Tasting Table",
           "source": "Google News",
           "publishedAt": "2026-04-10T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92V3lnSDcyVlhvSUJINnN4VU85em51bjBTNFRKU0ltYzNrd3c5YVNMVE1jTmUzMC1tYnM4S1VUQzAtTmVNa2Jha0tNNFFvMlU1ZnkzSHpZVms4MUFiQmF6b2YxRnYydlVob3RoakhnM2t5cW9zRVE?oc=5"
+        },
+        {
+          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
+          "source": "Google News",
+          "publishedAt": "2023-08-24T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
         }
       ],
       "rank": 5
