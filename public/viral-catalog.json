@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:56:08.103Z",
+  "updatedAt": "2026-12-15T14:27:39.328Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -21,28 +21,28 @@
       },
       "sampleSignals": [
         {
-          "title": "Is the viral Feppo mattress vacuum worth it? I put it to the test - USA Today",
-          "source": "Google News",
-          "publishedAt": "2026-12-03T08:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzNTLWNyR04tS3RRRzJpYVg3Q1ZuRDEwUkxpd0hCSHI1bmJHUDZRa21IZ2tiU1NoTDF4Y1F4cnk0aVhoR1pPVkFRaG1jWGZvdGx2b0xSUTYzNTYwNndPOTlPcXZUVFd1Vnh3OFlrc2l5OWEtVUxhZzVkeW8xYzUtTnR1VDhjTEhwdXBsc0trbVRHTFUtbGY3cVYyWk5wT1pNSGxLRnNaOUZ5Q1Z1NWVkeXpaVDE4STJweHFBemJlaTlKOG1ia3J2SUtJQ1RhUQ?oc=5"
-        },
-        {
-          "title": "I Finally Got a Bed Vacuum, and Now I’m Never Going to Be Without One Again (and It’s on Sale for Prime!) - Apartment Therapy",
-          "source": "Google News",
-          "publishedAt": "2026-10-06T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbkpkQUFEYVRYc3gzc0Q0MUdkdE1pb2VORTFxbi1XbXk5OXBDYWg0Rmk3R01ZSUt6ZzNlRzRRWGR2RzRGQ09FQVNJNlZOMHk2eU9zZ0p1c1Q1dHpLbXZLZ29RcDQyX1JDZWpPME1pSlRyOG1XUTV2TlRYcDhLUWpXbFFJQkFvS09tb2YyQi1HYnE?oc=5"
-        },
-        {
           "title": "JIMMY BX8 Pro review: A mattress vacuum that earns its spot in the closet - Gadget Flow",
           "source": "Google News",
           "publishedAt": "2026-11-26T08:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1taEp3eWFCamxScW1kTFpqRXVrUDN1QmRsekJuSVViM19Gb0o1b3hJUXVFc2pQaEtORUhqTllaWUhLX0syd0dzNlVaMkY1WGdBSTFwRW9fejhfN0k4Q0k0Qk5n?oc=5"
         },
         {
+          "title": "Is the viral Feppo mattress vacuum worth it? I put it to the test - USA Today",
+          "source": "Google News",
+          "publishedAt": "2026-12-03T08:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzNTLWNyR04tS3RRRzJpYVg3Q1ZuRDEwUkxpd0hCSHI1bmJHUDZRa21IZ2tiU1NoTDF4Y1F4cnk0aVhoR1pPVkFRaG1jWGZvdGx2b0xSUTYzNTYwNndPOTlPcXZUVFd1Vnh3OFlrc2l5OWEtVUxhZzVkeW8xYzUtTnR1VDhjTEhwdXBsc0trbVRHTFUtbGY3cVYyWk5wT1pNSGxLRnNaOUZ5Q1Z1NWVkeXpaVDE4STJweHFBemJlaTlKOG1ia3J2SUtJQ1RhUQ?oc=5"
+        },
+        {
           "title": "Is a Mattress Vacuum the Allergy Solution We’ve Been Needing? I Tested One to Find Out - CNET",
           "source": "Google News",
           "publishedAt": "2026-06-27T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmFNWEdvTUxuY1RES2k4bXh1T0U2ci1nTHBJRXVud3F4ekF2NHF4NkF4LTlKR3lRWTNObHBGcjUzOGlLNUlHNXd1dGdOQXBYcEN6QllhNGZyVDFja2h1R3AzX1hIaFk4RUpsZ3JQT05Ga2pkelRscFRTaVJ0NFhyX0c3cVllQzIxTXoyeGhKcTNvLUJuRWNLd0g3Si1mYnRoUjEzZExKZGEtUXlsVlV3dQ?oc=5"
+        },
+        {
+          "title": "I Finally Got a Bed Vacuum, and Now I’m Never Going to Be Without One Again (and It’s on Sale for Prime!) - Apartment Therapy",
+          "source": "Google News",
+          "publishedAt": "2026-10-06T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbkpkQUFEYVRYc3gzc0Q0MUdkdE1pb2VORTFxbi1XbXk5OXBDYWg0Rmk3R01ZSUt6ZzNlRzRRWGR2RzRGQ09FQVNJNlZOMHk2eU9zZ0p1c1Q1dHpLbXZLZ29RcDQyX1JDZWpPME1pSlRyOG1XUTV2TlRYcDhLUWpXbFFJQkFvS09tb2YyQi1HYnE?oc=5"
         },
         {
           "title": "As a sinusitis sufferer, I implore you to consider Aldi's £19 UV mattress vacuum — it's not about bed bugs, it's about dust - TechRadar",
@@ -56,12 +56,12 @@
     {
       "slug": "scrubber",
       "name": "5-in-1 Electric Spin Scrubber",
-      "signalScore": 77.5,
+      "signalScore": 76,
       "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 91,
+        "publicMentions": 88,
         "mentionsLast7Days": 0,
-        "mentionsLast30Days": 5,
+        "mentionsLast30Days": 4,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -152,10 +152,10 @@
     {
       "slug": "garment-steamer",
       "name": "Portable Garment Steamer",
-      "signalScore": 60.5,
+      "signalScore": 57.5,
       "signalLabel": "active",
       "evidence": {
-        "publicMentions": 21,
+        "publicMentions": 19,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 5,
         "sourcesAvailable": [
