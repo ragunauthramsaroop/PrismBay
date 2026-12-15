@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T20:04:13.324Z",
+  "updatedAt": "2026-12-15T23:53:03.647Z",
   "supplierIntegration": "awaiting-cj-auth",
   "items": [
     {
       "rank": 1,
       "slug": "cordless-handheld-vacuum",
       "product": "Cordless Handheld Vacuum",
-      "attentionScore": 97.6,
+      "attentionScore": 99.5,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
@@ -17,7 +17,7 @@
       "rank": 2,
       "slug": "roll-up-dish-rack",
       "product": "Roll-Up Dish Drying Rack",
-      "attentionScore": 78.6,
+      "attentionScore": 73,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
@@ -39,7 +39,7 @@
       "rank": 4,
       "slug": "hanging-closet-organizer",
       "product": "Hanging Closet Organizer",
-      "attentionScore": 69.4,
+      "attentionScore": 67.5,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
