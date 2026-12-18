@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:25:33.655Z",
+  "updatedAt": "2026-12-18T22:27:53.715Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -8,12 +8,12 @@
     {
       "slug": "scrubber",
       "name": "5-in-1 Electric Spin Scrubber",
-      "signalScore": 77.5,
+      "signalScore": 83.5,
       "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 91,
-        "mentionsLast7Days": 1,
-        "mentionsLast30Days": 3,
+        "publicMentions": 94,
+        "mentionsLast7Days": 2,
+        "mentionsLast30Days": 5,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -21,16 +21,22 @@
       },
       "sampleSignals": [
         {
+          "title": "This Hoto Flexi Cordless Electric Spin Scrubber Is $20 Off and Ready to Clean This Holiday Season - CNET",
+          "source": "Google News",
+          "publishedAt": "2026-12-18T14:09:47.000Z",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNE1KbV9XeGVOV1lnRTZ5azBOTVFhN3NLMmZfRFF6X1QyYWhlYXNjcHY0WDlkcGFGSEJkc0Jtbk1RWTBXeElVbFltV1l3S3J6QWZUaVdUcVV4ZGxyRHc0ZDRMOXhUZXkxOF9IMnN6enpqS1VLcTBUb3hsc3JUeFY4WA?oc=5"
+        },
+        {
+          "title": "5 Best Electric Spin Scrubbers of 2026: Top Picks for Effortless Deep Cleaning - 재경일보",
+          "source": "Google News",
+          "publishedAt": "2026-12-18T18:50:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kbGhaR1Q2eFdid2FBZDdlUHpYRE9idXhzSFYxU21Bd2MxQl9MMGs4bTdtZEp1d2FINWlHZldMZld5Y3JodHVoSXFHaUxnd29HTC1OTGJaRExyY1BGX2l6VV9R?oc=5"
+        },
+        {
           "title": "Spend Less Time Scrubbing With These Top-Tested Picks - Good Housekeeping",
           "source": "Google News",
           "publishedAt": "2026-11-30T08:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHdhUGRKUmlMQy1qT2hYWXZISTJDcExWc1hFVkoxQXQ0cldiWUVGTFlnOWNNVDQxS0kwRjg0MTFZaUp3X3M4WDhFUjNJLVRYT201NjNKZlkxWmNIYVd3T1JfSGs3dDFTMXQyUGNEcmVFdUtmSHJwUTduM015VGNYNHl4MFd4TDlRSnJBbw?oc=5"
-        },
-        {
-          "title": "7,000 shoppers bought this electric scrubber that 'saves your back' last month — it's usually $167, but it's on sale for under $50 ahead of Boxing Day - Yahoo Lifestyle Canada",
-          "source": "Google News",
-          "publishedAt": "2026-12-16T13:55:58.000Z",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbWJLSVlJUnFWS2xPZkNWcUp0Y3E1R2ZoTUs4eGtiUmtUYmJQTEV1cFRlVDRBZFhlUU1qOHd2VVpvY0hXVUk4LVE3NHBJS1A0VkV4UEZLMVF4TzZ5ZDM1SlJ5LV9TOHdyWDJaczVNZnAwT0EwZkJkcGU3OG9QYmFEbXNWbVRBUGprSGkxazd4TXN1MlB6ZWZwMjUzcTdrWmRaQjF2cDdYRDdUclFxbUdGYXdfNWRLY29GTTVYRWc4c0xIN1poUVU2bnlWRlNZSlNSOGdNc1dPLTJPcERSOGpWS2hsRGtfVEdvMDdQazVOejNEUkpHbVNjTWJRdzZ3OXVUNG1rLVoxX2VfVFMxZENwZg?oc=5"
         },
         {
           "title": "I Have a Leg Injury, and This Extendable Spin Scrubber Has Been a Lifesaver in Keeping My Bathroom Spotless - Apartment Therapy",
@@ -39,16 +45,10 @@
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOF92S3dDMlBWc1ptWEpxX0pxNWd5emtEbHdyMXg4NkxhUWxweGVsR1pGMXotcElFNGQtWldFRkNtUzdRWGE5aFdFNFl3NW5NYVdlbzhJVk9YMUpsLUF0Mkp4MGFfVlVXVll1Qmo5Yl9sRnhrdkJwMVpxRjlNc2NFc0E5NmhQZw?oc=5"
         },
         {
-          "title": "These electric spin scrubbers clean grout, tubs, and floors with ease - Business Insider",
+          "title": "This electric scrubber 'saves your back' — it's on sale for $40, and Amazon shoppers say it makes them 'almost look forward to cleaning' - Yahoo Lifestyle Canada",
           "source": "Google News",
-          "publishedAt": "2026-04-22T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40c3JDUmdvYnFzQW4wNUE0VUdoWVMzUk1MT1VGOTBMbDdIT0tBcU1IbzMwWmNwME5za1ozalNqUWdkVDNMV1d0WUx5YUpOSU9TRGhWR1VVTzktT3VBOXR0d0pQM0hpQVZpU2hRdFN4M3dXRlpiejRwSUlDMA?oc=5"
-        },
-        {
-          "title": "Yes, You Can Get ‘Excited to Clean’ Your Bathroom with This Back-Saving Electric Scrubber Brush — Shop It for $26 - People.com",
-          "source": "Google News",
-          "publishedAt": "2026-10-27T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZEdtZ3NuU1dxY2xBakxlZEExb1EzYnB5b2drMUdZNWNSejZBRHBXenNqbVdvc2dpTUpUM1c4eVgtbmFFMWtxZlZ1clo4T3FIRk5JSG82RWZqMG52VlRuUjZzZFhWOUV0M0dxVlRUZVhNY212SHByMGpjNG1MWFpKdE95c3BaRXNkemc?oc=5"
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTWszcUVVN21YcWJGR293NmxnUkZwaE1PRWhDcF9McDkwSW9DLWVneXJSRGR1ckhyWWZYa3hPUFpnMTdaT3N1MWQ3Q1ZUN0pGbHJwd2hIempnZW92b3NrWnNCUVU1aG5rRlY0NkZLTHNIdlVCSnVqNFR5djlfOV94eHJZdm56VnRISkEwQ1V3M2MwQXE4RmROdFpMWmJ6UUVGZFNCY2wwYjY4MFpmZ2VKakxjb2hRdmpQVmp1Ykc2bVFxaUZUTnJxTjF3T0Roa2x2ekowRzB4Qy15NEJOZ0YwUzgtakdQNkl5YUlmby1QSUxUc2lMU040anlkZGlkN2c?oc=5"
         }
       ],
       "rank": 1
@@ -59,7 +59,7 @@
       "signalScore": 77.5,
       "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 110,
+        "publicMentions": 109,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 6,
         "sourcesAvailable": [
@@ -107,7 +107,7 @@
       "signalScore": 69.5,
       "signalLabel": "active",
       "evidence": {
-        "publicMentions": 112,
+        "publicMentions": 103,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
@@ -248,10 +248,10 @@
     {
       "slug": "garment-steamer",
       "name": "Portable Garment Steamer",
-      "signalScore": 39.5,
+      "signalScore": 38,
       "signalLabel": "watch",
       "evidence": {
-        "publicMentions": 12,
+        "publicMentions": 11,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
