@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:37:08.964Z",
+  "updatedAt": "2026-12-18T10:05:41.825Z",
   "supplierIntegration": "awaiting-cj-auth",
   "items": [
     {
@@ -15,9 +15,9 @@
     },
     {
       "rank": 2,
-      "slug": "dryer-vent-cleaner-kit",
-      "product": "Dryer Vent Cleaner Kit",
-      "attentionScore": 76,
+      "slug": "roll-up-dish-rack",
+      "product": "Roll-Up Dish Drying Rack",
+      "attentionScore": 73,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
@@ -26,9 +26,9 @@
     },
     {
       "rank": 3,
-      "slug": "roll-up-dish-rack",
-      "product": "Roll-Up Dish Drying Rack",
-      "attentionScore": 73,
+      "slug": "dryer-vent-cleaner-kit",
+      "product": "Dryer Vent Cleaner Kit",
+      "attentionScore": 70.4,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
