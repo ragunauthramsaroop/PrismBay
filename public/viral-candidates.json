@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T09:40:21.558Z",
+  "updatedAt": "2026-12-20T09:45:47.827Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -13,13 +13,19 @@
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 101,
-        "mentionsLast7Days": 1,
-        "mentionsLast30Days": 18,
+        "mentionsLast7Days": 2,
+        "mentionsLast30Days": 20,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
         ],
         "sampleSignals": [
+          {
+            "title": "Save $15 on the Black+Decker Dust Buster handheld vacuum at Amazon and get it before Christmas - Mashable",
+            "source": "Google News",
+            "publishedAt": "2026-12-20T00:17:02.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFJ0YkZmNHBianQzUmNNSDhfdkdxT2RhRUw2dDNjZ2JNelAyc2xoLUNOcTdINGlwREpCUmpUVEc5dFB0ZkM0cHFCeEVFRWVoSkRPMkUwUDJmc2s5TnN1OElBUXZqdDhUWTA3alp6VEwzdkkxb3dfMnV2bkxrVGFLdElLVQ?oc=5"
+          },
           {
             "title": "This ‘Small but Mighty’ Handheld Vacuum Sucks Up Debris ‘Effortlessly’ — It’s Just $34 at Amazon Today - People.com",
             "source": "Google News",
@@ -33,16 +39,10 @@
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3NOQ3hoTlRIdWpVdlgzRXB1ZWhUbW5PUnUxUXFITUh1aWZBWXh4djdBV3JfaHFfSU1vRjVCWDN2VW0zNGE2NlZsMjdpT1FPLXhKNGRLV3JUdjVfSmE1cEZLQ0UyNEMzLUdTd3ZuSzVrbjZMdDNfUTY5cTQ2MEV1dHV6T2pPRUtzYXE0bjk5VEFZbzRjRXZvT1FJYmdJa0tF?oc=5"
           },
           {
-            "title": "Today’s Best Deals on Accessories and Essentials: Canada & US (December 18) - Drive Tesla Canada",
+            "title": "Amazon just slashed the price of a 'small but mighty' $300 Bissell vacuum to $180 —plus 19 more early Black Friday vacuum deals on Shark, Dyson and more - Yahoo Lifestyle Canada",
             "source": "Google News",
-            "publishedAt": "2026-12-18T18:12:15.000Z",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelA2dWlnQzlIQXFXXzVFNENBMkViNFd1ZktoaTZOa2tjYzhIYzdIRE1pcVB5RnVOWEFaS2ZRUUN2Rm5ESnRIZGtBRTgwWDhVMU1sMi1ISnU5b0dHMmo0RGJhanM5SEdFMVJaNG9faHFzeGo1UmZzRkFhc2k4ODVucFRaWGJzR0ExMDh3bmZGbw?oc=5"
-          },
-          {
-            "title": "Best Handheld Vacuums in 2026 - CNET",
-            "source": "Google News",
-            "publishedAt": "2026-12-03T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hcVZVWng1SFh4LXFFRjVETWRVY05yX3BXczV1ZXdnSmhNeUdPeWdFU2ppV3pMend2WjEyS1RqMDJiSWJIbHhJSk1Tajlra19hNGRuUVVfS2c0UkljdjdiNUtnX2xZalNMMDdSZEdHc2ZMZUxXVEttQQ?oc=5"
+            "publishedAt": "2026-11-17T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMjZhUU9BUlczekFKN1g3MzRic0sxaGlYeWxrNUNLeXdXVUlLY1hoUXI1bm5WamlTdDZZa0ZyT0t4Qy1TelV1MzJaaVR1TXM4NXo0NnV0N29uZFF4MFNoNE9HQ0FMRkZXUF92UGNRaDk3S05zY2QwSWp4NHo0M0NoRDY2RDdjUnFmQXZwN3NBYXZMVzN3Q2Vzc05jTlVFMzYtX0U4WlhjWHF0cGJzVkNSU1dhazhmLWxWbm1DcWd1UnJjV2dlVXBYRFZEM0lmLXdmb0ppOE1DR082RVBMNWVub2Y0a3RWZ0pSa3pzVE5JbERvMVRIaVNNUEN1OElKeWRfR1ZQcUFFeDNwamtJUXF3Z0wtbHcta2s?oc=5"
           }
         ]
       },
@@ -61,10 +61,10 @@
       "slug": "dryer-vent-cleaner-kit",
       "name": "Dryer Vent Cleaner Kit",
       "query": "dryer vent cleaner kit",
-      "attentionScore": 74.2,
+      "attentionScore": 76,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 24,
+        "publicMentions": 28,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 2,
         "sourcesAvailable": [
@@ -116,7 +116,7 @@
       "attentionScore": 73,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 31,
+        "publicMentions": 32,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 4,
         "sourcesAvailable": [
@@ -165,11 +165,11 @@
       "slug": "hanging-closet-organizer",
       "name": "Hanging Closet Organizer",
       "query": "hanging closet organizer",
-      "attentionScore": 67.5,
-      "attentionLabel": "promotion-watch",
+      "attentionScore": 71.3,
+      "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 29,
-        "mentionsLast7Days": 0,
+        "publicMentions": 30,
+        "mentionsLast7Days": 1,
         "mentionsLast30Days": 2,
         "sourcesAvailable": [
           "Google News",
@@ -177,28 +177,28 @@
         ],
         "sampleSignals": [
           {
+            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
+            "source": "Google News",
+            "publishedAt": "2026-12-19T19:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
+          },
+          {
             "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Parade Magazine",
             "source": "Google News",
             "publishedAt": "2026-10-08T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
           },
           {
-            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $7 - Real Simple",
+            "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
             "source": "Google News",
-            "publishedAt": "2026-11-21T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2pCRDJTYW0xSXZoTjZNS2hDRlNKaFVyMEZxOC03UDUwTWlEUF9Xb2I1WnRSZElkOU1WT3dzQkw1aS1tZ0R3dE1GcVFWbHA0TV9YbFh2Q3ZhOWVmazVoVFp6QVVJWXpRZ0x6djN1R0JsYnJ1MExEVC1HZV9Hc2ctREljQQ?oc=5"
+            "publishedAt": "2026-07-12T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFp5N1QwRWRBSlduLVVKYUtGSWFaLXZWWnB3RGVZQ1VFVGotVkdhMWhKMTBxQ3JnVHpJVGJJd0FmYW5NcWgxdlhmM0MtMDNSZkVNa1BMZVdGTjlQSW5ET1paa2p6cFRtWVFMWHpna1ZjdlIzVzI0VnJfdHhJckhvY2RzaFpvZVFSQUE?oc=5"
           },
           {
             "title": "There’s No Such Thing as ‘Too Many Purses’ — You Just Need This $10 Hanging Closet Organizer to Corral Them - People.com",
             "source": "Google News",
             "publishedAt": "2026-10-19T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYjBORVJFdTNwbm10ZjVwcGRlT05YaUhOS0lLdW9QQ2RfNmVRSWlzRldURGdMZ0pOM3lPVUdzOVFHS3MtY3ZYdndnVG5WclFnOG43NkpsdURISTNuTVJobjRGYVpkM0lpTGIwbEtEZ1FhbUpWUEt4SDhJdjEwVU5lMXhBWmdnam1T?oc=5"
-          },
-          {
-            "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
-            "source": "Google News",
-            "publishedAt": "2026-07-12T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFp5N1QwRWRBSlduLVVKYUtGSWFaLXZWWnB3RGVZQ1VFVGotVkdhMWhKMTBxQ3JnVHpJVGJJd0FmYW5NcWgxdlhmM0MtMDNSZkVNa1BMZVdGTjlQSW5ET1paa2p6cFRtWVFMWHpna1ZjdlIzVzI0VnJfdHhJckhvY2RzaFpvZVFSQUE?oc=5"
           }
         ]
       },
@@ -217,10 +217,10 @@
       "slug": "appliance-cord-organizer",
       "name": "Appliance Cord Organizer",
       "query": "appliance cord organizer",
-      "attentionScore": 34.4,
+      "attentionScore": 32.6,
       "attentionLabel": "low-signal",
       "evidence": {
-        "publicMentions": 8,
+        "publicMentions": 7,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
@@ -299,7 +299,7 @@
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVDlIY3NTbzNFWlY3Wm1XNF95cktMX2ZDckhFNlJ0UEdudUEzbDEzSlo4MHpqc0pMUmxYZm9uWU5BNkVBUG1xblhkcm1fMm9jX1ZSeUQ4OFFDUWJHbUNoclBVNDFKRmt2NWFDZ204eWhLQU5FR0xJSFJpZWxwT3M?oc=5"
           },
           {
-            "title": "Cool things with near-perfect Amazon reviews that are under-the-radar - Mic",
+            "title": "Cool things with near-perfect Amazon reviews that are under-the-radar - mic.com",
             "source": "Google News",
             "publishedAt": "2024-05-07T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3l0eWpVTG12TXJMQXJJc1ppYWhONkVRSUlfLVVla2FNaWowYXpUSHF0NkxjRXItZDVCck12emZtLXMwR0tmZEVzT01kVTQ3bnlMWkxOZlptM095TkppNU5wbXNaWlBYQWs5VEgteXRGTjZ4SEhGV1Q4dC10a3dXWldKdmE5V24xWGJNYmIxaXRHZE5uOXNjSzB4WmZIOUk?oc=5"
