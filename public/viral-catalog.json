@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:01:41.403Z",
+  "updatedAt": "2026-12-22T14:39:32.893Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -11,7 +11,7 @@
       "signalScore": 86.5,
       "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 84,
+        "publicMentions": 85,
         "mentionsLast7Days": 3,
         "mentionsLast30Days": 5,
         "sourcesAvailable": [
@@ -33,16 +33,16 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHdhUGRKUmlMQy1qT2hYWXZISTJDcExWc1hFVkoxQXQ0cldiWUVGTFlnOWNNVDQxS0kwRjg0MTFZaUp3X3M4WDhFUjNJLVRYT201NjNKZlkxWmNIYVd3T1JfSGs3dDFTMXQyUGNEcmVFdUtmSHJwUTduM015VGNYNHl4MFd4TDlRSnJBbw?oc=5"
         },
         {
-          "title": "7,000 shoppers bought this electric scrubber that 'saves your back' last month — it's usually $167, but it's on sale for under $50 ahead of Boxing Day - Yahoo Lifestyle Canada",
-          "source": "Google News",
-          "publishedAt": "2026-12-16T13:55:58.000Z",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbWJLSVlJUnFWS2xPZkNWcUp0Y3E1R2ZoTUs4eGtiUmtUYmJQTEV1cFRlVDRBZFhlUU1qOHd2VVpvY0hXVUk4LVE3NHBJS1A0VkV4UEZLMVF4TzZ5ZDM1SlJ5LV9TOHdyWDJaczVNZnAwT0EwZkJkcGU3OG9QYmFEbXNWbVRBUGprSGkxazd4TXN1MlB6ZWZwMjUzcTdrWmRaQjF2cDdYRDdUclFxbUdGYXdfNWRLY29GTTVYRWc4c0xIN1poUVU2bnlWRlNZSlNSOGdNc1dPLTJPcERSOGpWS2hsRGtfVEdvMDdQazVOejNEUkpHbVNjTWJRdzZ3OXVUNG1rLVoxX2VfVFMxZENwZg?oc=5"
-        },
-        {
           "title": "I Have a Leg Injury, and This Extendable Spin Scrubber Has Been a Lifesaver in Keeping My Bathroom Spotless - Apartment Therapy",
           "source": "Google News",
           "publishedAt": "2026-09-11T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOF92S3dDMlBWc1ptWEpxX0pxNWd5emtEbHdyMXg4NkxhUWxweGVsR1pGMXotcElFNGQtWldFRkNtUzdRWGE5aFdFNFl3NW5NYVdlbzhJVk9YMUpsLUF0Mkp4MGFfVlVXVll1Qmo5Yl9sRnhrdkJwMVpxRjlNc2NFc0E5NmhQZw?oc=5"
+        },
+        {
+          "title": "7,000 shoppers bought this electric scrubber that 'saves your back' last month — it's usually $167, but it's on sale for under $50 ahead of Boxing Day - Yahoo Lifestyle Canada",
+          "source": "Google News",
+          "publishedAt": "2026-12-16T13:55:58.000Z",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbWJLSVlJUnFWS2xPZkNWcUp0Y3E1R2ZoTUs4eGtiUmtUYmJQTEV1cFRlVDRBZFhlUU1qOHd2VVpvY0hXVUk4LVE3NHBJS1A0VkV4UEZLMVF4TzZ5ZDM1SlJ5LV9TOHdyWDJaczVNZnAwT0EwZkJkcGU3OG9QYmFEbXNWbVRBUGprSGkxazd4TXN1MlB6ZWZwMjUzcTdrWmRaQjF2cDdYRDdUclFxbUdGYXdfNWRLY29GTTVYRWc4c0xIN1poUVU2bnlWRlNZSlNSOGdNc1dPLTJPcERSOGpWS2hsRGtfVEdvMDdQazVOejNEUkpHbVNjTWJRdzZ3OXVUNG1rLVoxX2VfVFMxZENwZg?oc=5"
         },
         {
           "title": "These electric spin scrubbers clean grout, tubs, and floors with ease - Business Insider",
@@ -123,12 +123,6 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZzA5TzBxdm5yX1RYc3RkUHpOV0FRdmF2YnV6Vk9ma3cweHFkM0xoTzAxQXo5OThsS3BVZ2hOWTdXOWVlQUZnYTBXaHZfUkRmN1BsMVc5RlR1YngtdVNIdWZfZGJpRmd0dDBuMXNJLXlFRllZREJWYktndWYyWVJJU0Zn?oc=5"
         },
         {
-          "title": "Does it work? Hydro X5 cordless pressure washer - KY3",
-          "source": "Google News",
-          "publishedAt": "2026-08-12T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUxYNWVJWVFYUWRES0d1Y2plUHV6b0poQ1dfOEpadkNmM3ZSbnpYZ2FiZDNQaXRRRHB1dVg4Q0ljWDJTdnM0WFJGY3dlUTRDU2x5dnptYjktcDByUnd6NDFPX3YwX3dJRDI4b1hrQ1NSU0hoLVlnVzIxTjJsVHktSUU2cHjSAZgBQVVfeXFMT1EzOF9iaGQxYzk4RUdyUGZVb0pjM0xQUGlQU3l3ZjNBSWFyS2pjQXBOOWpLY2xuS2NLSVBFdHRhWDBNdVdOdkgySHJkcHc5NXg2S3laUEdjU1A5QTdWeEJGQVExWE5DdENTaE5QbEhtWWJPdkVza2FUMjd0Qko4Mk1yR2VJeWhfaGZyTVNiUGJ2X2NEOVBYVjY?oc=5"
-        },
-        {
           "title": "In a Decade of Testing Pressure Washers, These Are the Smallest, Most Powerful Models Yet - The New York Times",
           "source": "Google News",
           "publishedAt": "2026-06-05T07:00:00.000Z",
@@ -145,6 +139,12 @@
           "source": "Google News",
           "publishedAt": "2026-06-08T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzBEcUtteUtoajdvVFFCSnduZllqWlhURUIzR3hoMFMwMWJmZTJveUNuZ0RIbG52VzJzQmhnVlQyVU5xazFhWjI2Vzdxc2ZsNHoyRUd6NXRiWHZPcmhLMjFMZTdfLUtzaGx5eTZlamJjUzgxTDRNcVlIZXBKQ2Q0aGNlaURVeEdScE1MYUQ0aVB2Sk1CZ01iZ9IBngFBVV95cUxPU0RxNW5zeUw0ZlBvM3NoX215SFFWWElmQzRuREJUUUxfWjBma09HSjBOVGVqRC02d2NKN1BxZFdCZ2QwM19vVHZxTHdmdk92bDZUOUZNVUUwYjJreEI3dTF6aWJ5a1ZjU0VTSkU1d29Lc2hKVFNiUmo3SEtHeXRHc2dFamo1THMwbGhyRmxCbmlLdmNITFJBWWs3MmltQQ?oc=5"
+        },
+        {
+          "title": "EGO’s Newest Pressure Washer is Made for Your Car - Pro Tool Reviews",
+          "source": "Google News",
+          "publishedAt": "2026-10-22T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjZKSi00T1NneWpZcjNHb0pkR0l4VHN2RHlyUW84cXB6TmotQk9XTkJKQmdfb1lvdVl0aGZKQ1JaNVNPSFlBbEUxRTJxZ0hWTE1nS1NVcDBiSzhaUndRd3JSVk9FTTRlcURvY09BQ2NWYnIwdkJRNTlCZ0RnSmZ2SEtXb1Boem8?oc=5"
         }
       ],
       "rank": 3
@@ -167,7 +167,7 @@
         {
           "title": "Shoppers Say This BHG-Tested Scrub Brush Is the “Best Product” for Cleaning Dirty Grout and Bathroom Tiles - Better Homes & Gardens",
           "source": "Google News",
-          "publishedAt": "2026-12-01T21:30:00.000Z",
+          "publishedAt": "2026-12-01T08:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1BMVTc0Q21qb3pqeXFUZTZwNVZHUlpzZXBZNHZka3ZZTjhWMXY5eFVVLTQ1bG1oV3lBYVd4ajQzVFI0ZmkzOFhQSGxJRHZ0bndENE5acHZPYnhqRkQ3WXRvX2RkRXFTRTlzLVdHM3ZwV0pJTW5YWi1qVXhHVFA5cU9qTEZYMXVndFE?oc=5"
         },
         {
@@ -200,10 +200,10 @@
     {
       "slug": "pethair",
       "name": "Reusable Pet Hair Remover",
-      "signalScore": 38,
+      "signalScore": 39.5,
       "signalLabel": "watch",
       "evidence": {
-        "publicMentions": 10,
+        "publicMentions": 11,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
