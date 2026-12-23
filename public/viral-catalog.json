@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T06:35:32.807Z",
+  "updatedAt": "2026-12-23T14:24:36.344Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -56,12 +56,12 @@
     {
       "slug": "mattress-vacuum",
       "name": "Mattress Vacuum",
-      "signalScore": 80.5,
+      "signalScore": 82,
       "signalLabel": "high-attention",
       "evidence": {
         "publicMentions": 109,
         "mentionsLast7Days": 1,
-        "mentionsLast30Days": 6,
+        "mentionsLast30Days": 7,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -167,7 +167,7 @@
         {
           "title": "Shoppers Say This BHG-Tested Scrub Brush Is the “Best Product” for Cleaning Dirty Grout and Bathroom Tiles - Better Homes & Gardens",
           "source": "Google News",
-          "publishedAt": "2026-12-01T08:00:00.000Z",
+          "publishedAt": "2026-12-01T21:30:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1BMVTc0Q21qb3pqeXFUZTZwNVZHUlpzZXBZNHZka3ZZTjhWMXY5eFVVLTQ1bG1oV3lBYVd4ajQzVFI0ZmkzOFhQSGxJRHZ0bndENE5acHZPYnhqRkQ3WXRvX2RkRXFTRTlzLVdHM3ZwV0pJTW5YWi1qVXhHVFA5cU9qTEZYMXVndFE?oc=5"
         },
         {
@@ -189,10 +189,10 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEhyRlB4aXZhWUFQLV81OUpVOG9sU2g0eFl5eWhpd216a3UwWE5xekRIeFlqbGJjX3VBMi1UbHhITFlUQVlEM1BWYjBsSW85NWFFZEpFUjRteS16ejRpUVJpclZJZ1dHbTA4UThYX2tOY3prWE81QWktVmtTNTdMc0Z2UnNUcWRtaXU0RGpLMHc2ZGwyNkU2UmZMT3g4cFZJbGI2ZXFCdjk2MnlEaGpRQ200WGhSV0xobENKRFktZ0xuSF9ndUFLZ0ZrUFJsYWpvZ01VMVNB?oc=5"
         },
         {
-          "title": "10 Best Tools For Deep Cleaning Your Kitchen - Tasting Table",
+          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
           "source": "Google News",
-          "publishedAt": "2026-04-10T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92V3lnSDcyVlhvSUJINnN4VU85em51bjBTNFRKU0ltYzNrd3c5YVNMVE1jTmUzMC1tYnM4S1VUQzAtTmVNa2Jha0tNNFFvMlU1ZnkzSHpZVms4MUFiQmF6b2YxRnYydlVob3RoakhnM2t5cW9zRVE?oc=5"
+          "publishedAt": "2023-08-24T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
         }
       ],
       "rank": 4
@@ -311,7 +311,7 @@
         {
           "title": "10 handy cleaning caddies you need to make life easier - Real Homes",
           "source": "Google News",
-          "publishedAt": "1970-01-01T00:00:00.000Z",
+          "publishedAt": "2022-01-27T08:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12eWlYN0NrZFZnUHZ6T0JWN3JsZFhmS2IwR0dsNFhnQWM3WHEtN3FjN0hQODRpa3dfUThCRTBVc0RtRU9YcFpoeXZ5ZnA3dkJFMHZYd3kxLWxQcGFCZU94UjNUQl9ZakNJaHJV?oc=5"
         },
         {
