@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:24:36.344Z",
+  "updatedAt": "2026-12-23T23:32:41.351Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -8,11 +8,11 @@
     {
       "slug": "scrubber",
       "name": "5-in-1 Electric Spin Scrubber",
-      "signalScore": 83.5,
+      "signalScore": 86.5,
       "signalLabel": "high-attention",
       "evidence": {
         "publicMentions": 84,
-        "mentionsLast7Days": 2,
+        "mentionsLast7Days": 3,
         "mentionsLast30Days": 5,
         "sourcesAvailable": [
           "Google News",
@@ -20,6 +20,12 @@
         ]
       },
       "sampleSignals": [
+        {
+          "title": "This 'powerful' electric scrubber 'saves your back' when cleaning — it's 73% off during Amazon's Boxing Day sale - Yahoo Lifestyle Canada",
+          "source": "Google News",
+          "publishedAt": "2026-12-22T14:06:08.000Z",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZk1xSkVTYlAzcU1Qb1R0ekxYdEJWYnFMR2RQTHBHNl8zbUpwM2J2S3BScGZ4UmxLWWRrdkxFZTBzSUtsNGtnWllwamR1MERfY1lBQUVHUm1lQjRZZFE4YUJEMG9oMDlabTRUbDRpZGdzUkREeVJuZC1GYnVVd2t1SzRpckF6WmsyZURmclNrOGFncjZ0RURJWHU4NEVaMU9JVHNvaFNNRFp4X1V6VUtaZ3J4WkpJZTlJZUNwS0JBdU9uSC0tZkxvSW01Sld5MGhnblNkUEZxY3ZkQUhmSGVR?oc=5"
+        },
         {
           "title": "This Hoto Flexi Cordless Electric Spin Scrubber Is $20 Off and Ready to Clean This Holiday Season - CNET",
           "source": "Google News",
@@ -37,12 +43,6 @@
           "source": "Google News",
           "publishedAt": "2026-09-11T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOF92S3dDMlBWc1ptWEpxX0pxNWd5emtEbHdyMXg4NkxhUWxweGVsR1pGMXotcElFNGQtWldFRkNtUzdRWGE5aFdFNFl3NW5NYVdlbzhJVk9YMUpsLUF0Mkp4MGFfVlVXVll1Qmo5Yl9sRnhrdkJwMVpxRjlNc2NFc0E5NmhQZw?oc=5"
-        },
-        {
-          "title": "We tested 8 spin scrubbers, and only 3 made our shower shine - Yahoo",
-          "source": "Google News",
-          "publishedAt": "2026-11-10T08:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzZ1NFRxWkFEcVQzWWd5aVJQUlVXa25zMDc1d0NLaDRwZUVDYjBrU2otX0t1c3hzWUszQnZibjJZSk1vOUhrTGJQZUdNSDJLd1dFTGhnQy1lUXFkOFBfNnBGZ3FtSXEzaUJZUWw5ZVZTT0pCODBERUN0eUFqNVZCSG1fN09maWRmMHBqX2ZlZi0wNmFT?oc=5"
         },
         {
           "title": "These electric spin scrubbers clean grout, tubs, and floors with ease - Business Insider",
@@ -189,10 +189,10 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEhyRlB4aXZhWUFQLV81OUpVOG9sU2g0eFl5eWhpd216a3UwWE5xekRIeFlqbGJjX3VBMi1UbHhITFlUQVlEM1BWYjBsSW85NWFFZEpFUjRteS16ejRpUVJpclZJZ1dHbTA4UThYX2tOY3prWE81QWktVmtTNTdMc0Z2UnNUcWRtaXU0RGpLMHc2ZGwyNkU2UmZMT3g4cFZJbGI2ZXFCdjk2MnlEaGpRQ200WGhSV0xobENKRFktZ0xuSF9ndUFLZ0ZrUFJsYWpvZ01VMVNB?oc=5"
         },
         {
-          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
+          "title": "10 Best Tools For Deep Cleaning Your Kitchen - Tasting Table",
           "source": "Google News",
-          "publishedAt": "2023-08-24T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
+          "publishedAt": "2026-04-10T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92V3lnSDcyVlhvSUJINnN4VU85em51bjBTNFRKU0ltYzNrd3c5YVNMVE1jTmUzMC1tYnM4S1VUQzAtTmVNa2Jha0tNNFFvMlU1ZnkzSHpZVms4MUFiQmF6b2YxRnYydlVob3RoakhnM2t5cW9zRVE?oc=5"
         }
       ],
       "rank": 4
