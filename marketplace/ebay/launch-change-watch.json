@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T23:21:14.023Z",
+  "checkedAt": "2026-12-23T03:26:09.049Z",
   "phase": "BLOCKED",
   "blockers": [
     "ebaySellerAuthenticated",
@@ -11,8 +11,8 @@
   "liveStockVerified": false,
   "dispatchLocationVerified": false,
   "economicsPass": true,
-  "orchestratorCheckedAt": "2026-12-22T19:12:15.542Z",
-  "orchestratorAgeMinutes": 248,
+  "orchestratorCheckedAt": "2026-12-23T00:23:04.717Z",
+  "orchestratorAgeMinutes": 183,
   "orchestratorStale": true,
   "orchestratorNextAction": "Resolve blockers: ebaySellerAuthenticated, liveStockVerified, dispatchLocationVerified",
   "ticketStatus": "API_ACCESS_DISABLED",
