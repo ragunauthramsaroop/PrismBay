@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T14:27:53.771Z",
+  "updatedAt": "2026-12-24T23:15:57.655Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -11,7 +11,7 @@
       "signalScore": 85,
       "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 84,
+        "publicMentions": 85,
         "mentionsLast7Days": 3,
         "mentionsLast30Days": 4,
         "sourcesAvailable": [
@@ -107,7 +107,7 @@
       "signalScore": 69.5,
       "signalLabel": "active",
       "evidence": {
-        "publicMentions": 112,
+        "publicMentions": 103,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
@@ -148,54 +148,6 @@
         }
       ],
       "rank": 3
-    },
-    {
-      "slug": "crevice",
-      "name": "3-in-1 Crevice Cleaning Brush",
-      "signalScore": 46.5,
-      "signalLabel": "watch",
-      "evidence": {
-        "publicMentions": 13,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 3,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ]
-      },
-      "sampleSignals": [
-        {
-          "title": "Shoppers Say This BHG-Tested Scrub Brush Is the “Best Product” for Cleaning Dirty Grout and Bathroom Tiles - Better Homes & Gardens",
-          "source": "Google News",
-          "publishedAt": "2026-12-01T21:30:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1BMVTc0Q21qb3pqeXFUZTZwNVZHUlpzZXBZNHZka3ZZTjhWMXY5eFVVLTQ1bG1oV3lBYVd4ajQzVFI0ZmkzOFhQSGxJRHZ0bndENE5acHZPYnhqRkQ3WXRvX2RkRXFTRTlzLVdHM3ZwV0pJTW5YWi1qVXhHVFA5cU9qTEZYMXVndFE?oc=5"
-        },
-        {
-          "title": "This $8 Best-Selling Cleaning Tool Removes “Years’ Worth” of Lint From Dryer Vents—and It Can Prevent House Fires - Real Simple",
-          "source": "Google News",
-          "publishedAt": "2026-12-06T08:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG44UGZfeEdqak9pc1ptMTl4bV9CYnJkUnZBZUp3UzhrUG9sYy1JUGRSbFc1YWJZNXY5Z1VJODFjU3NBNDhPcnUwdXJwM25xVGtLWVVRTFptcTZfMkZKRkV5M1VLODlTSzNoYUo0NDIxb1RlbnpVUW5MbVA0a3EtckxqbTluVHhUVmwxVUlRUk5TNkI1SXVSbWM5MlJzYU9u?oc=5"
-        },
-        {
-          "title": "This $10 Brush Makes Cleaning Gross Corners So Much Easier, According To Reviews - HuffPost",
-          "source": "Google News",
-          "publishedAt": "2026-03-10T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEZBUTZUMG15RkRMZC04Q3pFbkdONV9idXZmeU85Mzl3bUoyTHVkNTU1ZHNDOHNsQm5fZHJFdGZpUnpfWjVuZ0ROLW9aUUYyWGxVXzY5MnBmdGRZcEgyR1pSaXpFaDV6cG5fVXRDcWpVeWRsMlU3NFdmRjZmOHBKTDNxU1R3QkdsUFNDT9IBkgFBVV95cUxOMklBSTJwdEMtMjVMYnhWdWliWEFDbTlGaHRtcUFUcmRpRTRiWU1xUnJ3OWthdXJNRXI1RDFJNmo4MEVLYmQ1cC1DMFBxWjlJaElZZm1QWVBVQklPU3pqemVEaWZXMHVTdldUM0VRQXY5MzNsd1lMSUlVdTcyUjNRTVlQcXlwRzREQmJtRmRWY09vQQ?oc=5"
-        },
-        {
-          "title": "'Mighty little brush': This handy Amazon tool makes cleaning tight spaces a 'breeze' — and its under $20 - Yahoo Lifestyle Canada",
-          "source": "Google News",
-          "publishedAt": "2025-02-02T08:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEhyRlB4aXZhWUFQLV81OUpVOG9sU2g0eFl5eWhpd216a3UwWE5xekRIeFlqbGJjX3VBMi1UbHhITFlUQVlEM1BWYjBsSW85NWFFZEpFUjRteS16ejRpUVJpclZJZ1dHbTA4UThYX2tOY3prWE81QWktVmtTNTdMc0Z2UnNUcWRtaXU0RGpLMHc2ZGwyNkU2UmZMT3g4cFZJbGI2ZXFCdjk2MnlEaGpRQ200WGhSV0xobENKRFktZ0xuSF9ndUFLZ0ZrUFJsYWpvZ01VMVNB?oc=5"
-        },
-        {
-          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
-          "source": "Google News",
-          "publishedAt": "2023-08-24T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
-        }
-      ],
-      "rank": 4
     },
     {
       "slug": "pethair",
@@ -241,6 +193,54 @@
           "source": "Google News",
           "publishedAt": "2024-09-06T07:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GUlp0czJ0WG5JY0VlQUFxX0tUUlotdVZpVVg2SmpTYkJKanYtaEpvNlRzeHpkUk81YXJsV3o5dGVNT1BHMWhMdVZhOC1kZHA2a3ZLWFNQVTB2cng5dXpfOUhXS0VqdWd1YUhB?oc=5"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "slug": "crevice",
+      "name": "3-in-1 Crevice Cleaning Brush",
+      "signalScore": 40.5,
+      "signalLabel": "watch",
+      "evidence": {
+        "publicMentions": 10,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 2,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ]
+      },
+      "sampleSignals": [
+        {
+          "title": "Shoppers Say This BHG-Tested Scrub Brush Is the “Best Product” for Cleaning Dirty Grout and Bathroom Tiles - Better Homes & Gardens",
+          "source": "Google News",
+          "publishedAt": "2026-12-01T21:30:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1BMVTc0Q21qb3pqeXFUZTZwNVZHUlpzZXBZNHZka3ZZTjhWMXY5eFVVLTQ1bG1oV3lBYVd4ajQzVFI0ZmkzOFhQSGxJRHZ0bndENE5acHZPYnhqRkQ3WXRvX2RkRXFTRTlzLVdHM3ZwV0pJTW5YWi1qVXhHVFA5cU9qTEZYMXVndFE?oc=5"
+        },
+        {
+          "title": "This $8 Best-Selling Cleaning Tool Removes “Years’ Worth” of Lint From Dryer Vents—and It Can Prevent House Fires - Real Simple",
+          "source": "Google News",
+          "publishedAt": "2026-12-06T08:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG44UGZfeEdqak9pc1ptMTl4bV9CYnJkUnZBZUp3UzhrUG9sYy1JUGRSbFc1YWJZNXY5Z1VJODFjU3NBNDhPcnUwdXJwM25xVGtLWVVRTFptcTZfMkZKRkV5M1VLODlTSzNoYUo0NDIxb1RlbnpVUW5MbVA0a3EtckxqbTluVHhUVmwxVUlRUk5TNkI1SXVSbWM5MlJzYU9u?oc=5"
+        },
+        {
+          "title": "This $10 Brush Makes Cleaning Gross Corners So Much Easier, According To Reviews - HuffPost",
+          "source": "Google News",
+          "publishedAt": "2026-03-10T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEZBUTZUMG15RkRMZC04Q3pFbkdONV9idXZmeU85Mzl3bUoyTHVkNTU1ZHNDOHNsQm5fZHJFdGZpUnpfWjVuZ0ROLW9aUUYyWGxVXzY5MnBmdGRZcEgyR1pSaXpFaDV6cG5fVXRDcWpVeWRsMlU3NFdmRjZmOHBKTDNxU1R3QkdsUFNDT9IBkgFBVV95cUxOMklBSTJwdEMtMjVMYnhWdWliWEFDbTlGaHRtcUFUcmRpRTRiWU1xUnJ3OWthdXJNRXI1RDFJNmo4MEVLYmQ1cC1DMFBxWjlJaElZZm1QWVBVQklPU3pqemVEaWZXMHVTdldUM0VRQXY5MzNsd1lMSUlVdTcyUjNRTVlQcXlwRzREQmJtRmRWY09vQQ?oc=5"
+        },
+        {
+          "title": "'Mighty little brush': This handy Amazon tool makes cleaning tight spaces a 'breeze' — and its under $20 - Yahoo Lifestyle Canada",
+          "source": "Google News",
+          "publishedAt": "2025-02-02T08:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEhyRlB4aXZhWUFQLV81OUpVOG9sU2g0eFl5eWhpd216a3UwWE5xekRIeFlqbGJjX3VBMi1UbHhITFlUQVlEM1BWYjBsSW85NWFFZEpFUjRteS16ejRpUVJpclZJZ1dHbTA4UThYX2tOY3prWE81QWktVmtTNTdMc0Z2UnNUcWRtaXU0RGpLMHc2ZGwyNkU2UmZMT3g4cFZJbGI2ZXFCdjk2MnlEaGpRQ200WGhSV0xobENKRFktZ0xuSF9ndUFLZ0ZrUFJsYWpvZ01VMVNB?oc=5"
+        },
+        {
+          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
+          "source": "Google News",
+          "publishedAt": "2023-08-24T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
         }
       ],
       "rank": 5
