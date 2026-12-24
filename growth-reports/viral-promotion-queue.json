@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:58:36.500Z",
+  "updatedAt": "2026-12-24T10:57:51.822Z",
   "supplierIntegration": "awaiting-cj-auth",
   "items": [
     {
@@ -15,9 +15,9 @@
     },
     {
       "rank": 2,
-      "slug": "roll-up-dish-rack",
-      "product": "Roll-Up Dish Drying Rack",
-      "attentionScore": 73,
+      "slug": "hanging-closet-organizer",
+      "product": "Hanging Closet Organizer",
+      "attentionScore": 82.5,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
@@ -26,9 +26,9 @@
     },
     {
       "rank": 3,
-      "slug": "hanging-closet-organizer",
-      "product": "Hanging Closet Organizer",
-      "attentionScore": 71.3,
+      "slug": "roll-up-dish-rack",
+      "product": "Roll-Up Dish Drying Rack",
+      "attentionScore": 71.1,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,

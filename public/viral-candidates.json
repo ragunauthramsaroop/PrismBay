@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:58:36.500Z",
+  "updatedAt": "2026-12-24T10:57:51.822Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -12,9 +12,9 @@
       "attentionScore": 99.5,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 101,
-        "mentionsLast7Days": 2,
-        "mentionsLast30Days": 17,
+        "publicMentions": 110,
+        "mentionsLast7Days": 4,
+        "mentionsLast30Days": 20,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -39,10 +39,10 @@
             "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMjZhUU9BUlczekFKN1g3MzRic0sxaGlYeWxrNUNLeXdXVUlLY1hoUXI1bm5WamlTdDZZa0ZyT0t4Qy1TelV1MzJaaVR1TXM4NXo0NnV0N29uZFF4MFNoNE9HQ0FMRkZXUF92UGNRaDk3S05zY2QwSWp4NHo0M0NoRDY2RDdjUnFmQXZwN3NBYXZMVzN3Q2Vzc05jTlVFMzYtX0U4WlhjWHF0cGJzVkNSU1dhazhmLWxWbm1DcWd1UnJjV2dlVXBYRFZEM0lmLXdmb0ppOE1DR082RVBMNWVub2Y0a3RWZ0pSa3pzVE5JbERvMVRIaVNNUEN1OElKeWRfR1ZQcUFFeDNwamtJUXF3Z0wtbHcta2s?oc=5"
           },
           {
-            "title": "Save $15 on the Black+Decker Dust Buster handheld vacuum at Amazon and get it before Christmas - Mashable",
+            "title": "The Best Handheld Vacuums, Ranked: Our Best Overall Left No Crumbs (Literally) - TODAY.com",
             "source": "Google News",
-            "publishedAt": "2026-12-07T11:38:16.000Z",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFJ0YkZmNHBianQzUmNNSDhfdkdxT2RhRUw2dDNjZ2JNelAyc2xoLUNOcTdINGlwREpCUmpUVEc5dFB0ZkM0cHFCeEVFRWVoSkRPMkUwUDJmc2s5TnN1OElBUXZqdDhUWTA3alp6VEwzdkkxb3dfMnV2bkxrVGFLdElLVQ?oc=5"
+            "publishedAt": "2026-12-04T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVGNESy1mcnI2bkZCaVNyVDNkcm9meF9LRjlSdWF0eGJZeU5zZUFmaWc4MGlXOWx1QnlpcHdSbGoteld6TF9jWm5IYVhSUklzZklfYXdGbGtuYmpPSjdGLTItb1FFMjVYSm0xQkRMeGNPVjE0?oc=5"
           }
         ]
       },
@@ -58,15 +58,67 @@
       "rank": 1
     },
     {
+      "slug": "hanging-closet-organizer",
+      "name": "Hanging Closet Organizer",
+      "query": "hanging closet organizer",
+      "attentionScore": 82.5,
+      "attentionLabel": "high-attention",
+      "evidence": {
+        "publicMentions": 29,
+        "mentionsLast7Days": 3,
+        "mentionsLast30Days": 4,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "Can’t Close Your Drawer? Try This Clever Leggings Storage Solution Instead — It’s on Sale for Just $10 - People.com",
+            "source": "Google News",
+            "publishedAt": "2026-12-24T09:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3lVcmVsTWMzalJsQk9vVUVCTGN1LU1sMkdIQ0l1RTZuMDctbHI2b1FRVU9JRWJmSFZ2T1ZIWFVuallYLTQ5XzFmcU1VTENRQ01yOUsyRVdjQnhmYjFVWkVHZE92Q3VWcHpzWWZuemE3d205WEFCXzhwQ3l6THhuRjBEUDd3UGc?oc=5"
+          },
+          {
+            "title": "23 Amazon Storage Solutions That Will Tidy Up Every Room in Your Home This Month - Real Simple",
+            "source": "Google News",
+            "publishedAt": "2026-12-23T13:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LdHU2LVQ3NXFNc1BXT2hoOG1hQ09JT2VsUUN0X3laOHg1OFhsWGFMOE94ZElLVzd2SUwtU1ppNTBxLURlc1V3b1RTN2JhVXduTC16Ukl5TGZWNElwNVZWSDBmcVF4Wk1CZW5TWmp1UEE4dDB6YkxtTjhVV0VQRnc?oc=5"
+          },
+          {
+            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
+            "source": "Google News",
+            "publishedAt": "2026-12-19T19:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
+          },
+          {
+            "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - parade.com",
+            "source": "Google News",
+            "publishedAt": "2026-10-08T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 2
+    },
+    {
       "slug": "roll-up-dish-rack",
       "name": "Roll-Up Dish Drying Rack",
       "query": "roll up dish drying rack",
-      "attentionScore": 73,
+      "attentionScore": 71.1,
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 28,
         "mentionsLast7Days": 0,
-        "mentionsLast30Days": 4,
+        "mentionsLast30Days": 3,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -95,58 +147,6 @@
             "source": "Google News",
             "publishedAt": "2026-10-10T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PSDNxWDhTYlRZSUN2X0ctNlNPeGgzenE1MUdvaGRUWGt0SjNZc19BWnd4MEs3OXR0ZFBTaFlkRG1MbVJZdDN3a3RwYkZMLVBIcU9RM1ZiMmQ4ODRQbGFxYmdyMkxmdS0xa0JLbU8xWkJMaXRscHVCcA?oc=5"
-          }
-        ]
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 2
-    },
-    {
-      "slug": "hanging-closet-organizer",
-      "name": "Hanging Closet Organizer",
-      "query": "hanging closet organizer",
-      "attentionScore": 71.3,
-      "attentionLabel": "high-attention",
-      "evidence": {
-        "publicMentions": 28,
-        "mentionsLast7Days": 1,
-        "mentionsLast30Days": 2,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": [
-          {
-            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
-            "source": "Google News",
-            "publishedAt": "2026-12-19T19:30:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
-          },
-          {
-            "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - parade.com",
-            "source": "Google News",
-            "publishedAt": "2026-10-08T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
-          },
-          {
-            "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
-            "source": "Google News",
-            "publishedAt": "2026-07-12T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFp5N1QwRWRBSlduLVVKYUtGSWFaLXZWWnB3RGVZQ1VFVGotVkdhMWhKMTBxQ3JnVHpJVGJJd0FmYW5NcWgxdlhmM0MtMDNSZkVNa1BMZVdGTjlQSW5ET1paa2p6cFRtWVFMWHpna1ZjdlIzVzI0VnJfdHhJckhvY2RzaFpvZVFSQUE?oc=5"
-          },
-          {
-            "title": "I’m Overhauling My Storage with This Hack That Keeps Shoppers’ Closets ‘Neat and Organized’ for $7 Apiece - People.com",
-            "source": "Google News",
-            "publishedAt": "2026-11-13T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uelFOQnplWGhuT1RVTzB2QXZkTFZ6ekh5bF9Ma0RZMVZSQjRGOWZzazhSOVExblg5SnhWM2RWWkhrbmMxeE9mLTFyQXZFTVZSYWwyUTBYZDNSY1VQVHUzWlZrZi1ySDFSTVpHMnRvV19MdVJZNklRa0Fn?oc=5"
           }
         ]
       },
