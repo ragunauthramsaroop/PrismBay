@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T08:09:35.051Z",
+  "checkedAt": "2026-12-25T15:47:40.833Z",
   "source": "GitHub Actions accountability evidence",
   "refreshPolicy": "Best-effort GitHub schedules. Static snapshot; refresh does not run agents.",
   "summary": {
@@ -21,10 +21,10 @@
       "status": "fail",
       "reason": "worker_stale",
       "consequence": "replace_route",
-      "failureStreak": 21,
-      "runId": 51713332182,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51713332182",
-      "runAgeMinutes": 311,
+      "failureStreak": 22,
+      "runId": 51768811474,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51768811474",
+      "runAgeMinutes": 333,
       "artifactName": null,
       "artifactBytes": null,
       "remediation": null
@@ -42,7 +42,7 @@
       "failureStreak": 0,
       "runId": 51645500222,
       "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51645500222",
-      "runAgeMinutes": 811,
+      "runAgeMinutes": 1269,
       "artifactName": "prismbay-external-traffic-51645500222",
       "artifactBytes": 669221,
       "remediation": null
@@ -56,14 +56,14 @@
       "workflow": "ceo-autonomous-recovery.yml",
       "status": "fail",
       "reason": "worker_stale",
-      "consequence": "warning",
-      "failureStreak": 1,
-      "runId": 51737223995,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51737223995",
-      "runAgeMinutes": 120,
+      "consequence": "probation",
+      "failureStreak": 2,
+      "runId": 51795035721,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51795035721",
+      "runAgeMinutes": 118,
       "artifactName": null,
       "artifactBytes": null,
-      "remediation": null
+      "remediation": "requested_fresh_run_of_stale_original_workflow"
     },
     {
       "id": "paperclip-revenue",
@@ -74,11 +74,11 @@
       "workflow": "paperclip-revenue-ops.yml",
       "status": "fail",
       "reason": "worker_stale",
-      "consequence": "warning",
-      "failureStreak": 1,
-      "runId": 51701434819,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51701434819",
-      "runAgeMinutes": 405,
+      "consequence": "probation",
+      "failureStreak": 2,
+      "runId": 51760447519,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51760447519",
+      "runAgeMinutes": 399,
       "artifactName": null,
       "artifactBytes": null,
       "remediation": null
@@ -92,14 +92,14 @@
       "workflow": "paperclip-commerce-group.yml",
       "status": "fail",
       "reason": "worker_stale",
-      "consequence": "warning",
-      "failureStreak": 1,
-      "runId": 51735407700,
-      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51735407700",
-      "runAgeMinutes": 134,
+      "consequence": "probation",
+      "failureStreak": 2,
+      "runId": 51786978181,
+      "runUrl": "https://github.com/ragunauthramsaroop/PrismBay/actions/runs/51786978181",
+      "runAgeMinutes": 184,
       "artifactName": null,
       "artifactBytes": null,
-      "remediation": null
+      "remediation": "requested_fresh_run_of_stale_original_workflow"
     }
   ],
   "commercial": {
