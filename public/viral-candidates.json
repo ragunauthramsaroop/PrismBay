@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T10:57:51.822Z",
+  "updatedAt": "2026-12-25T11:09:04.591Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -12,9 +12,9 @@
       "attentionScore": 99.5,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 110,
-        "mentionsLast7Days": 4,
-        "mentionsLast30Days": 20,
+        "publicMentions": 101,
+        "mentionsLast7Days": 2,
+        "mentionsLast30Days": 16,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -85,16 +85,16 @@
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LdHU2LVQ3NXFNc1BXT2hoOG1hQ09JT2VsUUN0X3laOHg1OFhsWGFMOE94ZElLVzd2SUwtU1ppNTBxLURlc1V3b1RTN2JhVXduTC16Ukl5TGZWNElwNVZWSDBmcVF4Wk1CZW5TWmp1UEE4dDB6YkxtTjhVV0VQRnc?oc=5"
           },
           {
-            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
-            "source": "Google News",
-            "publishedAt": "2026-12-19T19:30:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
-          },
-          {
             "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - parade.com",
             "source": "Google News",
             "publishedAt": "2026-10-08T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
+          },
+          {
+            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
+            "source": "Google News",
+            "publishedAt": "2026-12-19T19:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
           }
         ]
       },
@@ -116,7 +116,7 @@
       "attentionScore": 71.1,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 28,
+        "publicMentions": 29,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 3,
         "sourcesAvailable": [
@@ -165,12 +165,12 @@
       "slug": "dryer-vent-cleaner-kit",
       "name": "Dryer Vent Cleaner Kit",
       "query": "dryer vent cleaner kit",
-      "attentionScore": 67,
-      "attentionLabel": "promotion-watch",
+      "attentionScore": 70.5,
+      "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 20,
+        "publicMentions": 23,
         "mentionsLast7Days": 1,
-        "mentionsLast30Days": 2,
+        "mentionsLast30Days": 1,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -235,10 +235,10 @@
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wVjR3S25uUmxHS180VmRZaHUzN3diM2EtZ29mYW1KTTJKX3BBSWlxOS1MZmtVSExfS1V5S2dCUFdjWDFnZW9FRjAyTTMtc0NKS1R3ZzFySGIzWVhkbll4NGhNV3lCMTg4VUN4YUh4elBKZUwwOUh2YQ?oc=5"
           },
           {
-            "title": "10 best bottle brushes to keep your water bottles squeaky clean - Queen City News",
+            "title": "10 best bottle brushes to keep your water bottles squeaky clean - Fox 59",
             "source": "Google News",
             "publishedAt": "2023-03-09T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhLM1MyeUozUGoyd0xVdjJ0aVZFSWU5VExGX0UwQUJHXzNrcko0b2NWUm5XUFlwY0M5ZW9ZdW5VYktROHZPUTM3TTI2aDJPZmc0ejhHZWpDb04yTGY2ODBUZnNRTVFTcURFWGtuVFdwVjVCYk1jUTJvVElQYU5SMWlMMWcyY1dUelJGQXBYLXYxa01RajIyeUFxS0Y4eHI0UHpQN0Q2cldDakRHR3BaNWYxVEJGakZyNjlaam1MX254Umx1eGp6alJUdVVqWXUtZm8xcE04aWk?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1llbmpyNi03cWFxUkZCMjVpbXM2emNVeGtQRC1vUWZveWxHZU5pWTBZb2hIQmhZeXlOdVlIblpob0JHSE1ra1NocUlJNUdOS0Q4ME5WRFhPbExLUEdUWm1OODU5eWFDZUQzSDZrbm9BVVdBRV9VQ2pIYnpvS1FrUWNSSUIyV1Z1WFFzdVI1V2NZTUFnd2FpYXQ4c1pMQjAzVG5DcVRRR3d1MHB6LUNhREpXQ1VlRW5kNTFRWE12ZmVmY0FTejlkTlNXd09wUnNPTHfSAdcBQVVfeXFMT1BCSVV5aXpOTXJoYklKY1FzdzlCS1dqYmx2cjVabFRpcHoyQkJwT2x1XzlDNmlJUXhZRW0wSzl1NGV3ZDhqbVd1UjRBd3h0Ym40dTNzWWFubU9QRW9yUVpBbVFmOVQzRGtwQ0RxYm41S0xoeVJQMkcxSGZzZzB3S0haY2Q4VXEzek9GWXRtWGo5TFZVT19XODgwdVhSMHdGaUN1akRtRV9tSU9SaklQaGdlWDhZLVJkOXBjbk5vTVlBZUZ4NjNyX3U1c1BNMHJKQ29XWW9JRjg?oc=5"
           },
           {
             "title": "These 19 Award-Winning Products Will Help Keep Your Baby Nourished and Fed - Parents",
