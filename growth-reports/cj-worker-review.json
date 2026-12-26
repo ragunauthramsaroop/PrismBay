@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "checkedAt": "2026-12-26T20:09:49.426Z",
+  "checkedAt": "2026-12-26T23:42:21.955Z",
   "market": "US",
   "authenticationVerified": true,
   "sourceCandidateCount": 15,
@@ -47,7 +47,7 @@
       "checkoutAllowed": false,
       "promotionPolicyAuthorized": true,
       "automaticPromotionAllowed": false,
-      "observedAt": "2026-12-26T20:09:49.426Z"
+      "observedAt": "2026-12-26T23:42:21.955Z"
     },
     {
       "slug": "hanging-closet-organizer",
@@ -75,7 +75,7 @@
       "checkoutAllowed": false,
       "promotionPolicyAuthorized": true,
       "automaticPromotionAllowed": false,
-      "observedAt": "2026-12-26T20:09:49.426Z"
+      "observedAt": "2026-12-26T23:42:21.955Z"
     },
     {
       "slug": "dryer-vent-cleaner-kit",
@@ -103,7 +103,7 @@
       "checkoutAllowed": false,
       "promotionPolicyAuthorized": true,
       "automaticPromotionAllowed": false,
-      "observedAt": "2026-12-26T20:09:49.426Z"
+      "observedAt": "2026-12-26T23:42:21.955Z"
     },
     {
       "slug": "cordless-handheld-vacuum",
