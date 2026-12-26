@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:09:04.591Z",
+  "updatedAt": "2026-12-26T10:39:41.360Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -13,7 +13,7 @@
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 101,
-        "mentionsLast7Days": 2,
+        "mentionsLast7Days": 1,
         "mentionsLast30Days": 16,
         "sourcesAvailable": [
           "Google News",
@@ -21,16 +21,16 @@
         ],
         "sampleSignals": [
           {
-            "title": "This ‘Small but Mighty’ Handheld Vacuum Sucks Up Debris ‘Effortlessly’ — It’s Just $34 at Amazon Today - People.com",
-            "source": "Google News",
-            "publishedAt": "2026-11-27T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkxxU0ZmSzhiU0djUzJuZFMwSTg2MnVqQXRtM2otVDZaVUxpT09ZaG1xRFdpc2FxMFEtdnpGcmxzMmJ0NVVtR3RGWVZaRktVZFcyXzNGVWlrcHdkcTJRa3BCWWgyU3lwTUlvTHUtNXNOUy1XY0cyYUdCVW5SdGtQOFBwaw?oc=5"
-          },
-          {
             "title": "Handheld Vacuums For Quick Messes, From $32 On Amazon - Southern Living",
             "source": "Google News",
             "publishedAt": "2026-12-04T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3NOQ3hoTlRIdWpVdlgzRXB1ZWhUbW5PUnUxUXFITUh1aWZBWXh4djdBV3JfaHFfSU1vRjVCWDN2VW0zNGE2NlZsMjdpT1FPLXhKNGRLV3JUdjVfSmE1cEZLQ0UyNEMzLUdTd3ZuSzVrbjZMdDNfUTY5cTQ2MEV1dHV6T2pPRUtzYXE0bjk5VEFZbzRjRXZvT1FJYmdJa0tF?oc=5"
+          },
+          {
+            "title": "This ‘Small but Mighty’ Handheld Vacuum Sucks Up Debris ‘Effortlessly’ — It’s Just $34 at Amazon Today - People.com",
+            "source": "Google News",
+            "publishedAt": "2026-11-27T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkxxU0ZmSzhiU0djUzJuZFMwSTg2MnVqQXRtM2otVDZaVUxpT09ZaG1xRFdpc2FxMFEtdnpGcmxzMmJ0NVVtR3RGWVZaRktVZFcyXzNGVWlrcHdkcTJRa3BCWWgyU3lwTUlvTHUtNXNOUy1XY0cyYUdCVW5SdGtQOFBwaw?oc=5"
           },
           {
             "title": "Amazon just slashed the price of a 'small but mighty' $300 Bissell vacuum to $180 —plus 19 more early Black Friday vacuum deals on Shark, Dyson and more - Yahoo Lifestyle Canada",
@@ -39,10 +39,10 @@
             "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMjZhUU9BUlczekFKN1g3MzRic0sxaGlYeWxrNUNLeXdXVUlLY1hoUXI1bm5WamlTdDZZa0ZyT0t4Qy1TelV1MzJaaVR1TXM4NXo0NnV0N29uZFF4MFNoNE9HQ0FMRkZXUF92UGNRaDk3S05zY2QwSWp4NHo0M0NoRDY2RDdjUnFmQXZwN3NBYXZMVzN3Q2Vzc05jTlVFMzYtX0U4WlhjWHF0cGJzVkNSU1dhazhmLWxWbm1DcWd1UnJjV2dlVXBYRFZEM0lmLXdmb0ppOE1DR082RVBMNWVub2Y0a3RWZ0pSa3pzVE5JbERvMVRIaVNNUEN1OElKeWRfR1ZQcUFFeDNwamtJUXF3Z0wtbHcta2s?oc=5"
           },
           {
-            "title": "The Best Handheld Vacuums, Ranked: Our Best Overall Left No Crumbs (Literally) - TODAY.com",
+            "title": "Save $15 on the Black+Decker Dust Buster handheld vacuum at Amazon and get it before Christmas - Mashable",
             "source": "Google News",
-            "publishedAt": "2026-12-04T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVGNESy1mcnI2bkZCaVNyVDNkcm9meF9LRjlSdWF0eGJZeU5zZUFmaWc4MGlXOWx1QnlpcHdSbGoteld6TF9jWm5IYVhSUklzZklfYXdGbGtuYmpPSjdGLTItb1FFMjVYSm0xQkRMeGNPVjE0?oc=5"
+            "publishedAt": "2026-12-07T11:38:16.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFJ0YkZmNHBianQzUmNNSDhfdkdxT2RhRUw2dDNjZ2JNelAyc2xoLUNOcTdINGlwREpCUmpUVEc5dFB0ZkM0cHFCeEVFRWVoSkRPMkUwUDJmc2s5TnN1OElBUXZqdDhUWTA3alp6VEwzdkkxb3dfMnV2bkxrVGFLdElLVQ?oc=5"
           }
         ]
       },
@@ -61,12 +61,12 @@
       "slug": "hanging-closet-organizer",
       "name": "Hanging Closet Organizer",
       "query": "hanging closet organizer",
-      "attentionScore": 82.5,
+      "attentionScore": 93.8,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 29,
-        "mentionsLast7Days": 3,
-        "mentionsLast30Days": 4,
+        "publicMentions": 33,
+        "mentionsLast7Days": 5,
+        "mentionsLast30Days": 6,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -91,10 +91,10 @@
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
           },
           {
-            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
+            "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
             "source": "Google News",
-            "publishedAt": "2026-12-19T19:30:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
+            "publishedAt": "2026-07-12T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFp5N1QwRWRBSlduLVVKYUtGSWFaLXZWWnB3RGVZQ1VFVGotVkdhMWhKMTBxQ3JnVHpJVGJJd0FmYW5NcWgxdlhmM0MtMDNSZkVNa1BMZVdGTjlQSW5ET1paa2p6cFRtWVFMWHpna1ZjdlIzVzI0VnJfdHhJckhvY2RzaFpvZVFSQUE?oc=5"
           }
         ]
       },
@@ -110,65 +110,13 @@
       "rank": 2
     },
     {
-      "slug": "roll-up-dish-rack",
-      "name": "Roll-Up Dish Drying Rack",
-      "query": "roll up dish drying rack",
-      "attentionScore": 71.1,
-      "attentionLabel": "high-attention",
-      "evidence": {
-        "publicMentions": 29,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 3,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": [
-          {
-            "title": "The Best Dish Racks to Keep Your Plates Organized and Countertop Dry - The New York Times",
-            "source": "Google News",
-            "publishedAt": "2026-11-24T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
-          },
-          {
-            "title": "We Tested 39 Dish Racks and Finally Found the Answer to Icky Sink Puddles - Food & Wine",
-            "source": "Google News",
-            "publishedAt": "2026-10-23T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUGNuSC1rX1FtUnpfZkRteUstbTBIalRVdzA3Q2JTX3FKSDNMcVJLUmVfU0Z3Mk1tSFhmbGpxZzMyRnRvYlNCLTRZS0FyNEJvWkdTUktsQU5MMGxKbVViOQ?oc=5"
-          },
-          {
-            "title": "The 11 Very Best Dish Racks - New York Magazine",
-            "source": "Google News",
-            "publishedAt": "2026-09-17T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNGhfekNqcklvNmFnN1NuTWVuWFJwLW5TWkxqakRXZVQxNk8yTlhWaGtubTRIT094Y09uNS16TFJoeGFJZ0VPYkVMNnpuRElpXzRjNVRQVG5JQWkzT0hBMnhfcm9FaF9M?oc=5"
-          },
-          {
-            "title": "I Put a Dish Rack in My Tiny Bathroom, and It Changed Everything - Yahoo Lifestyle Canada",
-            "source": "Google News",
-            "publishedAt": "2026-10-10T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PSDNxWDhTYlRZSUN2X0ctNlNPeGgzenE1MUdvaGRUWGt0SjNZc19BWnd4MEs3OXR0ZFBTaFlkRG1MbVJZdDN3a3RwYkZMLVBIcU9RM1ZiMmQ4ODRQbGFxYmdyMkxmdS0xa0JLbU8xWkJMaXRscHVCcA?oc=5"
-          }
-        ]
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 3
-    },
-    {
       "slug": "dryer-vent-cleaner-kit",
       "name": "Dryer Vent Cleaner Kit",
       "query": "dryer vent cleaner kit",
-      "attentionScore": 70.5,
+      "attentionScore": 74.1,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 23,
+        "publicMentions": 43,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 1,
         "sourcesAvailable": [
@@ -211,7 +159,111 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
+      "rank": 3
+    },
+    {
+      "slug": "roll-up-dish-rack",
+      "name": "Roll-Up Dish Drying Rack",
+      "query": "roll up dish drying rack",
+      "attentionScore": 73,
+      "attentionLabel": "high-attention",
+      "evidence": {
+        "publicMentions": 31,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 4,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "The Best Dish Racks to Keep Your Plates Organized and Countertop Dry - The New York Times",
+            "source": "Google News",
+            "publishedAt": "2026-11-24T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
+          },
+          {
+            "title": "Your Sponge Holder Is Harboring ‘Mold or Mildew’ — This Hack Is ‘a Lot More Sanitary’ and ‘Maximizes Space’ - Food & Wine",
+            "source": "Google News",
+            "publishedAt": "2026-10-09T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPczhnRmZTSThDRlB0SERmaHF5dGJ0WFhPZWhCSVlmU2JHU012UVRlN05OOXl3V2RoUFo4UXR3UU52c25BZVdibFRWV0JKZkFtZGZXakVrazg0V0hfZTgyZGJMbUlMQ3JJMHpud1dRcUVjUUpRV25aYzZ0VDVPMi1XNzVjbk8xckZoa2tfVUJ3amI?oc=5"
+          },
+          {
+            "title": "The 11 Very Best Dish Racks - New York Magazine",
+            "source": "Google News",
+            "publishedAt": "2026-09-17T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNGhfekNqcklvNmFnN1NuTWVuWFJwLW5TWkxqakRXZVQxNk8yTlhWaGtubTRIT094Y09uNS16TFJoeGFJZ0VPYkVMNnpuRElpXzRjNVRQVG5JQWkzT0hBMnhfcm9FaF9M?oc=5"
+          },
+          {
+            "title": "I Put a Dish Rack in My Tiny Bathroom, and It Changed Everything - Yahoo Lifestyle Canada",
+            "source": "Google News",
+            "publishedAt": "2026-10-10T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PSDNxWDhTYlRZSUN2X0ctNlNPeGgzenE1MUdvaGRUWGt0SjNZc19BWnd4MEs3OXR0ZFBTaFlkRG1MbVJZdDN3a3RwYkZMLVBIcU9RM1ZiMmQ4ODRQbGFxYmdyMkxmdS0xa0JLbU8xWkJMaXRscHVCcA?oc=5"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
       "rank": 4
+    },
+    {
+      "slug": "appliance-cord-organizer",
+      "name": "Appliance Cord Organizer",
+      "query": "appliance cord organizer",
+      "attentionScore": 38.2,
+      "attentionLabel": "research",
+      "evidence": {
+        "publicMentions": 7,
+        "mentionsLast7Days": 1,
+        "mentionsLast30Days": 1,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "I Didn’t Think There Was a Fix for My Tiny Kitchen — Until I Found These 43-Cent Tools - Food & Wine",
+            "source": "Google News",
+            "publishedAt": "2026-07-26T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XNnJBdTh6VUQxUTZOdlQxQ1RNNEp5ZUxwTThBSEQxLTRJSHZPSFRxUUNCZFduYlBTa1hHYjg5MU9IUXJidkJjM0Njb0ZCQnZMM3pzYmVjRDQ4ZnlPV1hqanNscWJpT3pLMkQ2OWFvSHBHMldzUzFBd2dtSzFfNkk?oc=5"
+          },
+          {
+            "title": "8 KitchenAid Mixer Attachments & Accessories Worth Buying—And 4 That Aren’t - PureWow",
+            "source": "Google News",
+            "publishedAt": "2025-02-28T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9na0hpX3ZWQzRoUmlTaFNSRF9WUlI1X1A2X21vZlRzdXJRRTVnTksyb21PWlFma2N6WE80cG03OVVQZjFkNjQweEJsb3p6VjBzUTF1VlhwaDgzYlY5TktDTw?oc=5"
+          },
+          {
+            "title": "23 Brilliant Accessories For All The Big-Ticket Christmas Presents Under The Tree - Bored Panda",
+            "source": "Google News",
+            "publishedAt": "2026-12-26T01:17:24.000Z",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2NzJvcVZyR3o2cXktMnhOZURzaVE3T3JoV3dlaXZYZWwtaXFwN0hIbW1qZ2Q4SGI0Y0FKaW5NNkhqVDMzY0tmWXJoTUJNZ2ZyNUt6QUo1MXIyY3pBak1qcFA5eXhQN2JINHduSmtGR1JYdEtibEpJX3NqMHo?oc=5"
+          },
+          {
+            "title": "30 Most Useful Amazon Products Under $30 - Taste of Home",
+            "source": "Google News",
+            "publishedAt": "2024-12-19T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VHZmbDExRHlEdnRBa2RmWUI3REc1RUkyX05RWlB1QWlQVWVVVjZIbzlRMXY5Qm9UaDlOZDlHNF8tcXIzNzlWMFFxN0dDeXAyMGYwNmNVVnB5UWh0WnBEN2MxR1RWc2hnZTdpc1l5cw?oc=5"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 5
     },
     {
       "slug": "bottle-brush-set",
@@ -247,62 +299,10 @@
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVDlIY3NTbzNFWlY3Wm1XNF95cktMX2ZDckhFNlJ0UEdudUEzbDEzSlo4MHpqc0pMUmxYZm9uWU5BNkVBUG1xblhkcm1fMm9jX1ZSeUQ4OFFDUWJHbUNoclBVNDFKRmt2NWFDZ204eWhLQU5FR0xJSFJpZWxwT3M?oc=5"
           },
           {
-            "title": "Supremely Useful Under-$30 Gifts For All The Practical People You Know - HuffPost",
+            "title": "If You’re Worried About What’s in Your Baby Food, Here’s Everything You Need to Make Your Own - bestproducts.com",
             "source": "Google News",
-            "publishedAt": "2023-12-05T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVzIxSXRFcGtTaWI3cnNsTWJYSFFydW1iUFBRUnNJY0Z1UVIwWTE3STJUclVlV2JUdVg0eEpPV0JIQVg3eW81eVFDSkMyU0h4eTBrYlBvWWxaNV84REtWYmlzZ2NSZS1YRmZaV3N1Y01UUFJFYWl3OEFYZFpWTlFEcnJvdGVtclNjUHdoNUEya05jWVHSAZgBQVVfeXFMTzJYdUZ5UTYwaGgxZldHOEZteUcwTFVlbzUxRVp6TlBnVUZTc3puRDh2eWJuNFlIc2ZZTS1jSU9oaG1QR1h2R2VNZWtacVdWMzNITDc4cjUyQWZfWnN4WFprTTZwSnBMLU9jcTJSYUZNT1hEc0IwQThGeERMLVpWOUxOd0hrQTQ5cHFCLVh4RVVpZG1PV2k1WlU?oc=5"
-          }
-        ]
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 5
-    },
-    {
-      "slug": "appliance-cord-organizer",
-      "name": "Appliance Cord Organizer",
-      "query": "appliance cord organizer",
-      "attentionScore": 30.8,
-      "attentionLabel": "low-signal",
-      "evidence": {
-        "publicMentions": 6,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 0,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": [
-          {
-            "title": "I Didn’t Think There Was a Fix for My Tiny Kitchen — Until I Found These 43-Cent Tools - Food & Wine",
-            "source": "Google News",
-            "publishedAt": "2026-07-26T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XNnJBdTh6VUQxUTZOdlQxQ1RNNEp5ZUxwTThBSEQxLTRJSHZPSFRxUUNCZFduYlBTa1hHYjg5MU9IUXJidkJjM0Njb0ZCQnZMM3pzYmVjRDQ4ZnlPV1hqanNscWJpT3pLMkQ2OWFvSHBHMldzUzFBd2dtSzFfNkk?oc=5"
-          },
-          {
-            "title": "8 KitchenAid Mixer Attachments & Accessories Worth Buying—And 4 That Aren’t - PureWow",
-            "source": "Google News",
-            "publishedAt": "2025-02-28T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9na0hpX3ZWQzRoUmlTaFNSRF9WUlI1X1A2X21vZlRzdXJRRTVnTksyb21PWlFma2N6WE80cG03OVVQZjFkNjQweEJsb3p6VjBzUTF1VlhwaDgzYlY5TktDTw?oc=5"
-          },
-          {
-            "title": "30 Most Useful Amazon Products Under $30 - Taste of Home",
-            "source": "Google News",
-            "publishedAt": "2024-12-19T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VHZmbDExRHlEdnRBa2RmWUI3REc1RUkyX05RWlB1QWlQVWVVVjZIbzlRMXY5Qm9UaDlOZDlHNF8tcXIzNzlWMFFxN0dDeXAyMGYwNmNVVnB5UWh0WnBEN2MxR1RWc2hnZTdpc1l5cw?oc=5"
-          },
-          {
-            "title": "Cool Gadgets to Buy on Amazon - Gagadget.com",
-            "source": "Google News",
-            "publishedAt": "2023-10-11T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vTDA0Q1FFVnpqRk1QSDcwUmJGQ0JpUzlTTVo0V0NJZ1VVWVp2TDdxcHBFNUpyenBqMENleHVxLTBuSWtiTU1yMjltMElKdzJQMUR6cGFQeGJaUTZubk5uZkdWbFFKek5mSUo0eTZGQlRHMjjSAXhBVV95cUxQdmhjZ1M2cHl2SF9RQ1lYN284ZkZIQjNLYmpaM05oX2tCU002Ymo1OE9WS2YtNFh1cnJLOHlFU0NIYzRhclIxTkNmOHNVNFVCdVZqUXJoOWJrbW93eXhnTWNBYU5EY3NJQ3V1a3Z1ZWtqMFV6UlhxRTM?oc=5"
+            "publishedAt": "2021-02-05T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ETG9uOWNrUVk4UkxTaUhLU0lLOVlFRDhDRzI0YVdGckdGTHBPdUEzaHY3MW1QUTJUUTBScmlVTk1Vai1tbkdKNmJObDdxZjNZSU9SNDdkQjhwU3l1YS1RTEt2RnN4VUpvQ2hhVnFRNkY5b01pVVNoME5IMA?oc=5"
           }
         ]
       },
@@ -398,6 +398,46 @@
       "rank": 8
     },
     {
+      "slug": "rug-grippers",
+      "name": "Reusable Rug Grippers",
+      "query": "rug grippers reusable",
+      "attentionScore": 25,
+      "attentionLabel": "low-signal",
+      "evidence": {
+        "publicMentions": 2,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 1,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "Met Gala 2025's 'fabulous' blue carpet was made by this Kerala brand from Alleppey: 'Incredibly proud' | Fashion Trends - Hindustan Times",
+            "source": "Google News",
+            "publishedAt": "2025-05-06T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHhfWl84emR2bHk3dlJFbW9aMGswWnJfbTJCejU4LUw4ZEVPYldrd09WNVQ4ZkhwYkkxWTJ4UWx5QkdydEhOR3JXdkowREhqaHlNTm5oclVBUnRNNFIzUGxnNVBpblI1U2hsTjNFR0hLamxETnNZMlpvNWdHMFhXNnlEMUVTMlVMUTV6bmZ0dmtXdDI1SHlnb0dyUzczZllqUFdwbnBQSURMQVBHNnhjeXZtaGRHWmUtaTZTNlVWcXU4YVRpSndZanpHcDJzZ2s4bHBhX3hJVzRRMk5IZUpKQUhzUG01cDJYTW1KTEFtVFNOT2xVOXpQYtIB_gFBVV95cUxOcnBVVjlNZC1ZYU1xc0FtczV6ZU42T3NkQlBydnVCYTRlUGZBSzg4ZUtVU3pockpDck5Hc3B2SjZWMTBwMHB0ZWJoRC1LY3FNTm0tLTdiTHJTZkZQWUJTcXc1eHhtdlJhbGtJMmlvcHo3bDFlZEI5WnVqTmdEN181MEoxWThjcTJiS2NPYTFRemw0NTZtVmItM2JBUE1RcE1jazF5M2JhazI4R1RPZmhndFo0QVJzOFNxb3hCS1hsUHgzUi1UdUdRU05iaV92YzU1YnNtdXY4SlZaRFJGRXF6RkZ2ak1QWmVWRFhiV29vaFZUbE1HOTBkbVkzWVM5QQ?oc=5"
+          },
+          {
+            "title": "Your Rugs Won’t Budge at All, Thanks to These Powerful Stickers (They’re Reusable Too!)",
+            "source": "Bing News",
+            "publishedAt": "2026-12-15T12:15:00.000Z",
+            "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f996f99974a158133fbeb8836c561&url=https%3a%2f%2fwww.apartmenttherapy.com%2fgorilla-grip-reusable-rug-grippers-37703542&c=14693834793169510382&mkt=en-us"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 9
+    },
+    {
       "slug": "self-standing-floor-mop",
       "name": "Self-Standing Floor Mop",
       "query": "self standing floor mop",
@@ -429,7 +469,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 9
+      "rank": 10
     },
     {
       "slug": "extendable-high-zone-duster",
@@ -456,7 +496,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 10
+      "rank": 11
     },
     {
       "slug": "pan-scraper",
@@ -473,40 +513,6 @@
           "Bing News"
         ],
         "sampleSignals": []
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 11
-    },
-    {
-      "slug": "rug-grippers",
-      "name": "Reusable Rug Grippers",
-      "query": "rug grippers reusable",
-      "attentionScore": 21.3,
-      "attentionLabel": "low-signal",
-      "evidence": {
-        "publicMentions": 1,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 0,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": [
-          {
-            "title": "Met Gala 2025's 'fabulous' blue carpet was made by this Kerala brand from Alleppey: 'Incredibly proud' | Fashion Trends - Hindustan Times",
-            "source": "Google News",
-            "publishedAt": "2025-05-06T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHhfWl84emR2bHk3dlJFbW9aMGswWnJfbTJCejU4LUw4ZEVPYldrd09WNVQ4ZkhwYkkxWTJ4UWx5QkdydEhOR3JXdkowREhqaHlNTm5oclVBUnRNNFIzUGxnNVBpblI1U2hsTjNFR0hLamxETnNZMlpvNWdHMFhXNnlEMUVTMlVMUTV6bmZ0dmtXdDI1SHlnb0dyUzczZllqUFdwbnBQSURMQVBHNnhjeXZtaGRHWmUtaTZTNlVWcXU4YVRpSndZanpHcDJzZ2s4bHBhX3hJVzRRMk5IZUpKQUhzUG01cDJYTW1KTEFtVFNOT2xVOXpQYtIB_gFBVV95cUxOcnBVVjlNZC1ZYU1xc0FtczV6ZU42T3NkQlBydnVCYTRlUGZBSzg4ZUtVU3pockpDck5Hc3B2SjZWMTBwMHB0ZWJoRC1LY3FNTm0tLTdiTHJTZkZQWUJTcXc1eHhtdlJhbGtJMmlvcHo3bDFlZEI5WnVqTmdEN181MEoxWThjcTJiS2NPYTFRemw0NTZtVmItM2JBUE1RcE1jazF5M2JhazI4R1RPZmhndFo0QVJzOFNxb3hCS1hsUHgzUi1UdUdRU05iaV92YzU1YnNtdXY4SlZaRFJGRXF6RkZ2ak1QWmVWRFhiV29vaFZUbE1HOTBkbVkzWVM5QQ?oc=5"
-          }
-        ]
       },
       "supplier": null,
       "supplierReady": false,
