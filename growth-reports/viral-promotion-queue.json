@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:39:41.360Z",
+  "updatedAt": "2026-12-27T10:44:37.174Z",
   "supplierIntegration": "awaiting-cj-auth",
   "items": [
     {
@@ -17,7 +17,7 @@
       "rank": 2,
       "slug": "hanging-closet-organizer",
       "product": "Hanging Closet Organizer",
-      "attentionScore": 93.8,
+      "attentionScore": 78.8,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
@@ -26,9 +26,9 @@
     },
     {
       "rank": 3,
-      "slug": "dryer-vent-cleaner-kit",
-      "product": "Dryer Vent Cleaner Kit",
-      "attentionScore": 74.1,
+      "slug": "roll-up-dish-rack",
+      "product": "Roll-Up Dish Drying Rack",
+      "attentionScore": 74.9,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
@@ -37,9 +37,9 @@
     },
     {
       "rank": 4,
-      "slug": "roll-up-dish-rack",
-      "product": "Roll-Up Dish Drying Rack",
-      "attentionScore": 73,
+      "slug": "dryer-vent-cleaner-kit",
+      "product": "Dryer Vent Cleaner Kit",
+      "attentionScore": 74.1,
       "supplierReady": false,
       "freightReady": false,
       "promotionReady": false,
