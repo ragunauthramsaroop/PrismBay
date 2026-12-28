@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T10:44:37.174Z",
+  "updatedAt": "2026-12-28T12:32:30.979Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -33,16 +33,16 @@
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWERvYXZ6WVlFU0xQaHEzUmRnVVFrTWJEbVMyTk9fNm5NWEFsV2pHUEhrZ1gtV095cnh5ZDhQQWFmNFNwWURXbjFkSjlRUURDY0Z6NGtBZHZXa3hXS1lBQ1RYdTRCWHIzQXZQSXpfMDZaSmhsajd0ZmxrT0VxUndXdHJKVXJZZm4xUFZMZVctdnE?oc=5"
           },
           {
+            "title": "Amazon just slashed the price of a 'small but mighty' $300 Bissell vacuum to $180 —plus 19 more early Black Friday vacuum deals on Shark, Dyson and more - Yahoo Lifestyle Canada",
+            "source": "Google News",
+            "publishedAt": "2026-11-17T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMjZhUU9BUlczekFKN1g3MzRic0sxaGlYeWxrNUNLeXdXVUlLY1hoUXI1bm5WamlTdDZZa0ZyT0t4Qy1TelV1MzJaaVR1TXM4NXo0NnV0N29uZFF4MFNoNE9HQ0FMRkZXUF92UGNRaDk3S05zY2QwSWp4NHo0M0NoRDY2RDdjUnFmQXZwN3NBYXZMVzN3Q2Vzc05jTlVFMzYtX0U4WlhjWHF0cGJzVkNSU1dhazhmLWxWbm1DcWd1UnJjV2dlVXBYRFZEM0lmLXdmb0ppOE1DR082RVBMNWVub2Y0a3RWZ0pSa3pzVE5JbERvMVRIaVNNUEN1OElKeWRfR1ZQcUFFeDNwamtJUXF3Z0wtbHcta2s?oc=5"
+          },
+          {
             "title": "Ring in the holidays with a clean home. Here are the best Cyber Monday vacuum deals | CNN Underscored - CNN",
             "source": "Google News",
             "publishedAt": "2026-12-01T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUxHWk91S04yZWF5X25lWXhwYmd2RlBFR09XZHIteXZ2Y3JRYVB6eTNLWXVmZm5GakNENEl6ZVExa0tOZmhMdGFERncwUFE3OGhyNWJTWktlTkdneFlTQlQ0bEt2YU95c0JCVmJYQklxb3NtSFJXdm1vS2hVNjRyUksyM3k?oc=5"
-          },
-          {
-            "title": "The Best Handheld Vacuums, Ranked: Our Best Overall Left No Crumbs (Literally) - TODAY.com",
-            "source": "Google News",
-            "publishedAt": "2026-12-04T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVGNESy1mcnI2bkZCaVNyVDNkcm9meF9LRjlSdWF0eGJZeU5zZUFmaWc4MGlXOWx1QnlpcHdSbGoteld6TF9jWm5IYVhSUklzZklfYXdGbGtuYmpPSjdGLTItb1FFMjVYSm0xQkRMeGNPVjE0?oc=5"
           }
         ]
       },
@@ -61,11 +61,11 @@
       "slug": "hanging-closet-organizer",
       "name": "Hanging Closet Organizer",
       "query": "hanging closet organizer",
-      "attentionScore": 78.8,
+      "attentionScore": 82.5,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 31,
-        "mentionsLast7Days": 2,
+        "publicMentions": 44,
+        "mentionsLast7Days": 3,
         "mentionsLast30Days": 4,
         "sourcesAvailable": [
           "Google News",
@@ -79,10 +79,10 @@
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3lVcmVsTWMzalJsQk9vVUVCTGN1LU1sMkdIQ0l1RTZuMDctbHI2b1FRVU9JRWJmSFZ2T1ZIWFVuallYLTQ5XzFmcU1VTENRQ01yOUsyRVdjQnhmYjFVWkVHZE92Q3VWcHpzWWZuemE3d205WEFCXzhwQ3l6THhuRjBEUDd3UGc?oc=5"
           },
           {
-            "title": "23 Amazon Storage Solutions That Will Tidy Up Every Room in Your Home This Month - Real Simple",
+            "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
             "source": "Google News",
-            "publishedAt": "2026-12-23T13:30:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LdHU2LVQ3NXFNc1BXT2hoOG1hQ09JT2VsUUN0X3laOHg1OFhsWGFMOE94ZElLVzd2SUwtU1ppNTBxLURlc1V3b1RTN2JhVXduTC16Ukl5TGZWNElwNVZWSDBmcVF4Wk1CZW5TWmp1UEE4dDB6YkxtTjhVV0VQRnc?oc=5"
+            "publishedAt": "2026-12-19T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
           },
           {
             "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - parade.com",
@@ -116,7 +116,7 @@
       "attentionScore": 74.9,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 30,
+        "publicMentions": 28,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 3,
         "sourcesAvailable": [
@@ -137,10 +137,10 @@
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
           },
           {
-            "title": "Your Sponge Holder Is Harboring ‘Mold or Mildew’ — This Hack Is ‘a Lot More Sanitary’ and ‘Maximizes Space’ - Food & Wine",
+            "title": "We Tested 39 Dish Racks and Finally Found the Answer to Icky Sink Puddles - Food & Wine",
             "source": "Google News",
-            "publishedAt": "2026-10-09T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPczhnRmZTSThDRlB0SERmaHF5dGJ0WFhPZWhCSVlmU2JHU012UVRlN05OOXl3V2RoUFo4UXR3UU52c25BZVdibFRWV0JKZkFtZGZXakVrazg0V0hfZTgyZGJMbUlMQ3JJMHpud1dRcUVjUUpRV25aYzZ0VDVPMi1XNzVjbk8xckZoa2tfVUJ3amI?oc=5"
+            "publishedAt": "2026-10-23T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUGNuSC1rX1FtUnpfZkRteUstbTBIalRVdzA3Q2JTX3FKSDNMcVJLUmVfU0Z3Mk1tSFhmbGpxZzMyRnRvYlNCLTRZS0FyNEJvWkdTUktsQU5MMGxKbVViOQ?oc=5"
           },
           {
             "title": "The 11 Very Best Dish Racks - New York Magazine",
@@ -168,7 +168,7 @@
       "attentionScore": 74.1,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 46,
+        "publicMentions": 47,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 1,
         "sourcesAvailable": [
@@ -217,10 +217,10 @@
       "slug": "appliance-cord-organizer",
       "name": "Appliance Cord Organizer",
       "query": "appliance cord organizer",
-      "attentionScore": 40,
+      "attentionScore": 38.2,
       "attentionLabel": "research",
       "evidence": {
-        "publicMentions": 8,
+        "publicMentions": 7,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 1,
         "sourcesAvailable": [
@@ -269,10 +269,10 @@
       "slug": "bottle-brush-set",
       "name": "Bottle Brush Cleaning Set",
       "query": "bottle brush cleaning set",
-      "attentionScore": 33.6,
+      "attentionScore": 31.8,
       "attentionLabel": "low-signal",
       "evidence": {
-        "publicMentions": 7,
+        "publicMentions": 6,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
@@ -299,10 +299,10 @@
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVDlIY3NTbzNFWlY3Wm1XNF95cktMX2ZDckhFNlJ0UEdudUEzbDEzSlo4MHpqc0pMUmxYZm9uWU5BNkVBUG1xblhkcm1fMm9jX1ZSeUQ4OFFDUWJHbUNoclBVNDFKRmt2NWFDZ204eWhLQU5FR0xJSFJpZWxwT3M?oc=5"
           },
           {
-            "title": "Supremely Useful Under-$30 Gifts For All The Practical People You Know - HuffPost",
+            "title": "If You’re Worried About What’s in Your Baby Food, Here’s Everything You Need to Make Your Own - bestproducts.com",
             "source": "Google News",
-            "publishedAt": "2024-11-30T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObC1lU2xjbFc3a204VFh6c3BJbXRHNmw5UE1IX3hKTXJlbzJTeGY4UVNEZ3VmbGM5ckFzVXMwUjl0MHZOcHFOMTJhRjdQWjA2N19GRkVCRnlaR283YWFPeW1rYnRRakhsaDcyMTFjWHB1TDJjSVNEdlhBRmZLX2ExajVRekxFcmdVa0JmSHdsUnJLSWtGTXFHTtIBngFBVV95cUxORmJEeUtBci1ja2M0aGd1X05rSkZTMEN5LV9aZXJGcm8xUTBmZ3ZZU2JtUWV5ZVlKUGI4WEVmcVdldVNpTlZab2FIVGRmMVhJemhxRHFNTzQ3OWRpUzVKVDdZdExzTDZ1ZjIxRW5lYVJIZzVxdlowS1VDdTZNRmNuWVhjR0VVYXBPREFEbnRMTkxXVVk4Y3FwMDJvQ2N4UQ?oc=5"
+            "publishedAt": "2021-02-05T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ETG9uOWNrUVk4UkxTaUhLU0lLOVlFRDhDRzI0YVdGckdGTHBPdUEzaHY3MW1QUTJUUTBScmlVTk1Vai1tbkdKNmJObDdxZjNZSU9SNDdkQjhwU3l1YS1RTEt2RnN4VUpvQ2hhVnFRNkY5b01pVVNoME5IMA?oc=5"
           }
         ]
       },
@@ -358,6 +358,46 @@
       "rank": 7
     },
     {
+      "slug": "rug-grippers",
+      "name": "Reusable Rug Grippers",
+      "query": "rug grippers reusable",
+      "attentionScore": 25,
+      "attentionLabel": "low-signal",
+      "evidence": {
+        "publicMentions": 2,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 1,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "Met Gala 2025's 'fabulous' blue carpet was made by this Kerala brand from Alleppey: 'Incredibly proud' | Fashion Trends - Hindustan Times",
+            "source": "Google News",
+            "publishedAt": "2025-05-06T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHhfWl84emR2bHk3dlJFbW9aMGswWnJfbTJCejU4LUw4ZEVPYldrd09WNVQ4ZkhwYkkxWTJ4UWx5QkdydEhOR3JXdkowREhqaHlNTm5oclVBUnRNNFIzUGxnNVBpblI1U2hsTjNFR0hLamxETnNZMlpvNWdHMFhXNnlEMUVTMlVMUTV6bmZ0dmtXdDI1SHlnb0dyUzczZllqUFdwbnBQSURMQVBHNnhjeXZtaGRHWmUtaTZTNlVWcXU4YVRpSndZanpHcDJzZ2s4bHBhX3hJVzRRMk5IZUpKQUhzUG01cDJYTW1KTEFtVFNOT2xVOXpQYtIB_gFBVV95cUxOcnBVVjlNZC1ZYU1xc0FtczV6ZU42T3NkQlBydnVCYTRlUGZBSzg4ZUtVU3pockpDck5Hc3B2SjZWMTBwMHB0ZWJoRC1LY3FNTm0tLTdiTHJTZkZQWUJTcXc1eHhtdlJhbGtJMmlvcHo3bDFlZEI5WnVqTmdEN181MEoxWThjcTJiS2NPYTFRemw0NTZtVmItM2JBUE1RcE1jazF5M2JhazI4R1RPZmhndFo0QVJzOFNxb3hCS1hsUHgzUi1UdUdRU05iaV92YzU1YnNtdXY4SlZaRFJGRXF6RkZ2ak1QWmVWRFhiV29vaFZUbE1HOTBkbVkzWVM5QQ?oc=5"
+          },
+          {
+            "title": "Your Rugs Won’t Budge at All, Thanks to These Powerful Stickers (They’re Reusable Too!)",
+            "source": "Bing News",
+            "publishedAt": "2026-12-15T12:15:00.000Z",
+            "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3256e1cf4c4797a492af002d306079&url=https%3a%2f%2fwww.apartmenttherapy.com%2fgorilla-grip-reusable-rug-grippers-37703542&c=14693834793169510382&mkt=en-us"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 8
+    },
+    {
       "slug": "window-washer-squeegee",
       "name": "3-in-1 Window Washer & Squeegee",
       "query": "window washer squeegee",
@@ -389,7 +429,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 8
+      "rank": 9
     },
     {
       "slug": "self-standing-floor-mop",
@@ -423,7 +463,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 9
+      "rank": 10
     },
     {
       "slug": "extendable-high-zone-duster",
@@ -450,40 +490,13 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 10
+      "rank": 11
     },
     {
       "slug": "pan-scraper",
       "name": "Non-Scratch Pan Scraper",
       "query": "pan scraper cleaning tool",
       "attentionScore": 21.5,
-      "attentionLabel": "low-signal",
-      "evidence": {
-        "publicMentions": 0,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 0,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": []
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 11
-    },
-    {
-      "slug": "rug-grippers",
-      "name": "Reusable Rug Grippers",
-      "query": "rug grippers reusable",
-      "attentionScore": 19.5,
       "attentionLabel": "low-signal",
       "evidence": {
         "publicMentions": 0,
