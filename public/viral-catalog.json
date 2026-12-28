@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:40:18.550Z",
+  "updatedAt": "2026-12-28T07:27:58.456Z",
   "market": "US",
   "methodology": "Public-news attention, freshness, and short-form demonstration fit. This is not PrismBay sales data and is not a TikTok, Amazon, Google, or Bing product ranking.",
   "refreshTargetHours": 6,
@@ -11,7 +11,7 @@
       "signalScore": 82,
       "signalLabel": "high-attention",
       "evidence": {
-        "publicMentions": 84,
+        "publicMentions": 88,
         "mentionsLast7Days": 2,
         "mentionsLast30Days": 4,
         "sourcesAvailable": [
@@ -56,12 +56,12 @@
     {
       "slug": "mattress-vacuum",
       "name": "Mattress Vacuum",
-      "signalScore": 79,
+      "signalScore": 77.5,
       "signalLabel": "high-attention",
       "evidence": {
         "publicMentions": 109,
         "mentionsLast7Days": 1,
-        "mentionsLast30Days": 5,
+        "mentionsLast30Days": 4,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -100,6 +100,54 @@
         }
       ],
       "rank": 2
+    },
+    {
+      "slug": "garment-steamer",
+      "name": "Portable Garment Steamer",
+      "signalScore": 71,
+      "signalLabel": "high-attention",
+      "evidence": {
+        "publicMentions": 26,
+        "mentionsLast7Days": 2,
+        "mentionsLast30Days": 3,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ]
+      },
+      "sampleSignals": [
+        {
+          "title": "Before You Buy: From wattage and water tank capacity to steam output, what to check in a portable garment steamer | Hindustan Times - Hindustan Times",
+          "source": "Google News",
+          "publishedAt": "2026-12-27T00:29:07.000Z",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTTFnRGx1ZGRBTWdxaU50dGRrV09iODdGSHJFMWhxY0czXzVkTXJBYmdqUzh6M1JmQm9vcEx1UW9lcDN4NC1aUDVlb3NJaEdJSjItX3VaUGtNSGc5VFVjUE80djhiWThFUHlnNkZWdXRGS1Iwc2oyNzRZeDl0VFhsVFB0c1kwTXY3NkYwRzVUSWM0Uk9SejZwalhSTEkwTGJpempDZzdqcXBwcFI4bzdnZ1I1eVB1Ym45T1FSdUctUWktSThFQVUxSDJLdkJzZU9wTGFSUDM3dEF4MFRIM3A3SXBsbGlwbG1jVW1ld09aNDdhQ1RUSUoyeDF0aURqYklnbFAtai1PYlVONHdEa0RVOUhRb9IBmAJBVV95cUxPekFlQlpvSTVsREw4dEdTNzRwVUFpMDNlSE1fb2Y5UW5IMTBYaVdCRUtOTjVmeDlKUk55d0JiUkdJT0ViTE5Cb3hSaUFEQlh3TE1UYzVFcUVZc09kalhfMkQycmw5YXNMS0NyU0QzOGdneUlmU3VhLU5VdXEwQmc0SjBoUUUtckRKaUtvVHZKUDdrX3NDdWpDTm5rcnN6cGctTS1WVXMxUHR4YVk5ZWowTDNoYk50d1JQUjRoeFUxTVdPdGpneVhTR1FGTWprd1NPekJ0X0JNcnZfczhmR2g1QU1hVS1STWZMTzZ2X1c0dTJfam9SV0Y2cEN6TF8wbUxQbTNBQ1BHcEp0blJIZy1VOVlVT3BBR3Ez?oc=5"
+        },
+        {
+          "title": "We Tested 19 Travel Steamers—These 10 Keep Clothes Wrinkle-free - Travel + Leisure",
+          "source": "Google News",
+          "publishedAt": "2026-11-18T08:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Wd0NtOV9wTS1JUl9UUG5oQzV0UnEwVG93X29YS0NvZTlqVXAxeWh1bFhyeEhZenNwY25sUEZMNWdhaHh4M1hqSXJtMWdGcVNXTUx3N29tNXliOGZqb1QzVldUSEtYZktoRnNRbWJR?oc=5"
+        },
+        {
+          "title": "Best travel steamers 2026: tested and reviewed for wrinkle-free packing - CN Traveller",
+          "source": "Google News",
+          "publishedAt": "2026-07-30T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZRDlxanVrQ3JSeXhtdXBjS3JmVTdkQnV2LURHdldCN1BidHU0ZjhselZXRVZWLVhJUEpwaUMwTEgweU5mLVRmZnozS3dJUTk5TGZTZHctbHpmZHkySDktbE1hZ0Zsdw?oc=5"
+        },
+        {
+          "title": "7 Clothes Steamers That Can Quickly Remove Wrinkles From Your Shirt - News18",
+          "source": "Google News",
+          "publishedAt": "2026-09-12T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd290QWhjS011aTVuZ25VOHZ2ekJRV2ZTNzI1dUVNUGpjQkIyem1Uby1sVkdiTEJXbnJ1Rmg1cHlrV2NZUkhveGVDakYyc3YtLUVkNW9iWVdxRy1Tc3pIYnNPamNhMkFzaW0xWko2a1FUNHdEbEtkdUJhMllMaERZZktRTzRrUzBHRjhXZEVqdHpGR3V0Z2RPYzZpQ3RVTjlvMVNwTW91dDdkbk9neWFRWU8wbEN2QdIBuwFBVV95cUxPeXdfVi05cnFVUG1kYjlaU2lKMjNhOUtLa0NKanR1R29GSnpkVTEyeWwwbzB2N2R5M3gxakRHWUc3M1NzOTZqc1FuSDJrb2RRRERrU3pTWTdzWVhmNHN2d2FFX0M4cWlTRERGaDc0NjN2S1NVWFYtS2dQZGFWbVUyV29uMFJBQ2xRVUI0cC1HNTJzaWFueGVtSHgtRmJCWHhIUU1UT0VkT3d4NVliOW14LVhPSEdZeDVrbG5F?oc=5"
+        },
+        {
+          "title": "Amazon Prime Day 2023: Get a Portable Garment Steamer With 65,000+ 5-Star Amazon Reviews for Just $28 - E! News",
+          "source": "Google News",
+          "publishedAt": "2023-07-12T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdDk2RDdCUE1xN09MdVBTQ1VhbTY3X1BFZkhYT090cWF1Y0s0b0Z0S2hPODlUb0dYUFBaeHRxRVduMHh0STVtSXNZOVRINTNhd0d6VE9HTHduY29xTHRYbVpaN0p1RTNEOEU4eHFERksybmpyUmRMNUd6ZnZYaEtZSUZzN04zd2JJd3ZfRk9YYm82ZUFBS0NOcGZmVzFxeEg1bjFYYTBxaGdoN0RZd3lwYW5OSTk2ZkdOUlhkSkJfbDh5aHVETDktMEYtOFJ6R3pTWmc?oc=5"
+        }
+      ],
+      "rank": 3
     },
     {
       "slug": "pressure-washer",
@@ -147,103 +195,7 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzBEcUtteUtoajdvVFFCSnduZllqWlhURUIzR3hoMFMwMWJmZTJveUNuZ0RIbG52VzJzQmhnVlQyVU5xazFhWjI2Vzdxc2ZsNHoyRUd6NXRiWHZPcmhLMjFMZTdfLUtzaGx5eTZlamJjUzgxTDRNcVlIZXBKQ2Q0aGNlaURVeEdScE1MYUQ0aVB2Sk1CZ01iZ9IBngFBVV95cUxPU0RxNW5zeUw0ZlBvM3NoX215SFFWWElmQzRuREJUUUxfWjBma09HSjBOVGVqRC02d2NKN1BxZFdCZ2QwM19vVHZxTHdmdk92bDZUOUZNVUUwYjJreEI3dTF6aWJ5a1ZjU0VTSkU1d29Lc2hKVFNiUmo3SEtHeXRHc2dFamo1THMwbGhyRmxCbmlLdmNITFJBWWs3MmltQQ?oc=5"
         }
       ],
-      "rank": 3
-    },
-    {
-      "slug": "garment-steamer",
-      "name": "Portable Garment Steamer",
-      "signalScore": 60.5,
-      "signalLabel": "active",
-      "evidence": {
-        "publicMentions": 22,
-        "mentionsLast7Days": 1,
-        "mentionsLast30Days": 2,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ]
-      },
-      "sampleSignals": [
-        {
-          "title": "Before You Buy: From wattage and water tank capacity to steam output, what to check in a portable garment steamer | Hindustan Times - Hindustan Times",
-          "source": "Google News",
-          "publishedAt": "2026-12-27T00:29:07.000Z",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTTFnRGx1ZGRBTWdxaU50dGRrV09iODdGSHJFMWhxY0czXzVkTXJBYmdqUzh6M1JmQm9vcEx1UW9lcDN4NC1aUDVlb3NJaEdJSjItX3VaUGtNSGc5VFVjUE80djhiWThFUHlnNkZWdXRGS1Iwc2oyNzRZeDl0VFhsVFB0c1kwTXY3NkYwRzVUSWM0Uk9SejZwalhSTEkwTGJpempDZzdqcXBwcFI4bzdnZ1I1eVB1Ym45T1FSdUctUWktSThFQVUxSDJLdkJzZU9wTGFSUDM3dEF4MFRIM3A3SXBsbGlwbG1jVW1ld09aNDdhQ1RUSUoyeDF0aURqYklnbFAtai1PYlVONHdEa0RVOUhRb9IBmAJBVV95cUxPekFlQlpvSTVsREw4dEdTNzRwVUFpMDNlSE1fb2Y5UW5IMTBYaVdCRUtOTjVmeDlKUk55d0JiUkdJT0ViTE5Cb3hSaUFEQlh3TE1UYzVFcUVZc09kalhfMkQycmw5YXNMS0NyU0QzOGdneUlmU3VhLU5VdXEwQmc0SjBoUUUtckRKaUtvVHZKUDdrX3NDdWpDTm5rcnN6cGctTS1WVXMxUHR4YVk5ZWowTDNoYk50d1JQUjRoeFUxTVdPdGpneVhTR1FGTWprd1NPekJ0X0JNcnZfczhmR2g1QU1hVS1STWZMTzZ2X1c0dTJfam9SV0Y2cEN6TF8wbUxQbTNBQ1BHcEp0blJIZy1VOVlVT3BBR3Ez?oc=5"
-        },
-        {
-          "title": "We Tested 19 Travel Steamers—These 10 Keep Clothes Wrinkle-free - Travel + Leisure",
-          "source": "Google News",
-          "publishedAt": "2026-11-18T08:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Wd0NtOV9wTS1JUl9UUG5oQzV0UnEwVG93X29YS0NvZTlqVXAxeWh1bFhyeEhZenNwY25sUEZMNWdhaHh4M1hqSXJtMWdGcVNXTUx3N29tNXliOGZqb1QzVldUSEtYZktoRnNRbWJR?oc=5"
-        },
-        {
-          "title": "Best travel steamers 2026: tested and reviewed for wrinkle-free packing - CN Traveller",
-          "source": "Google News",
-          "publishedAt": "2026-07-30T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZRDlxanVrQ3JSeXhtdXBjS3JmVTdkQnV2LURHdldCN1BidHU0ZjhselZXRVZWLVhJUEpwaUMwTEgweU5mLVRmZnozS3dJUTk5TGZTZHctbHpmZHkySDktbE1hZ0Zsdw?oc=5"
-        },
-        {
-          "title": "7 Clothes Steamers That Can Quickly Remove Wrinkles From Your Shirt - News18",
-          "source": "Google News",
-          "publishedAt": "2026-09-12T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd290QWhjS011aTVuZ25VOHZ2ekJRV2ZTNzI1dUVNUGpjQkIyem1Uby1sVkdiTEJXbnJ1Rmg1cHlrV2NZUkhveGVDakYyc3YtLUVkNW9iWVdxRy1Tc3pIYnNPamNhMkFzaW0xWko2a1FUNHdEbEtkdUJhMllMaERZZktRTzRrUzBHRjhXZEVqdHpGR3V0Z2RPYzZpQ3RVTjlvMVNwTW91dDdkbk9neWFRWU8wbEN2QdIBuwFBVV95cUxPeXdfVi05cnFVUG1kYjlaU2lKMjNhOUtLa0NKanR1R29GSnpkVTEyeWwwbzB2N2R5M3gxakRHWUc3M1NzOTZqc1FuSDJrb2RRRERrU3pTWTdzWVhmNHN2d2FFX0M4cWlTRERGaDc0NjN2S1NVWFYtS2dQZGFWbVUyV29uMFJBQ2xRVUI0cC1HNTJzaWFueGVtSHgtRmJCWHhIUU1UT0VkT3d4NVliOW14LVhPSEdZeDVrbG5F?oc=5"
-        },
-        {
-          "title": "Amazon Prime Day 2023: Get a Portable Garment Steamer With 65,000+ 5-Star Amazon Reviews for Just $28 - E! News",
-          "source": "Google News",
-          "publishedAt": "2023-07-12T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdDk2RDdCUE1xN09MdVBTQ1VhbTY3X1BFZkhYT090cWF1Y0s0b0Z0S2hPODlUb0dYUFBaeHRxRVduMHh0STVtSXNZOVRINTNhd0d6VE9HTHduY29xTHRYbVpaN0p1RTNEOEU4eHFERksybmpyUmRMNUd6ZnZYaEtZSUZzN04zd2JJd3ZfRk9YYm82ZUFBS0NOcGZmVzFxeEg1bjFYYTBxaGdoN0RZd3lwYW5OSTk2ZkdOUlhkSkJfbDh5aHVETDktMEYtOFJ6R3pTWmc?oc=5"
-        }
-      ],
       "rank": 4
-    },
-    {
-      "slug": "pethair",
-      "name": "Reusable Pet Hair Remover",
-      "signalScore": 47,
-      "signalLabel": "watch",
-      "evidence": {
-        "publicMentions": 15,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 1,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ]
-      },
-      "sampleSignals": [
-        {
-          "title": "If Your Pet Sheds A Lot, You Need At Least One Of These 15 Reviewer-Approved Products - BuzzFeed",
-          "source": "Google News",
-          "publishedAt": "2026-10-20T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1JPT1c5cVFpZFV5T25hU0kzenpnaDM4STZzQWo4Qk9aQXZTc2NSZFlTSmtLS1RCNlpodEt6cWZlNVNQS0d1cVlaQmViZVJpUkpXTmcyb3o0OEh3Y3pLVUtQZnJVZ08td2g3NV9YdkRTVmkxWFJvX1lBdXdKSUVKTUNWSTNybXpQMmZEVnMyOUlYV2xIZ3d5dw?oc=5"
-        },
-        {
-          "title": "10 Best Cat Hair Remover Tools in 2026 - Reviews & Top Picks - Catster",
-          "source": "Google News",
-          "publishedAt": "2026-11-21T08:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TRHBxazJndGdPZkxWeW5xUGRibHc4aGJjUjBRN2tueTdCU1I1dEx2N1RXSGYteThUejc1cWlBcnNiOGhDYmNYSVVRUk0wN1djTE9Ub2VZYzV5VGJYczFLTHo2MHhWdEpXckdnX3V5U0pyOUNTVFpN?oc=5"
-        },
-        {
-          "title": "Best Prime Big Deal Days Sales on Pet Products - Consumer Reports",
-          "source": "Google News",
-          "publishedAt": "2026-10-07T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUFvYlVIOURkSktJaEk1ZUV3STQtbmhWaU4teXdfZDBvUzR6bFNhX1RBM1h4TEFWUUNaYkgxWjU2bFZXSl9SRnZTbXRtaFJSXzdReWN2N0pzR05pdWxyOVFHTTRKcVE4R29oZlhlU3VLaVRtYXNqWWx0X2JyX091OUluaGJMSWF1YmR6UVMySGxTdk9zczFTY2dMc3ktaDViUUZfMjZMSVp5MkpCQ2VjZTVTcGlFWnBnTUE?oc=5"
-        },
-        {
-          "title": "Uproot Clean Promo Code LOUISAWARWICK10 – Get 10% Off Sitewide on Viral Pet Hair Removal Tools - Muzique Magazine",
-          "source": "Google News",
-          "publishedAt": "2026-05-26T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDdxTXg5VTljRFBmTDlNd0VXaDV5eUJlbHp4NGxpT3RQdk1sUmVhM3RydDJ3OXJGR3dMalAxemlVYjhzT2NZZ2pLYlBSM2F0Rk1zVDNrR2x0NGJyb3FJOUNDY2x0eEVnRk90aGtvdENXX01MMUhSNTIzOEhnZHVHWHByRW1hYmpCa0tTcXc3clBKTjVNMkdkNmR4blJtYng3cVhkRTdoRHBuZEczeWNENUhST0hsY2pRcU9Udw?oc=5"
-        },
-        {
-          "title": "15 Pet Hair Removers That Really Work - Reader's Digest",
-          "source": "Google News",
-          "publishedAt": "2024-09-06T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GUlp0czJ0WG5JY0VlQUFxX0tUUlotdVZpVVg2SmpTYkJKanYtaEpvNlRzeHpkUk81YXJsV3o5dGVNT1BHMWhMdVZhOC1kZHA2a3ZLWFNQVTB2cng5dXpfOUhXS0VqdWd1YUhB?oc=5"
-        }
-      ],
-      "rank": 5
     },
     {
       "slug": "crevice",
@@ -279,16 +231,64 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEZBUTZUMG15RkRMZC04Q3pFbkdONV9idXZmeU85Mzl3bUoyTHVkNTU1ZHNDOHNsQm5fZHJFdGZpUnpfWjVuZ0ROLW9aUUYyWGxVXzY5MnBmdGRZcEgyR1pSaXpFaDV6cG5fVXRDcWpVeWRsMlU3NFdmRjZmOHBKTDNxU1R3QkdsUFNDT9IBkgFBVV95cUxOMklBSTJwdEMtMjVMYnhWdWliWEFDbTlGaHRtcUFUcmRpRTRiWU1xUnJ3OWthdXJNRXI1RDFJNmo4MEVLYmQ1cC1DMFBxWjlJaElZZm1QWVBVQklPU3pqemVEaWZXMHVTdldUM0VRQXY5MzNsd1lMSUlVdTcyUjNRTVlQcXlwRzREQmJtRmRWY09vQQ?oc=5"
         },
         {
-          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
-          "source": "Google News",
-          "publishedAt": "2023-08-24T07:00:00.000Z",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
-        },
-        {
           "title": "'Mighty little brush': This handy Amazon tool makes cleaning tight spaces a 'breeze' — and its under $20 - Yahoo Lifestyle Canada",
           "source": "Google News",
           "publishedAt": "2025-02-02T08:00:00.000Z",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEhyRlB4aXZhWUFQLV81OUpVOG9sU2g0eFl5eWhpd216a3UwWE5xekRIeFlqbGJjX3VBMi1UbHhITFlUQVlEM1BWYjBsSW85NWFFZEpFUjRteS16ejRpUVJpclZJZ1dHbTA4UThYX2tOY3prWE81QWktVmtTNTdMc0Z2UnNUcWRtaXU0RGpLMHc2ZGwyNkU2UmZMT3g4cFZJbGI2ZXFCdjk2MnlEaGpRQ200WGhSV0xobENKRFktZ0xuSF9ndUFLZ0ZrUFJsYWpvZ01VMVNB?oc=5"
+        },
+        {
+          "title": "The $3 Tool That Gets Rid of All the Grime and Leaves Surfaces Spotless - Apartment Therapy",
+          "source": "Google News",
+          "publishedAt": "2023-08-24T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEt5emphY3dTem5yN3NXMmN3QWJSU1lSZzExN2oyeVZjUUJ1NjZKaFpXMlNFbEROd21PR3l2VkZMLVdSYmpoWTVlcmZsRldVcDcwSlA4VE1JSmZTWFVxbEJicXQ0NmY4aXdLWF9oSUs0eUhIazdITk0yU1lweTFfTmZLbDd3bTRjdWVxdlQzaw?oc=5"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "slug": "pethair",
+      "name": "Reusable Pet Hair Remover",
+      "signalScore": 41,
+      "signalLabel": "watch",
+      "evidence": {
+        "publicMentions": 12,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 0,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ]
+      },
+      "sampleSignals": [
+        {
+          "title": "If Your Pet Sheds A Lot, You Need At Least One Of These 15 Reviewer-Approved Products - BuzzFeed",
+          "source": "Google News",
+          "publishedAt": "2026-10-20T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1JPT1c5cVFpZFV5T25hU0kzenpnaDM4STZzQWo4Qk9aQXZTc2NSZFlTSmtLS1RCNlpodEt6cWZlNVNQS0d1cVlaQmViZVJpUkpXTmcyb3o0OEh3Y3pLVUtQZnJVZ08td2g3NV9YdkRTVmkxWFJvX1lBdXdKSUVKTUNWSTNybXpQMmZEVnMyOUlYV2xIZ3d5dw?oc=5"
+        },
+        {
+          "title": "10 Best Cat Hair Remover Tools in 2026 - Reviews & Top Picks - Catster",
+          "source": "Google News",
+          "publishedAt": "2026-11-21T08:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TRHBxazJndGdPZkxWeW5xUGRibHc4aGJjUjBRN2tueTdCU1I1dEx2N1RXSGYteThUejc1cWlBcnNiOGhDYmNYSVVRUk0wN1djTE9Ub2VZYzV5VGJYczFLTHo2MHhWdEpXckdnX3V5U0pyOUNTVFpN?oc=5"
+        },
+        {
+          "title": "Best Prime Big Deal Days Sales on Pet Products - Consumer Reports",
+          "source": "Google News",
+          "publishedAt": "2026-10-07T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUFvYlVIOURkSktJaEk1ZUV3STQtbmhWaU4teXdfZDBvUzR6bFNhX1RBM1h4TEFWUUNaYkgxWjU2bFZXSl9SRnZTbXRtaFJSXzdReWN2N0pzR05pdWxyOVFHTTRKcVE4R29oZlhlU3VLaVRtYXNqWWx0X2JyX091OUluaGJMSWF1YmR6UVMySGxTdk9zczFTY2dMc3ktaDViUUZfMjZMSVp5MkpCQ2VjZTVTcGlFWnBnTUE?oc=5"
+        },
+        {
+          "title": "Uproot Clean Promo Code LOUISAWARWICK10 – Get 10% Off Sitewide on Viral Pet Hair Removal Tools - Muzique Magazine",
+          "source": "Google News",
+          "publishedAt": "2026-05-26T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDdxTXg5VTljRFBmTDlNd0VXaDV5eUJlbHp4NGxpT3RQdk1sUmVhM3RydDJ3OXJGR3dMalAxemlVYjhzT2NZZ2pLYlBSM2F0Rk1zVDNrR2x0NGJyb3FJOUNDY2x0eEVnRk90aGtvdENXX01MMUhSNTIzOEhnZHVHWHByRW1hYmpCa0tTcXc3clBKTjVNMkdkNmR4blJtYng3cVhkRTdoRHBuZEczeWNENUhST0hsY2pRcU9Udw?oc=5"
+        },
+        {
+          "title": "15 Pet Hair Removers That Really Work - Reader's Digest",
+          "source": "Google News",
+          "publishedAt": "2024-09-06T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GUlp0czJ0WG5JY0VlQUFxX0tUUlotdVZpVVg2SmpTYkJKanYtaEpvNlRzeHpkUk81YXJsV3o5dGVNT1BHMWhMdVZhOC1kZHA2a3ZLWFNQVTB2cng5dXpfOUhXS0VqdWd1YUhB?oc=5"
         }
       ],
       "rank": 6
