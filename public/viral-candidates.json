@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T12:32:30.979Z",
+  "updatedAt": "2026-12-29T11:44:10.599Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -13,7 +13,7 @@
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 101,
-        "mentionsLast7Days": 0,
+        "mentionsLast7Days": 1,
         "mentionsLast30Days": 16,
         "sourcesAvailable": [
           "Google News",
@@ -21,28 +21,28 @@
         ],
         "sampleSignals": [
           {
+            "title": "This $31 Handheld Vacuum’s Suction Power and Battery Life Surprise Shoppers — It’s Lighter Than a Quart of Milk - People.com",
+            "source": "Google News",
+            "publishedAt": "2026-12-29T05:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUU0tOVBXWDlGajZWejhjbGNiSGl1QW1qZ3VpUEluVEx1ckdPX2taT0NZODY3anpKN3FGajFTNmRUb3M5V05TckhGX0F6RTNRaFNZUWlCdkVTQl9vNm5pRlUyUDVONFRxUlN5Tks5a1ZFaXo0V3I3d0NJcGkxbm9QVw?oc=5"
+          },
+          {
             "title": "Handheld Vacuums For Quick Messes, From $32 On Amazon - Southern Living",
             "source": "Google News",
             "publishedAt": "2026-12-04T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3NOQ3hoTlRIdWpVdlgzRXB1ZWhUbW5PUnUxUXFITUh1aWZBWXh4djdBV3JfaHFfSU1vRjVCWDN2VW0zNGE2NlZsMjdpT1FPLXhKNGRLV3JUdjVfSmE1cEZLQ0UyNEMzLUdTd3ZuSzVrbjZMdDNfUTY5cTQ2MEV1dHV6T2pPRUtzYXE0bjk5VEFZbzRjRXZvT1FJYmdJa0tF?oc=5"
           },
           {
-            "title": "Tired of Hauling Out Your Heavy Vacuum? This Handheld Model That’s ‘Surprisingly Powerful’ Is on Sale for $23 - People.com",
-            "source": "Google News",
-            "publishedAt": "2026-11-11T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWERvYXZ6WVlFU0xQaHEzUmRnVVFrTWJEbVMyTk9fNm5NWEFsV2pHUEhrZ1gtV095cnh5ZDhQQWFmNFNwWURXbjFkSjlRUURDY0Z6NGtBZHZXa3hXS1lBQ1RYdTRCWHIzQXZQSXpfMDZaSmhsajd0ZmxrT0VxUndXdHJKVXJZZm4xUFZMZVctdnE?oc=5"
-          },
-          {
-            "title": "Amazon just slashed the price of a 'small but mighty' $300 Bissell vacuum to $180 —plus 19 more early Black Friday vacuum deals on Shark, Dyson and more - Yahoo Lifestyle Canada",
-            "source": "Google News",
-            "publishedAt": "2026-11-17T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMjZhUU9BUlczekFKN1g3MzRic0sxaGlYeWxrNUNLeXdXVUlLY1hoUXI1bm5WamlTdDZZa0ZyT0t4Qy1TelV1MzJaaVR1TXM4NXo0NnV0N29uZFF4MFNoNE9HQ0FMRkZXUF92UGNRaDk3S05zY2QwSWp4NHo0M0NoRDY2RDdjUnFmQXZwN3NBYXZMVzN3Q2Vzc05jTlVFMzYtX0U4WlhjWHF0cGJzVkNSU1dhazhmLWxWbm1DcWd1UnJjV2dlVXBYRFZEM0lmLXdmb0ppOE1DR082RVBMNWVub2Y0a3RWZ0pSa3pzVE5JbERvMVRIaVNNUEN1OElKeWRfR1ZQcUFFeDNwamtJUXF3Z0wtbHcta2s?oc=5"
-          },
-          {
             "title": "Ring in the holidays with a clean home. Here are the best Cyber Monday vacuum deals | CNN Underscored - CNN",
             "source": "Google News",
             "publishedAt": "2026-12-01T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUxHWk91S04yZWF5X25lWXhwYmd2RlBFR09XZHIteXZ2Y3JRYVB6eTNLWXVmZm5GakNENEl6ZVExa0tOZmhMdGFERncwUFE3OGhyNWJTWktlTkdneFlTQlQ0bEt2YU95c0JCVmJYQklxb3NtSFJXdm1vS2hVNjRyUksyM3k?oc=5"
+          },
+          {
+            "title": "The Best Handheld Vacuums, Ranked: Our Best Overall Left No Crumbs (Literally) - TODAY.com",
+            "source": "Google News",
+            "publishedAt": "2026-12-04T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVGNESy1mcnI2bkZCaVNyVDNkcm9meF9LRjlSdWF0eGJZeU5zZUFmaWc4MGlXOWx1QnlpcHdSbGoteld6TF9jWm5IYVhSUklzZklfYXdGbGtuYmpPSjdGLTItb1FFMjVYSm0xQkRMeGNPVjE0?oc=5"
           }
         ]
       },
@@ -85,10 +85,10 @@
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
           },
           {
-            "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - parade.com",
+            "title": "Amazon's ‘Space-Saving’ Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Yahoo",
             "source": "Google News",
             "publishedAt": "2026-10-08T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYTFQTE55RlFWRFdUUlp3UnpUdEN5aHhJVjhIZ1Bma2dUMlB6aU5XclNwVWVMMG12dFprRWpvVFBhbzJjLXpVOFNfM1QwODk4bHFvNl85aXBmeW5ZWjhuVm5fcTF0NURacHJDRDhJUjNlOVcyay01ZlkwbFNNQjZHQXZFYXVlZF9Ga3NfODY2Ukg5MVZ6elBEVFpqZXRQY0libkZjMkJtMGRBd3lZbDVYYWNoNTdPY1FBamc?oc=5"
           },
           {
             "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
@@ -116,7 +116,7 @@
       "attentionScore": 74.9,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 28,
+        "publicMentions": 29,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 3,
         "sourcesAvailable": [
@@ -168,7 +168,7 @@
       "attentionScore": 74.1,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 47,
+        "publicMentions": 45,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 1,
         "sourcesAvailable": [
@@ -191,7 +191,7 @@
           {
             "title": "The Best Dryer Vent Cleaning Kits of 2026, Tested By Experts - BobVila.com",
             "source": "Google News",
-            "publishedAt": "1970-01-01T00:00:00.000Z",
+            "publishedAt": "2026-01-28T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YY1R3S1Vab08tdnA5S2FGUWV6TVVqTDhKQnpGQzVKdlhpZ19WVTM1WnVYRkZKV1VqWFBWcXVVbFJ0OFpVRW5DVVMzNGVWRWhMVEpyUEd1NzFnNVlHb3dGMTVzZVQtNU5tUlVtSm4tNVo?oc=5"
           },
           {
@@ -358,46 +358,6 @@
       "rank": 7
     },
     {
-      "slug": "rug-grippers",
-      "name": "Reusable Rug Grippers",
-      "query": "rug grippers reusable",
-      "attentionScore": 25,
-      "attentionLabel": "low-signal",
-      "evidence": {
-        "publicMentions": 2,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 1,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": [
-          {
-            "title": "Met Gala 2025's 'fabulous' blue carpet was made by this Kerala brand from Alleppey: 'Incredibly proud' | Fashion Trends - Hindustan Times",
-            "source": "Google News",
-            "publishedAt": "2025-05-06T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHhfWl84emR2bHk3dlJFbW9aMGswWnJfbTJCejU4LUw4ZEVPYldrd09WNVQ4ZkhwYkkxWTJ4UWx5QkdydEhOR3JXdkowREhqaHlNTm5oclVBUnRNNFIzUGxnNVBpblI1U2hsTjNFR0hLamxETnNZMlpvNWdHMFhXNnlEMUVTMlVMUTV6bmZ0dmtXdDI1SHlnb0dyUzczZllqUFdwbnBQSURMQVBHNnhjeXZtaGRHWmUtaTZTNlVWcXU4YVRpSndZanpHcDJzZ2s4bHBhX3hJVzRRMk5IZUpKQUhzUG01cDJYTW1KTEFtVFNOT2xVOXpQYtIB_gFBVV95cUxOcnBVVjlNZC1ZYU1xc0FtczV6ZU42T3NkQlBydnVCYTRlUGZBSzg4ZUtVU3pockpDck5Hc3B2SjZWMTBwMHB0ZWJoRC1LY3FNTm0tLTdiTHJTZkZQWUJTcXc1eHhtdlJhbGtJMmlvcHo3bDFlZEI5WnVqTmdEN181MEoxWThjcTJiS2NPYTFRemw0NTZtVmItM2JBUE1RcE1jazF5M2JhazI4R1RPZmhndFo0QVJzOFNxb3hCS1hsUHgzUi1UdUdRU05iaV92YzU1YnNtdXY4SlZaRFJGRXF6RkZ2ak1QWmVWRFhiV29vaFZUbE1HOTBkbVkzWVM5QQ?oc=5"
-          },
-          {
-            "title": "Your Rugs Won’t Budge at All, Thanks to These Powerful Stickers (They’re Reusable Too!)",
-            "source": "Bing News",
-            "publishedAt": "2026-12-15T12:15:00.000Z",
-            "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3256e1cf4c4797a492af002d306079&url=https%3a%2f%2fwww.apartmenttherapy.com%2fgorilla-grip-reusable-rug-grippers-37703542&c=14693834793169510382&mkt=en-us"
-          }
-        ]
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 8
-    },
-    {
       "slug": "window-washer-squeegee",
       "name": "3-in-1 Window Washer & Squeegee",
       "query": "window washer squeegee",
@@ -429,7 +389,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 9
+      "rank": 8
     },
     {
       "slug": "self-standing-floor-mop",
@@ -463,7 +423,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 10
+      "rank": 9
     },
     {
       "slug": "extendable-high-zone-duster",
@@ -490,7 +450,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 11
+      "rank": 10
     },
     {
       "slug": "pan-scraper",
@@ -507,6 +467,40 @@
           "Bing News"
         ],
         "sampleSignals": []
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 11
+    },
+    {
+      "slug": "rug-grippers",
+      "name": "Reusable Rug Grippers",
+      "query": "rug grippers reusable",
+      "attentionScore": 21.3,
+      "attentionLabel": "low-signal",
+      "evidence": {
+        "publicMentions": 1,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 0,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "Met Gala 2025's 'fabulous' blue carpet was made by this Kerala brand from Alleppey: 'Incredibly proud' | Fashion Trends - Hindustan Times",
+            "source": "Google News",
+            "publishedAt": "2025-05-06T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHhfWl84emR2bHk3dlJFbW9aMGswWnJfbTJCejU4LUw4ZEVPYldrd09WNVQ4ZkhwYkkxWTJ4UWx5QkdydEhOR3JXdkowREhqaHlNTm5oclVBUnRNNFIzUGxnNVBpblI1U2hsTjNFR0hLamxETnNZMlpvNWdHMFhXNnlEMUVTMlVMUTV6bmZ0dmtXdDI1SHlnb0dyUzczZllqUFdwbnBQSURMQVBHNnhjeXZtaGRHWmUtaTZTNlVWcXU4YVRpSndZanpHcDJzZ2s4bHBhX3hJVzRRMk5IZUpKQUhzUG01cDJYTW1KTEFtVFNOT2xVOXpQYtIB_gFBVV95cUxOcnBVVjlNZC1ZYU1xc0FtczV6ZU42T3NkQlBydnVCYTRlUGZBSzg4ZUtVU3pockpDck5Hc3B2SjZWMTBwMHB0ZWJoRC1LY3FNTm0tLTdiTHJTZkZQWUJTcXc1eHhtdlJhbGtJMmlvcHo3bDFlZEI5WnVqTmdEN181MEoxWThjcTJiS2NPYTFRemw0NTZtVmItM2JBUE1RcE1jazF5M2JhazI4R1RPZmhndFo0QVJzOFNxb3hCS1hsUHgzUi1UdUdRU05iaV92YzU1YnNtdXY4SlZaRFJGRXF6RkZ2ak1QWmVWRFhiV29vaFZUbE1HOTBkbVkzWVM5QQ?oc=5"
+          }
+        ]
       },
       "supplier": null,
       "supplierReady": false,
