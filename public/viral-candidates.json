@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T11:44:10.599Z",
+  "updatedAt": "2026-12-30T11:20:19.653Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -9,12 +9,12 @@
       "slug": "cordless-handheld-vacuum",
       "name": "Cordless Handheld Vacuum",
       "query": "cordless handheld vacuum",
-      "attentionScore": 99.5,
+      "attentionScore": 95.8,
       "attentionLabel": "high-attention",
       "evidence": {
         "publicMentions": 101,
         "mentionsLast7Days": 1,
-        "mentionsLast30Days": 16,
+        "mentionsLast30Days": 12,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
@@ -33,16 +33,16 @@
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3NOQ3hoTlRIdWpVdlgzRXB1ZWhUbW5PUnUxUXFITUh1aWZBWXh4djdBV3JfaHFfSU1vRjVCWDN2VW0zNGE2NlZsMjdpT1FPLXhKNGRLV3JUdjVfSmE1cEZLQ0UyNEMzLUdTd3ZuSzVrbjZMdDNfUTY5cTQ2MEV1dHV6T2pPRUtzYXE0bjk5VEFZbzRjRXZvT1FJYmdJa0tF?oc=5"
           },
           {
-            "title": "Ring in the holidays with a clean home. Here are the best Cyber Monday vacuum deals | CNN Underscored - CNN",
+            "title": "Save $15 on the Black+Decker Dust Buster handheld vacuum at Amazon and get it before Christmas - Mashable",
             "source": "Google News",
-            "publishedAt": "2026-12-01T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUxHWk91S04yZWF5X25lWXhwYmd2RlBFR09XZHIteXZ2Y3JRYVB6eTNLWXVmZm5GakNENEl6ZVExa0tOZmhMdGFERncwUFE3OGhyNWJTWktlTkdneFlTQlQ0bEt2YU95c0JCVmJYQklxb3NtSFJXdm1vS2hVNjRyUksyM3k?oc=5"
+            "publishedAt": "2026-12-07T11:38:16.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFJ0YkZmNHBianQzUmNNSDhfdkdxT2RhRUw2dDNjZ2JNelAyc2xoLUNOcTdINGlwREpCUmpUVEc5dFB0ZkM0cHFCeEVFRWVoSkRPMkUwUDJmc2s5TnN1OElBUXZqdDhUWTA3alp6VEwzdkkxb3dfMnV2bkxrVGFLdElLVQ?oc=5"
           },
           {
-            "title": "The Best Handheld Vacuums, Ranked: Our Best Overall Left No Crumbs (Literally) - TODAY.com",
+            "title": "Black + Decker's handheld vacuum with 47,400+ reviews is on sale for $38— plus more best mini vacuums to shop on Amazon - Yahoo Lifestyle Canada",
             "source": "Google News",
-            "publishedAt": "2026-12-04T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVGNESy1mcnI2bkZCaVNyVDNkcm9meF9LRjlSdWF0eGJZeU5zZUFmaWc4MGlXOWx1QnlpcHdSbGoteld6TF9jWm5IYVhSUklzZklfYXdGbGtuYmpPSjdGLTItb1FFMjVYSm0xQkRMeGNPVjE0?oc=5"
+            "publishedAt": "2026-07-20T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd0diVGlZVTdZMm9BN1JwaUtxR1NuNTV0UDhyei1uSE5qdndvNmR3WS1IZnBfVk9QRHZwYW1mUnl2RHVSRThTSUV6NC1KZHZ3aGZSZ2wtV2hnbDBzbGpnQkJBZmxDQWpfUm1td1ViOFhMSmxiUkswOW5Eb0lQbXVkQndOWVpncjRDOG5JQ3UxRTZIdkNJYkF0cWFjYzd2dkhSZVJhUmxZZ0xMS1hWS2t6TDFicHV3OUtlTm9JSENsNkE0TklsZGtHeWRCbWkyREdoeXA5V1FPbUs1ODZCYUctVjhRTjYyMVl2LU5R?oc=5"
           }
         ]
       },
@@ -64,7 +64,7 @@
       "attentionScore": 82.5,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 44,
+        "publicMentions": 42,
         "mentionsLast7Days": 3,
         "mentionsLast30Days": 4,
         "sourcesAvailable": [
@@ -73,22 +73,22 @@
         ],
         "sampleSignals": [
           {
-            "title": "Can’t Close Your Drawer? Try This Clever Leggings Storage Solution Instead — It’s on Sale for Just $10 - People.com",
-            "source": "Google News",
-            "publishedAt": "2026-12-24T09:30:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3lVcmVsTWMzalJsQk9vVUVCTGN1LU1sMkdIQ0l1RTZuMDctbHI2b1FRVU9JRWJmSFZ2T1ZIWFVuallYLTQ5XzFmcU1VTENRQ01yOUsyRVdjQnhmYjFVWkVHZE92Q3VWcHpzWWZuemE3d205WEFCXzhwQ3l6THhuRjBEUDd3UGc?oc=5"
-          },
-          {
             "title": "Belts, Bags, and Hats Are Awkward to Store—12 Clever Closet Organizers Keep Them (and More!) in Check, From $8 - Real Simple",
             "source": "Google News",
             "publishedAt": "2026-12-19T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
           },
           {
-            "title": "Amazon's ‘Space-Saving’ Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Yahoo",
+            "title": "Can’t Close Your Drawer? Try This Clever Leggings Storage Solution Instead — It’s on Sale for Just $10 - People.com",
+            "source": "Google News",
+            "publishedAt": "2026-12-24T09:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3lVcmVsTWMzalJsQk9vVUVCTGN1LU1sMkdIQ0l1RTZuMDctbHI2b1FRVU9JRWJmSFZ2T1ZIWFVuallYLTQ5XzFmcU1VTENRQ01yOUsyRVdjQnhmYjFVWkVHZE92Q3VWcHpzWWZuemE3d205WEFCXzhwQ3l6THhuRjBEUDd3UGc?oc=5"
+          },
+          {
+            "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Parade Magazine",
             "source": "Google News",
             "publishedAt": "2026-10-08T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYTFQTE55RlFWRFdUUlp3UnpUdEN5aHhJVjhIZ1Bma2dUMlB6aU5XclNwVWVMMG12dFprRWpvVFBhbzJjLXpVOFNfM1QwODk4bHFvNl85aXBmeW5ZWjhuVm5fcTF0NURacHJDRDhJUjNlOVcyay01ZlkwbFNNQjZHQXZFYXVlZF9Ga3NfODY2Ukg5MVZ6elBEVFpqZXRQY0libkZjMkJtMGRBd3lZbDVYYWNoNTdPY1FBamc?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
           },
           {
             "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
@@ -113,17 +113,23 @@
       "slug": "roll-up-dish-rack",
       "name": "Roll-Up Dish Drying Rack",
       "query": "roll up dish drying rack",
-      "attentionScore": 74.9,
+      "attentionScore": 71.1,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 29,
+        "publicMentions": 31,
         "mentionsLast7Days": 1,
-        "mentionsLast30Days": 3,
+        "mentionsLast30Days": 1,
         "sourcesAvailable": [
           "Google News",
           "Bing News"
         ],
         "sampleSignals": [
+          {
+            "title": "I Put a Dish Rack in My Tiny Bathroom, and It Changed Everything - Apartment Therapy",
+            "source": "Google News",
+            "publishedAt": "1970-01-01T00:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3hDa2V2RHM3N2FBLXg3Y181T3Y2alpkbF9zeHMxS0cwVUhaQjVwNDBiaW5rdWVaUGZaZ1NWU29iSXhxX2xfNG1uMXZLb19Yck1sRi1wUk9HSnhRVmpla3NwTHVlRHdITkJMZXp5MjBIUXZBLVd0U0wydlZPRTBtZF9R?oc=5"
+          },
           {
             "title": "10 Clever Amazon Home and Kitchen Gadgets That Pull a Lot More Weight Than Their Under-$10 Price Tag Suggests - Real Simple",
             "source": "Google News",
@@ -133,20 +139,14 @@
           {
             "title": "The Best Dish Racks to Keep Your Plates Organized and Countertop Dry - The New York Times",
             "source": "Google News",
-            "publishedAt": "2026-11-24T08:00:00.000Z",
+            "publishedAt": "1970-01-01T00:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
           },
           {
             "title": "We Tested 39 Dish Racks and Finally Found the Answer to Icky Sink Puddles - Food & Wine",
             "source": "Google News",
-            "publishedAt": "2026-10-23T07:00:00.000Z",
+            "publishedAt": "1970-01-01T00:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUGNuSC1rX1FtUnpfZkRteUstbTBIalRVdzA3Q2JTX3FKSDNMcVJLUmVfU0Z3Mk1tSFhmbGpxZzMyRnRvYlNCLTRZS0FyNEJvWkdTUktsQU5MMGxKbVViOQ?oc=5"
-          },
-          {
-            "title": "The 11 Very Best Dish Racks - New York Magazine",
-            "source": "Google News",
-            "publishedAt": "2026-09-17T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNGhfekNqcklvNmFnN1NuTWVuWFJwLW5TWkxqakRXZVQxNk8yTlhWaGtubTRIT094Y09uNS16TFJoeGFJZ0VPYkVMNnpuRElpXzRjNVRQVG5JQWkzT0hBMnhfcm9FaF9M?oc=5"
           }
         ]
       },
@@ -165,11 +165,11 @@
       "slug": "dryer-vent-cleaner-kit",
       "name": "Dryer Vent Cleaner Kit",
       "query": "dryer vent cleaner kit",
-      "attentionScore": 74.1,
+      "attentionScore": 70.4,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 45,
-        "mentionsLast7Days": 1,
+        "publicMentions": 43,
+        "mentionsLast7Days": 0,
         "mentionsLast30Days": 1,
         "sourcesAvailable": [
           "Google News",
@@ -177,16 +177,16 @@
         ],
         "sampleSignals": [
           {
-            "title": "My mom’s dryer vent hack is saving me serious money on energy bills - AOL.com",
-            "source": "Google News",
-            "publishedAt": "2026-12-22T16:31:24.000Z",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHBrZ1JhSEtGbDlPTjJTZUpPMDVNVnhza096dE9tVUFPQ0JJSnNqeG1nSVV4VmV0ZThVdHBCRlV1UldjZFdJZHpKM0dvLXFrRml0QWhqOFhyNDVMemhTMjlsdWplbG9ndURiTXFDUUxJdC1qckl2WEN6RllrVjZBcDc4SE56UkRYdnpDaTB5Y0xrWXlwSzctbWN1RmVKbHlLTmNxZC0zQVVhcVR6X25Qdw?oc=5"
-          },
-          {
             "title": "It's Time To Clean Your Dryer Vent, And This Tool Can Help - Yahoo",
             "source": "Google News",
             "publishedAt": "2026-11-10T08:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVY1Y0dWUGNUQUpRWnBKYXMtS29DMk9FNDFOd1FuMzVLWU5PaThCaWZMbmQ0X2Ezalkyc20yTGNoYmxyTnI5VjBzbjRFM0x2cnMtQ1lBMlF3N21KVjhLTUhnUWpIcGtJZUJQQ1I2NmhfeDg1NF9ZOFF2dVUycTlRVC1sNzRFSElpQ2l2OFNhRXRZQmtJMVNnRFoybHRMbmc?oc=5"
+          },
+          {
+            "title": "My mom’s dryer vent hack is saving me serious money on energy bills - AOL.com",
+            "source": "Google News",
+            "publishedAt": "2026-12-22T16:31:24.000Z",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHBrZ1JhSEtGbDlPTjJTZUpPMDVNVnhza096dE9tVUFPQ0JJSnNqeG1nSVV4VmV0ZThVdHBCRlV1UldjZFdJZHpKM0dvLXFrRml0QWhqOFhyNDVMemhTMjlsdWplbG9ndURiTXFDUUxJdC1qckl2WEN6RllrVjZBcDc4SE56UkRYdnpDaTB5Y0xrWXlwSzctbWN1RmVKbHlLTmNxZC0zQVVhcVR6X25Qdw?oc=5"
           },
           {
             "title": "The Best Dryer Vent Cleaning Kits of 2026, Tested By Experts - BobVila.com",
@@ -269,10 +269,10 @@
       "slug": "bottle-brush-set",
       "name": "Bottle Brush Cleaning Set",
       "query": "bottle brush cleaning set",
-      "attentionScore": 31.8,
+      "attentionScore": 30,
       "attentionLabel": "low-signal",
       "evidence": {
-        "publicMentions": 6,
+        "publicMentions": 5,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
@@ -299,10 +299,10 @@
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVDlIY3NTbzNFWlY3Wm1XNF95cktMX2ZDckhFNlJ0UEdudUEzbDEzSlo4MHpqc0pMUmxYZm9uWU5BNkVBUG1xblhkcm1fMm9jX1ZSeUQ4OFFDUWJHbUNoclBVNDFKRmt2NWFDZ204eWhLQU5FR0xJSFJpZWxwT3M?oc=5"
           },
           {
-            "title": "If You’re Worried About What’s in Your Baby Food, Here’s Everything You Need to Make Your Own - bestproducts.com",
+            "title": "Cool things with near-perfect Amazon reviews that are under-the-radar - mic.com",
             "source": "Google News",
-            "publishedAt": "2021-02-05T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ETG9uOWNrUVk4UkxTaUhLU0lLOVlFRDhDRzI0YVdGckdGTHBPdUEzaHY3MW1QUTJUUTBScmlVTk1Vai1tbkdKNmJObDdxZjNZSU9SNDdkQjhwU3l1YS1RTEt2RnN4VUpvQ2hhVnFRNkY5b01pVVNoME5IMA?oc=5"
+            "publishedAt": "2024-05-07T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3l0eWpVTG12TXJMQXJJc1ppYWhONkVRSUlfLVVla2FNaWowYXpUSHF0NkxjRXItZDVCck12emZtLXMwR0tmZEVzT01kVTQ3bnlMWkxOZlptM095TkppNU5wbXNaWlBYQWs5VEgteXRGTjZ4SEhGV1Q4dC10a3dXWldKdmE5V24xWGJNYmIxaXRHZE5uOXNjSzB4WmZIOUk?oc=5"
           }
         ]
       },
@@ -321,10 +321,10 @@
       "slug": "sheet-laundry-detangler",
       "name": "Bed Sheet Laundry Detangler",
       "query": "sheet laundry detangler",
-      "attentionScore": 26.1,
+      "attentionScore": 27.9,
       "attentionLabel": "low-signal",
       "evidence": {
-        "publicMentions": 2,
+        "publicMentions": 3,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 0,
         "sourcesAvailable": [
@@ -343,6 +343,12 @@
             "source": "Google News",
             "publishedAt": "2023-08-28T07:00:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZTc29UdU9Vc0U3QmtXY2pJeWx4QlRtYnpqMVZmS1BQaC0tcGlKckFqa2FfVWxDelZUTUhwV2RPNV9YNmNiWXhKbXBmNzAtckFFQXJ5WGZXaHN2WDZVQTNvUVEzLVRDSm9KYmdmUXVReFZCcGo4U19kUHduMDQtbUlwTVpjTDh0Tkt4OXRfSmhZbko0YmgzLTk0WW40ekVad1hzNTBpRWZIcVA5VlFfUThvMURUZUd1akE?oc=5"
+          },
+          {
+            "title": "Beulr: Online Meeting Zoom Attender Bot Pitches Mark Cuban on Shark Tank - 2paragraphs.com",
+            "source": "Google News",
+            "publishedAt": "2021-11-05T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkthcmRDVzVJV3VMNEJTRnNiZnZKelBvOHpuLUhjeTdHdzhmbnllTkF5QmNHM0lFejd3Y1FWLWJKSzFsYkQ5R0h4T1E0SmxSYnZZb0RWeEllY0ZDUm5xU1FKenNQSFlob3MzQkhocWotb0hvZTdmTXJSWm9lZTI3bmhibEVJY01tbWpFZWFscy1jQXBqM1lHQTh0LUFOUXFkTHpGNE9Ydw?oc=5"
           }
         ]
       },
