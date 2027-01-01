@@ -504,7 +504,7 @@
       "slug": "travel-packing-cubes",
       "name": "Travel Packing Cubes",
       "priority": "subsequent",
-      "supplierEvidenceFresh": true,
+      "supplierEvidenceFresh": false,
       "reviewObservedAt": "2026-12-30T22:10:04.840Z",
       "observedSupplierProduct": null,
       "observedSupplierSku": null,
