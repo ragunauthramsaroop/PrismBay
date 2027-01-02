@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Read-only CJ evidence. No estimated freight grants a sale.",
-  "supplierReviewCheckedAt": "2027-01-02T15:23:17.414Z",
+  "supplierReviewCheckedAt": "2027-01-02T20:46:45.504Z",
   "supplierReportAuthenticatedAndFresh": true,
   "candidateCount": 15,
   "supplierScreeningPassedCount": 0,
@@ -505,7 +505,7 @@
       "name": "Travel Packing Cubes",
       "priority": "subsequent",
       "supplierEvidenceFresh": true,
-      "reviewObservedAt": "2027-01-01T22:17:44.751Z",
+      "reviewObservedAt": "2027-01-02T20:46:45.504Z",
       "observedSupplierProduct": null,
       "observedSupplierSku": null,
       "observedVariantSku": null,
