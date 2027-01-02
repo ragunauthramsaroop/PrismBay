@@ -1,6 +1,6 @@
 {
   "schemaVersion": 6,
-  "checkedAt": "2027-01-02T15:43:18.431Z",
+  "checkedAt": "2027-01-02T20:38:27.410Z",
   "status": "API_ACCESS_DISABLED",
   "nextAction": "Restore CJ API authorization in the CJ account; otherwise inspect the seller packet offline. Seller, stock, and dispatch location remain unverified.",
   "product": {
