@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:53:19.663Z",
+  "updatedAt": "2027-01-02T10:54:06.736Z",
   "market": "US",
   "supplierIntegration": "awaiting-cj-auth",
   "methodology": "Public attention and recency identify candidates. Supplier promotion requires verified US inventory and product-level checks. Freight and checkout creation occur only after supplier validation.",
@@ -116,7 +116,7 @@
       "attentionScore": 73,
       "attentionLabel": "high-attention",
       "evidence": {
-        "publicMentions": 28,
+        "publicMentions": 29,
         "mentionsLast7Days": 1,
         "mentionsLast30Days": 2,
         "sourcesAvailable": [
@@ -125,10 +125,10 @@
         ],
         "sampleSignals": [
           {
-            "title": "The Best Dish Racks to Keep Your Plates Organized and Countertop Dry - The New York Times",
+            "title": "I Put a Dish Rack in My Tiny Bathroom, and It Changed Everything - Apartment Therapy",
             "source": "Google News",
-            "publishedAt": "2026-11-24T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
+            "publishedAt": "2026-10-10T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3hDa2V2RHM3N2FBLXg3Y181T3Y2alpkbF9zeHMxS0cwVUhaQjVwNDBiaW5rdWVaUGZaZ1NWU29iSXhxX2xfNG1uMXZLb19Yck1sRi1wUk9HSnhRVmpla3NwTHVlRHdITkJMZXp5MjBIUXZBLVd0U0wydlZPRTBtZF9R?oc=5"
           },
           {
             "title": "10 Clever Amazon Home and Kitchen Gadgets That Pull a Lot More Weight Than Their Under-$10 Price Tag Suggests - Real Simple",
@@ -137,16 +137,16 @@
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWdRaXJTM1YwY0NGMkluLTgtbHFsc0xiOW9CTFdrQXZaZWh2Y3gyLVFFZmU3V2NXRUFNZVhFbl91bFdEdXpUTXdpMXBMZjRpSUZqZGxSRERsQ2pIc2pmSUN6UW5PbTJFRkdVeEJUc2xweG1tZkpkM1lvWjUxX3JqUHVscFQ3V29JOXE0?oc=5"
           },
           {
-            "title": "We Tested 39 Dish Racks and Finally Found the Answer to Icky Sink Puddles - Food & Wine",
+            "title": "The Best Dish Racks to Keep Your Plates Organized and Countertop Dry - The New York Times",
             "source": "Google News",
-            "publishedAt": "2026-10-23T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUGNuSC1rX1FtUnpfZkRteUstbTBIalRVdzA3Q2JTX3FKSDNMcVJLUmVfU0Z3Mk1tSFhmbGpxZzMyRnRvYlNCLTRZS0FyNEJvWkdTUktsQU5MMGxKbVViOQ?oc=5"
+            "publishedAt": "2026-11-24T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY2p1SGt3di1oWVFBNTZRZEdRaGxybjF6d3BQbFhsSGtzaTIyUm05dFNnSTZzMWRiMTlmV2Z2cjdlMUdlWjlDZXczMW5HS1NoZ21zYk03bjExeTFhbWRIRkdBVUlJenVRS0E?oc=5"
           },
           {
-            "title": "The 11 Very Best Dish Racks - New York Magazine",
+            "title": "Your Sponge Holder Is Harboring ‘Mold or Mildew’ — This Hack Is ‘a Lot More Sanitary’ and ‘Maximizes Space’ - Food & Wine",
             "source": "Google News",
-            "publishedAt": "2026-09-17T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNGhfekNqcklvNmFnN1NuTWVuWFJwLW5TWkxqakRXZVQxNk8yTlhWaGtubTRIT094Y09uNS16TFJoeGFJZ0VPYkVMNnpuRElpXzRjNVRQVG5JQWkzT0hBMnhfcm9FaF9M?oc=5"
+            "publishedAt": "2026-10-09T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPczhnRmZTSThDRlB0SERmaHF5dGJ0WFhPZWhCSVlmU2JHU012UVRlN05OOXl3V2RoUFo4UXR3UU52c25BZVdibFRWV0JKZkFtZGZXakVrazg0V0hfZTgyZGJMbUlMQ3JJMHpud1dRcUVjUUpRV25aYzZ0VDVPMi1XNzVjbk8xckZoa2tfVUJ3amI?oc=5"
           }
         ]
       },
@@ -168,7 +168,7 @@
       "attentionScore": 69.4,
       "attentionLabel": "promotion-watch",
       "evidence": {
-        "publicMentions": 36,
+        "publicMentions": 33,
         "mentionsLast7Days": 0,
         "mentionsLast30Days": 3,
         "sourcesAvailable": [
@@ -183,16 +183,16 @@
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzFULU1rYUptUDdoUlIwNFV1VWpHanlpaVp3a0lKX1VHNW5EUWVSOEhneElUR3VCRWgta3RRRDV2Yl8zZlA4YkR6N2gzc2RtbXFFSWtPRW1ta2M2TnotbVYzYkJNRmR6SXd1Q2c0V3FjUEhXa2o0bVZ4NGxlaUttcm15SQ?oc=5"
           },
           {
-            "title": "Amazon's 'Space-Saving' Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Parade Magazine",
-            "source": "Google News",
-            "publishedAt": "2026-10-08T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDZtOWlxaWdCX3ptWHFQOHhIdFctNlppRnJzTTh4bktBLTZmUEVIUGRwQVBlcFRHeVJESk10NGJGX0d6OGU5S21CVTVTbTRNYzhKYkprTkJ4TWtnbHBKQWhySkp1VlJ6MVB1YnVUNm1Ebm5Dcm5naV9Gdjd3Yl9kQ2xUUFhZSDJ3clozQ1BTdDVKaC1MQ19HdU8zdjIxaXNRSEs3NlpBdkNLLWM?oc=5"
-          },
-          {
             "title": "Can’t Close Your Drawer? Try This Clever Leggings Storage Solution Instead — It’s on Sale for Just $10 - People.com",
             "source": "Google News",
             "publishedAt": "2026-12-24T09:30:00.000Z",
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3lVcmVsTWMzalJsQk9vVUVCTGN1LU1sMkdIQ0l1RTZuMDctbHI2b1FRVU9JRWJmSFZ2T1ZIWFVuallYLTQ5XzFmcU1VTENRQ01yOUsyRVdjQnhmYjFVWkVHZE92Q3VWcHpzWWZuemE3d205WEFCXzhwQ3l6THhuRjBEUDd3UGc?oc=5"
+          },
+          {
+            "title": "Amazon's ‘Space-Saving’ Hanging Organizer Is a 'Game-Changer' for Small Closets, Now $14 During Prime Day - Yahoo",
+            "source": "Google News",
+            "publishedAt": "2026-10-08T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYTFQTE55RlFWRFdUUlp3UnpUdEN5aHhJVjhIZ1Bma2dUMlB6aU5XclNwVWVMMG12dFprRWpvVFBhbzJjLXpVOFNfM1QwODk4bHFvNl85aXBmeW5ZWjhuVm5fcTF0NURacHJDRDhJUjNlOVcyay01ZlkwbFNNQjZHQXZFYXVlZF9Ga3NfODY2Ukg5MVZ6elBEVFpqZXRQY0libkZjMkJtMGRBd3lZbDVYYWNoNTdPY1FBamc?oc=5"
           },
           {
             "title": "I Doubled My Closet Storage with This $25 Hanging Organizer - Apartment Therapy",
@@ -212,6 +212,104 @@
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
       "rank": 4
+    },
+    {
+      "slug": "appliance-cord-organizer",
+      "name": "Appliance Cord Organizer",
+      "query": "appliance cord organizer",
+      "attentionScore": 36.3,
+      "attentionLabel": "research",
+      "evidence": {
+        "publicMentions": 8,
+        "mentionsLast7Days": 0,
+        "mentionsLast30Days": 1,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "I Didn’t Think There Was a Fix for My Tiny Kitchen — Until I Found These 43-Cent Tools - Food & Wine",
+            "source": "Google News",
+            "publishedAt": "2026-07-26T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XNnJBdTh6VUQxUTZOdlQxQ1RNNEp5ZUxwTThBSEQxLTRJSHZPSFRxUUNCZFduYlBTa1hHYjg5MU9IUXJidkJjM0Njb0ZCQnZMM3pzYmVjRDQ4ZnlPV1hqanNscWJpT3pLMkQ2OWFvSHBHMldzUzFBd2dtSzFfNkk?oc=5"
+          },
+          {
+            "title": "8 KitchenAid Mixer Attachments & Accessories Worth Buying—And 4 That Aren’t - PureWow",
+            "source": "Google News",
+            "publishedAt": "2025-02-28T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9na0hpX3ZWQzRoUmlTaFNSRF9WUlI1X1A2X21vZlRzdXJRRTVnTksyb21PWlFma2N6WE80cG03OVVQZjFkNjQweEJsb3p6VjBzUTF1VlhwaDgzYlY5TktDTw?oc=5"
+          },
+          {
+            "title": "30 Most Useful Amazon Products Under $30 - Taste of Home",
+            "source": "Google News",
+            "publishedAt": "2024-12-19T08:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VHZmbDExRHlEdnRBa2RmWUI3REc1RUkyX05RWlB1QWlQVWVVVjZIbzlRMXY5Qm9UaDlOZDlHNF8tcXIzNzlWMFFxN0dDeXAyMGYwNmNVVnB5UWh0WnBEN2MxR1RWc2hnZTdpc1l5cw?oc=5"
+          },
+          {
+            "title": "23 Brilliant Accessories For All The Big-Ticket Christmas Presents Under The Tree - Bored Panda",
+            "source": "Google News",
+            "publishedAt": "2026-12-25T15:08:06.000Z",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2NzJvcVZyR3o2cXktMnhOZURzaVE3T3JoV3dlaXZYZWwtaXFwN0hIbW1qZ2Q4SGI0Y0FKaW5NNkhqVDMzY0tmWXJoTUJNZ2ZyNUt6QUo1MXIyY3pBak1qcFA5eXhQN2JINHduSmtGR1JYdEtibEpJX3NqMHo?oc=5"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 5
+    },
+    {
+      "slug": "sheet-laundry-detangler",
+      "name": "Bed Sheet Laundry Detangler",
+      "query": "sheet laundry detangler",
+      "attentionScore": 33.5,
+      "attentionLabel": "low-signal",
+      "evidence": {
+        "publicMentions": 3,
+        "mentionsLast7Days": 1,
+        "mentionsLast30Days": 1,
+        "sourcesAvailable": [
+          "Google News",
+          "Bing News"
+        ],
+        "sampleSignals": [
+          {
+            "title": "These Clever Amazon Products Fix Annoying Home Problems In Minutes—Shop Our Favorite Finds From $9 - Southern Living",
+            "source": "Google News",
+            "publishedAt": "2027-01-02T10:30:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjc0eEE4MkFELUliZWI3dGFpLVlRTVhndUZ0bEZHUy03VjFnaGRzSEx5QUZHTGhfTmpuY1NfZFFHelJYQWdlcmFBSE9sWGxDMVRsRmpmVUp2OThTQXEtb1lLMVpiQ0xiZFR6dWhhbFdTRVJaNjBBREZGR3lIaFAweGF1LWZMT2c?oc=5"
+          },
+          {
+            "title": "Whatever Happened To Wad-Free Bed Sheet Laundry Detangler After Shark Tank Season 13? - House Digest",
+            "source": "Google News",
+            "publishedAt": "2023-08-28T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZTc29UdU9Vc0U3QmtXY2pJeWx4QlRtYnpqMVZmS1BQaC0tcGlKckFqa2FfVWxDelZUTUhwV2RPNV9YNmNiWXhKbXBmNzAtckFFQXJ5WGZXaHN2WDZVQTNvUVEzLVRDSm9KYmdmUXVReFZCcGo4U19kUHduMDQtbUlwTVpjTDh0Tkt4OXRfSmhZbko0YmgzLTk0WW40ekVad1hzNTBpRWZIcVA5VlFfUThvMURUZUd1akE?oc=5"
+          },
+          {
+            "title": "Beulr: Online Meeting Zoom Attender Bot Pitches Mark Cuban on Shark Tank - 2paragraphs.com",
+            "source": "Google News",
+            "publishedAt": "2021-11-05T07:00:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkthcmRDVzVJV3VMNEJTRnNiZnZKelBvOHpuLUhjeTdHdzhmbnllTkF5QmNHM0lFejd3Y1FWLWJKSzFsYkQ5R0h4T1E0SmxSYnZZb0RWeEllY0ZDUm5xU1FKenNQSFlob3MzQkhocWotb0hvZTdmTXJSWm9lZTI3bmhibEVJY01tbWpFZWFscy1jQXBqM1lHQTh0LUFOUXFkTHpGNE9Ydw?oc=5"
+          }
+        ]
+      },
+      "supplier": null,
+      "supplierReady": false,
+      "freightReady": false,
+      "promotionReady": false,
+      "mediaRightsReady": false,
+      "liveStripePricingReady": false,
+      "listed": false,
+      "discoveryEvidence": [],
+      "nextAction": "connect-cj",
+      "rank": 6
     },
     {
       "slug": "bottle-brush-set",
@@ -263,53 +361,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 5
-    },
-    {
-      "slug": "sheet-laundry-detangler",
-      "name": "Bed Sheet Laundry Detangler",
-      "query": "sheet laundry detangler",
-      "attentionScore": 27.9,
-      "attentionLabel": "low-signal",
-      "evidence": {
-        "publicMentions": 3,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 0,
-        "sourcesAvailable": [
-          "Google News",
-          "Bing News"
-        ],
-        "sampleSignals": [
-          {
-            "title": "These Clever Amazon Products Fix Annoying Home Problems In Minutes—Shop Our Favorite Finds From $8 - Southern Living",
-            "source": "Google News",
-            "publishedAt": "2026-11-02T08:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUVdwSkIzTnZKUHdURndhczdxcWxHN1JlR2lnOEZKYmdpdUs0NGw2WHlfTjNCUXNDVVh1OWJtTXdnWE9mQUlGSkhFOEo3MTdKcERqSm9tZVhZSmtDd0NDT19QU08yRzRpYVpXSm1ISGk2MU1fbVhtcWx3Y2dEZE9BLVhjak9CNmM?oc=5"
-          },
-          {
-            "title": "Whatever Happened To Wad-Free Bed Sheet Laundry Detangler After Shark Tank Season 13? - House Digest",
-            "source": "Google News",
-            "publishedAt": "2023-08-28T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzZTc29UdU9Vc0U3QmtXY2pJeWx4QlRtYnpqMVZmS1BQaC0tcGlKckFqa2FfVWxDelZUTUhwV2RPNV9YNmNiWXhKbXBmNzAtckFFQXJ5WGZXaHN2WDZVQTNvUVEzLVRDSm9KYmdmUXVReFZCcGo4U19kUHduMDQtbUlwTVpjTDh0Tkt4OXRfSmhZbko0YmgzLTk0WW40ekVad1hzNTBpRWZIcVA5VlFfUThvMURUZUd1akE?oc=5"
-          },
-          {
-            "title": "Beulr: Online Meeting Zoom Attender Bot Pitches Mark Cuban on Shark Tank - 2paragraphs.com",
-            "source": "Google News",
-            "publishedAt": "2021-11-05T07:00:00.000Z",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkthcmRDVzVJV3VMNEJTRnNiZnZKelBvOHpuLUhjeTdHdzhmbnllTkF5QmNHM0lFejd3Y1FWLWJKSzFsYkQ5R0h4T1E0SmxSYnZZb0RWeEllY0ZDUm5xU1FKenNQSFlob3MzQkhocWotb0hvZTdmTXJSWm9lZTI3bmhibEVJY01tbWpFZWFscy1jQXBqM1lHQTh0LUFOUXFkTHpGNE9Ydw?oc=5"
-          }
-        ]
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 6
+      "rank": 7
     },
     {
       "slug": "window-washer-squeegee",
@@ -343,7 +395,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 7
+      "rank": 8
     },
     {
       "slug": "self-standing-floor-mop",
@@ -377,7 +429,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 8
+      "rank": 9
     },
     {
       "slug": "extendable-high-zone-duster",
@@ -404,7 +456,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 9
+      "rank": 10
     },
     {
       "slug": "pan-scraper",
@@ -431,7 +483,7 @@
       "listed": false,
       "discoveryEvidence": [],
       "nextAction": "connect-cj",
-      "rank": 10
+      "rank": 11
     },
     {
       "slug": "rug-grippers",
@@ -455,32 +507,6 @@
             "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHhfWl84emR2bHk3dlJFbW9aMGswWnJfbTJCejU4LUw4ZEVPYldrd09WNVQ4ZkhwYkkxWTJ4UWx5QkdydEhOR3JXdkowREhqaHlNTm5oclVBUnRNNFIzUGxnNVBpblI1U2hsTjNFR0hLamxETnNZMlpvNWdHMFhXNnlEMUVTMlVMUTV6bmZ0dmtXdDI1SHlnb0dyUzczZllqUFdwbnBQSURMQVBHNnhjeXZtaGRHWmUtaTZTNlVWcXU4YVRpSndZanpHcDJzZ2s4bHBhX3hJVzRRMk5IZUpKQUhzUG01cDJYTW1KTEFtVFNOT2xVOXpQYtIB_gFBVV95cUxOcnBVVjlNZC1ZYU1xc0FtczV6ZU42T3NkQlBydnVCYTRlUGZBSzg4ZUtVU3pockpDck5Hc3B2SjZWMTBwMHB0ZWJoRC1LY3FNTm0tLTdiTHJTZkZQWUJTcXc1eHhtdlJhbGtJMmlvcHo3bDFlZEI5WnVqTmdEN181MEoxWThjcTJiS2NPYTFRemw0NTZtVmItM2JBUE1RcE1jazF5M2JhazI4R1RPZmhndFo0QVJzOFNxb3hCS1hsUHgzUi1UdUdRU05iaV92YzU1YnNtdXY4SlZaRFJGRXF6RkZ2ak1QWmVWRFhiV29vaFZUbE1HOTBkbVkzWVM5QQ?oc=5"
           }
         ]
-      },
-      "supplier": null,
-      "supplierReady": false,
-      "freightReady": false,
-      "promotionReady": false,
-      "mediaRightsReady": false,
-      "liveStripePricingReady": false,
-      "listed": false,
-      "discoveryEvidence": [],
-      "nextAction": "connect-cj",
-      "rank": 11
-    },
-    {
-      "slug": "appliance-cord-organizer",
-      "name": "Appliance Cord Organizer",
-      "query": "appliance cord organizer",
-      "attentionScore": 20,
-      "attentionLabel": "low-signal",
-      "evidence": {
-        "publicMentions": 0,
-        "mentionsLast7Days": 0,
-        "mentionsLast30Days": 0,
-        "sourcesAvailable": [
-          "Bing News"
-        ],
-        "sampleSignals": []
       },
       "supplier": null,
       "supplierReady": false,
